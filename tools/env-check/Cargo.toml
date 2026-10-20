@@ -1,0 +1,31 @@
+[package]
+name = "rita-env-check"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "Development environment smoke check for RitaEngine"
+
+[features]
+default = []
+gpu = ["dep:wgpu", "dep:pollster"]
+gpui-check = ["dep:gpui"]
+
+[dependencies]
+bevy_app.workspace = true
+bevy_ecs.workspace = true
+bevy_reflect.workspace = true
+bevy_math.workspace = true
+bevy_tasks.workspace = true
+bevy_transform.workspace = true
+bevy_asset.workspace = true
+bevy_time.workspace = true
+bevy_input.workspace = true
+wgpu = { workspace = true, optional = true }
+pollster = { workspace = true, optional = true }
+
+[target.'cfg(windows)'.dependencies]
+gpui = { workspace = true, optional = true }
+
+[lints]
+workspace = true

@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug RitaEngine environment check",
+      "type": "lldb",
+      "request": "launch",
+      "cargo": {
+        "args": ["build", "--locked", "-p", "rita-env-check"],
+        "filter": { "name": "rita-env-check", "kind": "bin" }
+      },
+      "cwd": "${workspaceFolder}",
+      "args": []
+    }
+  ]
+}
