@@ -1,0 +1,28 @@
+[package]
+name = "rita_player"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+rita_demo = { path = "../rita_demo", default-features = false }
+rita_platform = { path = "../rita_platform" }
+rita_render = { path = "../rita_render" }
+rita_render_wgpu = { path = "../rita_render_wgpu" }
+wgpu.workspace = true
+pollster.workspace = true
+winit = "0.30"
+anyhow = "1"
+serde_json = "1"
+blocking = "1.6"
+tempfile = "3"
+
+[build-dependencies]
+rita-cook = { path = "../../tools/rita-cook" }
+
+[dev-dependencies]
+rita_core = { path = "../rita_core" }
+
+[lints]
+workspace = true

@@ -1,0 +1,13 @@
+Adapter: AdapterInfo { name: "NVIDIA GeForce RTX 3060 Ti", vendor: 4318, device: 9353, device_type: DiscreteGpu, device_pci_bus_id: "0000:2b:00.0", driver: "NVIDIA", driver_info: "616.56", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+FOCUS released
+FOCUS released
+PREVIEW mode=3D preview | tick 1925 | yaw 8.15 | orbit paused | asset Loaded
+PREVIEW 3D preview render=640x360 display=640x360
+PREVIEW mode=Pixel render | tick 2247 | yaw 8.15 | orbit paused | asset Loaded
+PREVIEW Pixel render render=320x180 display=640x360
+PREVIEW mode=3D preview | tick 2500 | yaw 8.15 | orbit paused | asset Loaded
+PREVIEW 3D preview render=640x360 display=640x360
+PREVIEW 3D preview render=1280x720 display=1280x720
+PREVIEW mode=Pixel render | tick 3923 | yaw 7.35 | orbit paused | asset Loaded
+PREVIEW Pixel render render=320x180 display=1280x720
+{"mode":"editor","adapter":"AdapterInfo { name: \"NVIDIA GeForce RTX 3060 Ti\", vendor: 4318, device: 9353, device_type: DiscreteGpu, device_pci_bus_id: \"0000:2b:00.0\", driver: \"NVIDIA\", driver_info: \"616.56\", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }","resolution":[320,180],"submitted_frames":3143,"pixel_resolution":[320,180],"preview_mode":"Pixel render","mode_switches":4,"last_displayed_frame":3142,"metrics":{"bridge_to_image_ms":{"count":3106,"p50":22.1147,"p95":35.8038,"p99":53.5002,"max":189.0003},"cpu_bgra_upscale_ms":{"count":3106,"p50":1.6229,"p95":6.2654,"p99":6.4116,"max":8.391},"cpu_ui_update_ms":{"count":3111,"p50":2.5892,"p95":7.9303,"p99":8.2381,"max":10.7364},"gpu_room_ms":{"count":3106,"p50":0.027648,"p95":0.070656,"p99":0.086016,"max":0.282624},"host_interval_ms":{"count":3111,"p50":22.919700000000002,"p95":36.821600000000004,"p99":54.4397,"max":189.9157},"readback_age_submissions":{"count":3106,"p50":0.0,"p95":0.0,"p99":0.0,"max":0.0},"readback_ms":{"count":3106,"p50":18.281599999999997,"p95":31.7415,"p99":50.9142,"max":187.4907}}}

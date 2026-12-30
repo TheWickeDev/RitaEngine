@@ -1,0 +1,472 @@
+[
+  {
+    "log_directory": "20261022-113810-678-i686-pc-windows-msvc-assets-vulkan-320",
+    "results": {
+      "target": "i686-pc-windows-msvc",
+      "pe_machine": "0x014c",
+      "executable_sha256": "5ACBF74FC2F8AD4B32FBB369BFF1DA1B20F0F50320F6AB1D0BFD454F382AAF31",
+      "host_os_64bit": true,
+      "interactive": false,
+      "cycle": 1,
+      "exit_code": 0,
+      "elapsed_seconds": 11.7808139,
+      "report": null
+    },
+    "stderr": ""
+  },
+  {
+    "log_directory": "20261022-114349-804-i686-pc-windows-msvc-gpu-vulkan-320",
+    "results": {
+      "target": "i686-pc-windows-msvc",
+      "pe_machine": "0x014c",
+      "executable_sha256": "F0E9107A34D9E2DBA7026EACE38D485316DCC96E319C84A9E5986B8E7A3DBBEA",
+      "host_os_64bit": true,
+      "interactive": false,
+      "cycle": 1,
+      "exit_code": 0,
+      "elapsed_seconds": 0.9681858999999999,
+      "report": {
+        "adapter": "AdapterInfo { name: \"NVIDIA GeForce RTX 3060 Ti\", vendor: 4318, device: 9353, device_type: DiscreteGpu, device_pci_bus_id: \"0000:2b:00.0\", driver: \"NVIDIA\", driver_info: \"616.56\", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }",
+        "frames": 120,
+        "metrics": {
+          "cpu_update_encode_poll_ms": {
+            "count": 122,
+            "max": 3.9714,
+            "p50": 3.1830000000000003,
+            "p95": 3.5625999999999998,
+            "p99": 3.8658
+          },
+          "gpu_room_ms": {
+            "count": 120,
+            "max": 0.008192,
+            "p50": 0.003072,
+            "p95": 0.004096,
+            "p99": 0.007168
+          },
+          "readback_age_submissions": {
+            "count": 120,
+            "max": 1.0,
+            "p50": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          },
+          "readback_ms": {
+            "count": 120,
+            "max": 6.0758,
+            "p50": 5.472099999999999,
+            "p95": 5.9171,
+            "p99": 6.0517
+          }
+        },
+        "mode": "gpu",
+        "resolution": [
+          320,
+          180
+        ]
+      }
+    },
+    "stderr": ""
+  },
+  {
+    "log_directory": "20261022-114200-554-i686-pc-windows-msvc-gpu-vulkan-640",
+    "results": {
+      "target": "i686-pc-windows-msvc",
+      "pe_machine": "0x014c",
+      "executable_sha256": "F0E9107A34D9E2DBA7026EACE38D485316DCC96E319C84A9E5986B8E7A3DBBEA",
+      "host_os_64bit": true,
+      "interactive": false,
+      "cycle": 1,
+      "exit_code": 0,
+      "elapsed_seconds": 1.8664303,
+      "report": {
+        "adapter": "AdapterInfo { name: \"NVIDIA GeForce RTX 3060 Ti\", vendor: 4318, device: 9353, device_type: DiscreteGpu, device_pci_bus_id: \"0000:2b:00.0\", driver: \"NVIDIA\", driver_info: \"616.56\", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }",
+        "frames": 120,
+        "metrics": {
+          "cpu_update_encode_poll_ms": {
+            "count": 121,
+            "max": 11.3163,
+            "p50": 10.685500000000001,
+            "p95": 11.0623,
+            "p99": 11.2914
+          },
+          "gpu_room_ms": {
+            "count": 120,
+            "max": 0.008192,
+            "p50": 0.00512,
+            "p95": 0.006144,
+            "p99": 0.006144
+          },
+          "readback_age_submissions": {
+            "count": 120,
+            "max": 1.0,
+            "p50": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          },
+          "readback_ms": {
+            "count": 120,
+            "max": 14.058599999999998,
+            "p50": 13.2111,
+            "p95": 13.758,
+            "p99": 14.0181
+          }
+        },
+        "mode": "gpu",
+        "resolution": [
+          640,
+          360
+        ]
+      }
+    },
+    "stderr": ""
+  },
+  {
+    "log_directory": "20261022-114135-150-i686-pc-windows-msvc-gpu-dx12-640",
+    "results": {
+      "target": "i686-pc-windows-msvc",
+      "pe_machine": "0x014c",
+      "executable_sha256": "F0E9107A34D9E2DBA7026EACE38D485316DCC96E319C84A9E5986B8E7A3DBBEA",
+      "host_os_64bit": true,
+      "interactive": false,
+      "cycle": 1,
+      "exit_code": 1,
+      "elapsed_seconds": 0.46577739999999995,
+      "report": null
+    },
+    "stderr": "Error: room pipeline initialization failed: Validation Error\n\nCaused by:\n  In Device::create_render_pipeline, label = 'room_vertex'\n    Internal error in ShaderStages(VERTEX | FRAGMENT) shader: 參數錯誤。 (0x80070057)\n\n"
+  },
+  {
+    "log_directory": "20261022-114230-643-i686-pc-windows-msvc-window-vulkan-320",
+    "results": {
+      "target": "i686-pc-windows-msvc",
+      "pe_machine": "0x014c",
+      "executable_sha256": "F0E9107A34D9E2DBA7026EACE38D485316DCC96E319C84A9E5986B8E7A3DBBEA",
+      "host_os_64bit": true,
+      "interactive": true,
+      "cycle": 1,
+      "exit_code": 0,
+      "elapsed_seconds": 46.2994786,
+      "report": {
+        "backend": "vulkan",
+        "metrics": {
+          "cpu_update_render_present_ms": {
+            "count": 1981,
+            "max": 59.0742,
+            "p50": 2.0031,
+            "p95": 35.1528,
+            "p99": 39.8682
+          },
+          "gpu_room_ms": {
+            "count": 1924,
+            "max": 0.101376,
+            "p50": 0.021504,
+            "p95": 0.034816,
+            "p99": 0.039936
+          },
+          "host_interval_ms": {
+            "count": 1981,
+            "max": 59.3076,
+            "p50": 17.1699,
+            "p95": 35.4576,
+            "p99": 40.803399999999996
+          },
+          "readback_ms": {
+            "count": 1924,
+            "max": 59.613,
+            "p50": 17.3671,
+            "p95": 35.2585,
+            "p99": 39.9028
+          }
+        },
+        "mode": "window",
+        "resolution": [
+          320,
+          180
+        ],
+        "submitted_frames": 2010
+      }
+    },
+    "stderr": ""
+  },
+  {
+    "log_directory": "20261022-114400-585-i686-pc-windows-msvc-window-vulkan-640",
+    "results": [
+      {
+        "target": "i686-pc-windows-msvc",
+        "pe_machine": "0x014c",
+        "executable_sha256": "F0E9107A34D9E2DBA7026EACE38D485316DCC96E319C84A9E5986B8E7A3DBBEA",
+        "host_os_64bit": true,
+        "interactive": true,
+        "cycle": 1,
+        "exit_code": 0,
+        "elapsed_seconds": 3.1331244,
+        "report": {
+          "backend": "vulkan",
+          "metrics": {
+            "cpu_update_render_present_ms": {
+              "count": 29,
+              "max": 42.8396,
+              "p50": 35.2156,
+              "p95": 41.3867,
+              "p99": 42.8396
+            },
+            "gpu_room_ms": {
+              "count": 38,
+              "max": 0.008192,
+              "p50": 0.00512,
+              "p95": 0.007168,
+              "p99": 0.008192
+            },
+            "host_interval_ms": {
+              "count": 29,
+              "max": 43.0488,
+              "p50": 35.5602,
+              "p95": 41.195,
+              "p99": 43.0488
+            },
+            "readback_ms": {
+              "count": 38,
+              "max": 32.583099999999995,
+              "p50": 0.7313000000000001,
+              "p95": 1.2441,
+              "p99": 32.583099999999995
+            }
+          },
+          "mode": "window",
+          "resolution": [
+            640,
+            360
+          ],
+          "submitted_frames": 55
+        }
+      },
+      {
+        "target": "i686-pc-windows-msvc",
+        "pe_machine": "0x014c",
+        "executable_sha256": "F0E9107A34D9E2DBA7026EACE38D485316DCC96E319C84A9E5986B8E7A3DBBEA",
+        "host_os_64bit": true,
+        "interactive": true,
+        "cycle": 2,
+        "exit_code": 0,
+        "elapsed_seconds": 3.1641605,
+        "report": {
+          "backend": "vulkan",
+          "metrics": {
+            "cpu_update_render_present_ms": {
+              "count": 16,
+              "max": 130.8531,
+              "p50": 66.10050000000001,
+              "p95": 130.8531,
+              "p99": 130.8531
+            },
+            "gpu_room_ms": {
+              "count": 25,
+              "max": 0.008192,
+              "p50": 0.006144,
+              "p95": 0.008192,
+              "p99": 0.008192
+            },
+            "host_interval_ms": {
+              "count": 16,
+              "max": 131.072,
+              "p50": 66.7088,
+              "p95": 131.072,
+              "p99": 131.072
+            },
+            "readback_ms": {
+              "count": 25,
+              "max": 1.2032,
+              "p50": 0.6375000000000001,
+              "p95": 0.9844999999999999,
+              "p99": 1.2032
+            }
+          },
+          "mode": "window",
+          "resolution": [
+            640,
+            360
+          ],
+          "submitted_frames": 33
+        }
+      },
+      {
+        "target": "i686-pc-windows-msvc",
+        "pe_machine": "0x014c",
+        "executable_sha256": "F0E9107A34D9E2DBA7026EACE38D485316DCC96E319C84A9E5986B8E7A3DBBEA",
+        "host_os_64bit": true,
+        "interactive": true,
+        "cycle": 3,
+        "exit_code": 0,
+        "elapsed_seconds": 3.5553429,
+        "report": {
+          "backend": "vulkan",
+          "metrics": {
+            "cpu_update_render_present_ms": {
+              "count": 24,
+              "max": 60.8887,
+              "p50": 42.1736,
+              "p95": 59.5787,
+              "p99": 60.8887
+            },
+            "gpu_room_ms": {
+              "count": 38,
+              "max": 0.009216,
+              "p50": 0.00512,
+              "p95": 0.007168,
+              "p99": 0.009216
+            },
+            "host_interval_ms": {
+              "count": 24,
+              "max": 61.1417,
+              "p50": 42.352599999999995,
+              "p95": 59.7933,
+              "p99": 61.1417
+            },
+            "readback_ms": {
+              "count": 38,
+              "max": 43.7692,
+              "p50": 0.5474,
+              "p95": 1.2252,
+              "p99": 43.7692
+            }
+          },
+          "mode": "window",
+          "resolution": [
+            640,
+            360
+          ],
+          "submitted_frames": 46
+        }
+      }
+    ],
+    "stderr": ""
+  },
+  {
+    "log_directory": "20261022-114350-882-native-gpu-dx12-640",
+    "results": {
+      "target": "native",
+      "pe_machine": "0x8664",
+      "executable_sha256": "D1206A4599DE52848245E2135B5A3E4294A6420F0C51167CFB7A1AF2FCFD2A17",
+      "host_os_64bit": true,
+      "interactive": false,
+      "cycle": 1,
+      "exit_code": 0,
+      "elapsed_seconds": 2.3165058999999997,
+      "report": {
+        "mode": "gpu",
+        "adapter": "AdapterInfo { name: \"NVIDIA GeForce RTX 3060 Ti\", vendor: 4318, device: 9353, device_type: DiscreteGpu, device_pci_bus_id: \"0000:2b:00.0\", driver: \"32.0.16.1656\", driver_info: \"\", backend: Dx12, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }",
+        "resolution": [
+          640,
+          360
+        ],
+        "frames": 120,
+        "metrics": {
+          "cpu_update_encode_poll_ms": {
+            "count": 186,
+            "p50": 5.3617,
+            "p95": 6.234800000000001,
+            "p99": 8.0917,
+            "max": 19.1438
+          },
+          "gpu_room_ms": {
+            "count": 120,
+            "p50": 0.004096,
+            "p95": 0.00512,
+            "p99": 0.00512,
+            "max": 0.008192
+          },
+          "readback_age_submissions": {
+            "count": 120,
+            "p50": 0.0,
+            "p95": 1.0,
+            "p99": 1.0,
+            "max": 1.0
+          },
+          "readback_ms": {
+            "count": 120,
+            "p50": 0.6953,
+            "p95": 8.1384,
+            "p99": 8.762799999999999,
+            "max": 10.030199999999999
+          }
+        }
+      }
+    },
+    "stderr": ""
+  },
+  {
+    "log_directory": "20261022-114353-252-native-editor-vulkan-320",
+    "results": {
+      "target": "native",
+      "pe_machine": "0x8664",
+      "executable_sha256": "D1206A4599DE52848245E2135B5A3E4294A6420F0C51167CFB7A1AF2FCFD2A17",
+      "host_os_64bit": true,
+      "interactive": true,
+      "cycle": 1,
+      "exit_code": 0,
+      "elapsed_seconds": 7.293921,
+      "report": {
+        "mode": "editor",
+        "adapter": "AdapterInfo { name: \"NVIDIA GeForce RTX 3060 Ti\", vendor: 4318, device: 9353, device_type: DiscreteGpu, device_pci_bus_id: \"0000:2b:00.0\", driver: \"NVIDIA\", driver_info: \"616.56\", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }",
+        "resolution": [
+          320,
+          180
+        ],
+        "submitted_frames": 186,
+        "last_displayed_frame": 185,
+        "metrics": {
+          "bridge_to_image_ms": {
+            "count": 155,
+            "p50": 30.419399999999996,
+            "p95": 36.5146,
+            "p99": 70.9139,
+            "max": 78.6088
+          },
+          "cpu_bgra_upscale_ms": {
+            "count": 155,
+            "p50": 1.5346,
+            "p95": 1.6793,
+            "p99": 1.6974,
+            "max": 1.7009
+          },
+          "cpu_ui_update_ms": {
+            "count": 155,
+            "p50": 2.5644,
+            "p95": 2.7975,
+            "p99": 2.8423,
+            "max": 2.9946
+          },
+          "gpu_room_ms": {
+            "count": 155,
+            "p50": 0.016384,
+            "p95": 0.019456,
+            "p99": 0.029696,
+            "max": 0.031744
+          },
+          "host_interval_ms": {
+            "count": 155,
+            "p50": 31.3185,
+            "p95": 37.3601,
+            "p99": 71.96329999999999,
+            "max": 79.7567
+          },
+          "readback_age_submissions": {
+            "count": 155,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0
+          },
+          "readback_ms": {
+            "count": 155,
+            "p50": 28.9202,
+            "p95": 35.0092,
+            "p99": 69.4689,
+            "max": 77.1519
+          }
+        }
+      }
+    },
+    "stderr": ""
+  }
+]

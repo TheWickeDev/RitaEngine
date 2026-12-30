@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "kind": "template",
+  "template_guid": "50000000000000000000000000000001",
+  "materials": "pixel.material",
+  "nodes": [
+    {
+      "id": "40000000000000000000000000000001",
+      "components": [
+        {"type":"rita.transform","version":1,"data":{"translation":[0,1.5,0],"scale":[2,3,0.32]}},
+        {"type":"rita.mesh_instance","version":1,"data":{"mesh":"cube","material":"2000000000000000000000000000000a","layers":2}},
+        {"type":"sample.gate","version":3,"data":{ "opening": 0.000, "label": "Gate A" }}
+      ]
+    },
+    {
+      "id": "40000000000000000000000000000002",
+      "parent": "40000000000000000000000000000001",
+      "components": [
+        {"type":"rita.transform","version":1,"data":{"translation":[0,0.55,0],"scale":[1.45,0.11,1.8]}},
+        {"type":"rita.mesh_instance","version":1,"data":{"mesh":"cube","material":"20000000000000000000000000000008","layers":2}}
+      ]
+    },
+    {
+      "id": "40000000000000000000000000000003",
+      "parent": "40000000000000000000000000000001",
+      "components": [
+        {"type":"rita.transform","version":1,"data":{"translation":[-0.58,0,0],"scale":[0.16,1,1.6]}},
+        {"type":"rita.mesh_instance","version":1,"data":{"mesh":"cube","material":"20000000000000000000000000000008","layers":2}}
+      ]
+    },
+    {
+      "id": "40000000000000000000000000000004",
+      "parent": "40000000000000000000000000000001",
+      "components": [
+        {"type":"rita.transform","version":1,"data":{"translation":[0.58,0,0],"scale":[0.16,1,1.6]}},
+        {"type":"rita.mesh_instance","version":1,"data":{"mesh":"cube","material":"20000000000000000000000000000008","layers":2}}
+      ]
+    },
+    {
+      "id": "40000000000000000000000000000005",
+      "parent": "40000000000000000000000000000001",
+      "components": [
+        {"type":"rita.transform","version":1,"data":{"translation":[0,0.24,0.51],"scale":[0.44,0.055,0.1]}},
+        {"type":"rita.mesh_instance","version":1,"data":{"mesh":"cube","material":"2000000000000000000000000000000f","layers":2}}
+      ]
+    }
+  ]
+}

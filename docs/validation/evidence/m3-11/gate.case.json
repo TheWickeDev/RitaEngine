@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "id": "play-smoke",
+  "scene": "gate.scene",
+  "source": "37a3318e7495823d9057be147439c8f7c2c5f32fa89937a080d70c1b26eae505",
+  "inputs": {
+    "": "7b1796e767d83147f77782d21e3bd165f76e8d0d98885fe3b9a5c854ddacf1ab",
+    "gate.scene": "5ea7715392a1e71cacca33147066f1793240081bb67db3c385265c745260173b",
+    "pixel.material": "dcac4e7d1d103518454a9bef9227f7d5ffa3c4fd7c0baf00a8eb4e85dc3f53b2"
+  },
+  "initial": "authored",
+  "target": "40000000000000000000000000000001",
+  "step_ns": 16666667,
+  "tolerance": 1e-05,
+  "ticks": [
+    {
+      "tick": 1,
+      "input": {
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "travel": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "look_delta": [
+          0.0,
+          0.0
+        ],
+        "edges": [
+          {
+            "action": "strafe_right",
+            "pressed": true
+          },
+          {
+            "action": "strafe_right",
+            "pressed": false
+          },
+          {
+            "action": "interact",
+            "pressed": true
+          },
+          {
+            "action": "interact",
+            "pressed": false
+          }
+        ]
+      }
+    },
+    {
+      "tick": 2,
+      "input": {
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "travel": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "look_delta": [
+          6.0,
+          -3.0
+        ],
+        "edges": []
+      }
+    },
+    {
+      "tick": 3,
+      "input": {
+        "movement": [
+          0.0,
+          1.0
+        ],
+        "travel": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "look_delta": [
+          0.0,
+          0.0
+        ],
+        "edges": []
+      }
+    },
+    {
+      "tick": 4,
+      "input": {
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "travel": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "look_delta": [
+          0.0,
+          0.0
+        ],
+        "edges": []
+      }
+    }
+  ],
+  "controls": [
+    {
+      "op": "frame",
+      "ns": 0
+    },
+    {
+      "op": "frame",
+      "ns": 16666667
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "frame",
+      "ns": 66666668
+    },
+    {
+      "op": "step"
+    },
+    {
+      "op": "resume"
+    },
+    {
+      "op": "frame",
+      "ns": 33333334
+    },
+    {
+      "op": "stop"
+    }
+  ],
+  "alternate": [
+    {
+      "op": "frame",
+      "ns": 8333333
+    },
+    {
+      "op": "frame",
+      "ns": 25000001
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "step"
+    },
+    {
+      "op": "resume"
+    },
+    {
+      "op": "frame",
+      "ns": 16666667
+    },
+    {
+      "op": "stop"
+    }
+  ]
+}

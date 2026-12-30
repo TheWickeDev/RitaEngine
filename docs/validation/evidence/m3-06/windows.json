@@ -1,0 +1,508 @@
+{
+  "vulkan": {
+    "gpu": {
+      "backend": "Vulkan",
+      "adapter": "NVIDIA GeForce RTX 3060 Ti",
+      "driver": "621.14",
+      "adapter_limits": {
+        "max_texture_dimension_2d": 32768,
+        "max_color_attachments": 8,
+        "max_color_attachment_bytes_per_sample": 128,
+        "max_buffer_size": 4294967295,
+        "max_bind_groups": 8,
+        "max_uniform_buffer_binding_size": 65536
+      },
+      "device_limits": {
+        "max_texture_dimension_2d": 8192,
+        "max_color_attachments": 3,
+        "max_color_attachment_bytes_per_sample": 20,
+        "max_buffer_size": 268435456,
+        "max_bind_groups": 4,
+        "max_uniform_buffer_binding_size": 16384
+      },
+      "timestamps": "enabled",
+      "timestamp_supported": true,
+      "bc1_enabled": false,
+      "bc1_uploads": 0,
+      "compression_supported": {
+        "bc": true,
+        "etc2": false,
+        "astc": false
+      },
+      "attachments": [
+        "Rgba8UnormSrgb",
+        "Rgba8Unorm",
+        "R32Uint",
+        "Depth32Float"
+      ],
+      "surface_generation": 0,
+      "target_generation": 1,
+      "present_format": null
+    },
+    "frames": [
+      {
+        "frame": 1,
+        "generation": 2,
+        "dpi": 1.25,
+        "mode": "Pixel render",
+        "projection": "Orthographic",
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          138,
+          98
+        ],
+        "grid": "Some(PixelGrid { source: (320, 180), shift: [0, 11694] })",
+        "left": 250,
+        "texel": [
+          130,
+          95
+        ],
+        "edge": "40000000000000000000000000000001",
+        "child": "40000000000000000000000000000003",
+        "child_texel": [
+          142,
+          98
+        ],
+        "center": "40000000000000000000000000000001",
+        "before": null
+      },
+      {
+        "frame": 2,
+        "generation": 2,
+        "dpi": 1.25,
+        "mode": "Pixel render",
+        "projection": "Orthographic",
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          138,
+          98
+        ],
+        "grid": "Some(PixelGrid { source: (320, 180), shift: [24576, 15789] })",
+        "left": 253,
+        "texel": [
+          131,
+          95
+        ],
+        "edge": "40000000000000000000000000000001",
+        "child": "40000000000000000000000000000003",
+        "child_texel": [
+          143,
+          100
+        ],
+        "center": "40000000000000000000000000000001",
+        "before": null
+      },
+      {
+        "frame": 3,
+        "generation": 2,
+        "dpi": 1.25,
+        "mode": "Pixel render",
+        "projection": "Orthographic",
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          138,
+          98
+        ],
+        "grid": "Some(PixelGrid { source: (320, 180), shift: [-7409, -24102] })",
+        "left": 232,
+        "texel": [
+          121,
+          95
+        ],
+        "edge": "40000000000000000000000000000001",
+        "child": "40000000000000000000000000000003",
+        "child_texel": [
+          138,
+          103
+        ],
+        "center": "40000000000000000000000000000001",
+        "before": null
+      },
+      {
+        "frame": 5,
+        "generation": 3,
+        "dpi": 1.5,
+        "mode": "3D preview",
+        "projection": "Orthographic",
+        "display": [
+          960,
+          540
+        ],
+        "origin": [
+          70,
+          63
+        ],
+        "grid": "None",
+        "left": 375,
+        "texel": [
+          375,
+          270
+        ],
+        "edge": "40000000000000000000000000000001",
+        "child": "40000000000000000000000000000003",
+        "child_texel": [
+          411,
+          279
+        ],
+        "center": "40000000000000000000000000000001",
+        "before": null
+      },
+      {
+        "frame": 6,
+        "generation": 4,
+        "dpi": 1,
+        "mode": "Pixel render",
+        "projection": "Orthographic",
+        "display": [
+          293,
+          164
+        ],
+        "origin": [
+          0,
+          10
+        ],
+        "grid": "Some(PixelGrid { source: (640, 360), shift: [-1, 23388] })",
+        "left": 114,
+        "texel": [
+          255,
+          185
+        ],
+        "edge": "40000000000000000000000000000001",
+        "child": "40000000000000000000000000000003",
+        "child_texel": [
+          279,
+          190
+        ],
+        "center": "40000000000000000000000000000001",
+        "before": null
+      },
+      {
+        "frame": 7,
+        "generation": 5,
+        "dpi": 1.25,
+        "mode": "Pixel render",
+        "projection": "Perspective",
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          138,
+          98
+        ],
+        "grid": "None",
+        "left": 256,
+        "texel": [
+          256,
+          180
+        ],
+        "edge": "40000000000000000000000000000001",
+        "child": "40000000000000000000000000000003",
+        "child_texel": [
+          276,
+          186
+        ],
+        "center": "40000000000000000000000000000001",
+        "before": null
+      },
+      {
+        "frame": 8,
+        "generation": 5,
+        "dpi": 1.25,
+        "mode": "3D preview",
+        "projection": "Perspective",
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          138,
+          98
+        ],
+        "grid": "None",
+        "left": 256,
+        "texel": [
+          256,
+          180
+        ],
+        "edge": "40000000000000000000000000000001",
+        "child": "40000000000000000000000000000003",
+        "child_texel": [
+          276,
+          186
+        ],
+        "center": "40000000000000000000000000000001",
+        "before": null
+      }
+    ],
+    "stale": {
+      "previous": 8,
+      "current": 9,
+      "revision": 2,
+      "old_hit_accepted": false,
+      "new_center": null
+    }
+  },
+  "dx12": {
+    "gpu": {
+      "backend": "Dx12",
+      "adapter": "NVIDIA GeForce RTX 3060 Ti",
+      "driver": "",
+      "adapter_limits": {
+        "max_texture_dimension_2d": 16384,
+        "max_color_attachments": 8,
+        "max_color_attachment_bytes_per_sample": 128,
+        "max_buffer_size": 2147483647,
+        "max_bind_groups": 8,
+        "max_uniform_buffer_binding_size": 65536
+      },
+      "device_limits": {
+        "max_texture_dimension_2d": 8192,
+        "max_color_attachments": 3,
+        "max_color_attachment_bytes_per_sample": 20,
+        "max_buffer_size": 268435456,
+        "max_bind_groups": 4,
+        "max_uniform_buffer_binding_size": 16384
+      },
+      "timestamps": "enabled",
+      "timestamp_supported": true,
+      "bc1_enabled": false,
+      "bc1_uploads": 0,
+      "compression_supported": {
+        "bc": true,
+        "etc2": false,
+        "astc": false
+      },
+      "attachments": [
+        "Rgba8UnormSrgb",
+        "Rgba8Unorm",
+        "R32Uint",
+        "Depth32Float"
+      ],
+      "surface_generation": 0,
+      "target_generation": 1,
+      "present_format": null
+    },
+    "frames": [
+      {
+        "frame": 1,
+        "generation": 2,
+        "dpi": 1.25,
+        "mode": "Pixel render",
+        "projection": "Orthographic",
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          138,
+          98
+        ],
+        "grid": "Some(PixelGrid { source: (320, 180), shift: [0, 11694] })",
+        "left": 250,
+        "texel": [
+          130,
+          95
+        ],
+        "edge": "40000000000000000000000000000001",
+        "child": "40000000000000000000000000000003",
+        "child_texel": [
+          142,
+          98
+        ],
+        "center": "40000000000000000000000000000001",
+        "before": null
+      },
+      {
+        "frame": 2,
+        "generation": 2,
+        "dpi": 1.25,
+        "mode": "Pixel render",
+        "projection": "Orthographic",
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          138,
+          98
+        ],
+        "grid": "Some(PixelGrid { source: (320, 180), shift: [24576, 15789] })",
+        "left": 253,
+        "texel": [
+          131,
+          95
+        ],
+        "edge": "40000000000000000000000000000001",
+        "child": "40000000000000000000000000000003",
+        "child_texel": [
+          143,
+          100
+        ],
+        "center": "40000000000000000000000000000001",
+        "before": null
+      },
+      {
+        "frame": 3,
+        "generation": 2,
+        "dpi": 1.25,
+        "mode": "Pixel render",
+        "projection": "Orthographic",
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          138,
+          98
+        ],
+        "grid": "Some(PixelGrid { source: (320, 180), shift: [-7409, -24102] })",
+        "left": 232,
+        "texel": [
+          121,
+          95
+        ],
+        "edge": "40000000000000000000000000000001",
+        "child": "40000000000000000000000000000003",
+        "child_texel": [
+          138,
+          103
+        ],
+        "center": "40000000000000000000000000000001",
+        "before": null
+      },
+      {
+        "frame": 5,
+        "generation": 3,
+        "dpi": 1.5,
+        "mode": "3D preview",
+        "projection": "Orthographic",
+        "display": [
+          960,
+          540
+        ],
+        "origin": [
+          70,
+          63
+        ],
+        "grid": "None",
+        "left": 375,
+        "texel": [
+          375,
+          270
+        ],
+        "edge": "40000000000000000000000000000001",
+        "child": "40000000000000000000000000000003",
+        "child_texel": [
+          411,
+          279
+        ],
+        "center": "40000000000000000000000000000001",
+        "before": null
+      },
+      {
+        "frame": 6,
+        "generation": 4,
+        "dpi": 1,
+        "mode": "Pixel render",
+        "projection": "Orthographic",
+        "display": [
+          293,
+          164
+        ],
+        "origin": [
+          0,
+          10
+        ],
+        "grid": "Some(PixelGrid { source: (640, 360), shift: [-1, 23388] })",
+        "left": 114,
+        "texel": [
+          255,
+          185
+        ],
+        "edge": "40000000000000000000000000000001",
+        "child": "40000000000000000000000000000003",
+        "child_texel": [
+          279,
+          190
+        ],
+        "center": "40000000000000000000000000000001",
+        "before": null
+      },
+      {
+        "frame": 7,
+        "generation": 5,
+        "dpi": 1.25,
+        "mode": "Pixel render",
+        "projection": "Perspective",
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          138,
+          98
+        ],
+        "grid": "None",
+        "left": 256,
+        "texel": [
+          256,
+          180
+        ],
+        "edge": "40000000000000000000000000000001",
+        "child": "40000000000000000000000000000003",
+        "child_texel": [
+          276,
+          186
+        ],
+        "center": "40000000000000000000000000000001",
+        "before": null
+      },
+      {
+        "frame": 8,
+        "generation": 5,
+        "dpi": 1.25,
+        "mode": "3D preview",
+        "projection": "Perspective",
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          138,
+          98
+        ],
+        "grid": "None",
+        "left": 256,
+        "texel": [
+          256,
+          180
+        ],
+        "edge": "40000000000000000000000000000001",
+        "child": "40000000000000000000000000000003",
+        "child_texel": [
+          276,
+          186
+        ],
+        "center": "40000000000000000000000000000001",
+        "before": null
+      }
+    ],
+    "stale": {
+      "previous": 8,
+      "current": 9,
+      "revision": 2,
+      "old_hit_accepted": false,
+      "new_center": null
+    }
+  }
+}

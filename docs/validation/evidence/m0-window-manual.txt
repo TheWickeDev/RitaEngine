@@ -1,0 +1,9 @@
+﻿Adapter: AdapterInfo { name: "NVIDIA GeForce RTX 3060 Ti", vendor: 4318, device: 9353, device_type: DiscreteGpu, device_pci_bus_id: "0000:2b:00.0", driver: "NVIDIA", driver_info: "616.56", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+RESIZE 1424x750
+RESIZE 960x600
+RESIZE 960x600
+RESIZE 1920x1057
+FOCUS released
+RESIZE 0x0
+RESIZE 1920x1057
+RESIZE 960x600

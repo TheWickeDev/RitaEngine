@@ -1,0 +1,59 @@
+{
+  "resolution": [
+    320,
+    180
+  ],
+  "lighting": {
+    "direction": [
+      0.75,
+      0.5,
+      -0.32
+    ],
+    "ambient": [
+      0.17,
+      0.19,
+      0.22
+    ],
+    "direct": [
+      0.78,
+      0.68,
+      0.58
+    ],
+    "ramp": [
+      0,
+      0.28,
+      1
+    ]
+  },
+  "outline": {
+    "width": 1,
+    "color": [
+      0.003,
+      0.004,
+      0.009
+    ],
+    "depth_threshold": 0.09,
+    "normal_cosine": 0.72
+  },
+  "shadow": {
+    "enabled": true,
+    "center": [
+      0,
+      1,
+      0
+    ],
+    "extent": 8,
+    "bias": 0.002,
+    "soft": false
+  },
+  "grading": {
+    "gain": [
+      0.87,
+      0.99,
+      1.12
+    ],
+    "saturation": 0.64,
+    "levels": 16,
+    "dither": true
+  }
+}

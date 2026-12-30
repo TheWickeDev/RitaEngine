@@ -21,7 +21,7 @@ bevy_transform.workspace = true
 bevy_asset.workspace = true
 bevy_time.workspace = true
 bevy_input.workspace = true
-wgpu = { workspace = true, optional = true }
+wgpu = { workspace = true, optional = true, features = ["dx12", "vulkan"] }
 pollster = { workspace = true, optional = true }
 
 [target.'cfg(windows)'.dependencies]

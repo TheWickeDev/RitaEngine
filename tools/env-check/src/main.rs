@@ -19,6 +19,7 @@ use bevy_transform::{TransformPlugin, components::*};
 #[derive(Resource, Default, Reflect)]
 struct TickCount(u32);
 
+/// Run core checks, followed by the optional GPU and native GPUI link checks.
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     check_bevy();
 
@@ -39,6 +40,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     Ok(())
 }
 
+/// Build a headless app and assert time, input, transforms, reflection and plugin resources.
 fn check_bevy() {
     let mut app = App::new();
     let step = Duration::from_millis(20);
@@ -102,6 +104,7 @@ fn check_bevy() {
     println!("PASS: fixed ticks, keyboard press/hold/release, mouse resources, parent transforms.");
 }
 
+/// Inject one synthetic Space transition for the headless input assertions.
 fn send_key(app: &mut App, window: Entity, state: ButtonState) {
     app.world_mut().write_message(KeyboardInput {
         key_code: KeyCode::Space,
@@ -114,6 +117,7 @@ fn send_key(app: &mut App, window: Entity, state: ButtonState) {
 }
 
 #[cfg(feature = "gpu")]
+/// Request a real GPU device and validate a WGSL compute pipeline without presentation.
 async fn check_gpu() -> Result<(), Box<dyn std::error::Error>> {
     let instance = wgpu::Instance::new(wgpu::InstanceDescriptor::new_without_display_handle());
     let adapter = instance

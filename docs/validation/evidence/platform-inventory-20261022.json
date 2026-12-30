@@ -1,0 +1,117 @@
+{
+    "schema_version":  1,
+    "captured_at_utc":  "2026-10-22T03:37:38.9281396Z",
+    "host":  {
+                 "os":  "Microsoft Windows 11 Pro",
+                 "version":  "10.0.22631",
+                 "architecture":  "64-bit",
+                 "is_64bit":  true
+             },
+    "rustc":  [
+                  "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+                  "binary: rustc",
+                  "commit-hash: 58cf8f9c35b355199727627d07ae34a4e2846d67",
+                  "commit-date: 2026-10-13",
+                  "host: x86_64-pc-windows-msvc",
+                  "release: 1.99.1",
+                  "LLVM version: 23.1.1"
+              ],
+    "installed_rust_targets":  [
+                                   "i686-pc-windows-msvc",
+                                   "x86_64-pc-windows-msvc"
+                               ],
+    "visual_studio_version":  "18.0",
+    "msvc_version":  "14.51.36231",
+    "windows_sdk_version":  "10.0.26100.0\\",
+    "msvc_x86_linker_exists":  true,
+    "tools":  [
+                  {
+                      "name":  "cargo",
+                      "found":  true,
+                      "path":  "C:\\Users\\Wicked\\.cargo\\bin\\cargo.exe"
+                  },
+                  {
+                      "name":  "cl",
+                      "found":  true,
+                      "path":  "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\cl.exe"
+                  },
+                  {
+                      "name":  "link",
+                      "found":  true,
+                      "path":  "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe"
+                  },
+                  {
+                      "name":  "rc",
+                      "found":  true,
+                      "path":  "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x64\\rc.exe"
+                  },
+                  {
+                      "name":  "cmake",
+                      "found":  true,
+                      "path":  "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin\\cmake.exe"
+                  },
+                  {
+                      "name":  "ninja",
+                      "found":  true,
+                      "path":  "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja\\ninja.exe"
+                  },
+                  {
+                      "name":  "adb",
+                      "found":  false,
+                      "path":  null
+                  },
+                  {
+                      "name":  "sdkmanager",
+                      "found":  false,
+                      "path":  null
+                  },
+                  {
+                      "name":  "java",
+                      "found":  true,
+                      "path":  "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path\\java.exe"
+                  },
+                  {
+                      "name":  "gradle",
+                      "found":  false,
+                      "path":  null
+                  },
+                  {
+                      "name":  "wsl",
+                      "found":  true,
+                      "path":  "C:\\Windows\\system32\\wsl.exe"
+                  },
+                  {
+                      "name":  "docker",
+                      "found":  false,
+                      "path":  null
+                  },
+                  {
+                      "name":  "ssh",
+                      "found":  true,
+                      "path":  "C:\\Windows\\System32\\OpenSSH\\ssh.exe"
+                  }
+              ],
+    "android_sdk_candidates":  [
+                                   {
+                                       "path":  "C:\\Users\\Wicked\\AppData\\Local\\Android\\Sdk",
+                                       "exists":  false,
+                                       "ndk_versions":  [
+
+                                                        ],
+                                       "platforms":  [
+
+                                                     ]
+                                   }
+                               ],
+    "gpu":  [
+                {
+                    "Name":  "NVIDIA GeForce RTX 3060 Ti",
+                    "DriverVersion":  "32.0.16.1656"
+                }
+            ],
+    "limits":  [
+                   "PATH and standard SDK location inspection only; found tools are not build proof.",
+                   "No remote hosts, mobile devices, WSL distributions, credentials or console SDKs were queried.",
+                   "Minimum supported OS/GPU/SDK remains unqualified until per-target execution tests."
+               ]
+}

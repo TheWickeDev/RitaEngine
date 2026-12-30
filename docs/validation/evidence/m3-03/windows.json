@@ -1,0 +1,428 @@
+{
+  "preview": {
+    "transaction_id": "gate-01",
+    "committed": false,
+    "expected_revision": 0,
+    "revision": 0,
+    "next_revision": 1,
+    "changes": [
+      {
+        "target": "40000000000000000000000000000001",
+        "component": "rita.transform",
+        "field": "translation",
+        "before": [
+          0,
+          1.5,
+          0
+        ],
+        "after": [
+          0.25,
+          1.5,
+          0
+        ]
+      },
+      {
+        "target": "40000000000000000000000000000005",
+        "component": "rita.mesh_instance",
+        "field": "material",
+        "before": "2000000000000000000000000000000f",
+        "after": "20000000000000000000000000000001"
+      }
+    ]
+  },
+  "commit": {
+    "transaction_id": "gate-01",
+    "committed": true,
+    "expected_revision": 0,
+    "revision": 1,
+    "next_revision": 1,
+    "changes": [
+      {
+        "target": "40000000000000000000000000000001",
+        "component": "rita.transform",
+        "field": "translation",
+        "before": [
+          0,
+          1.5,
+          0
+        ],
+        "after": [
+          0.25,
+          1.5,
+          0
+        ]
+      },
+      {
+        "target": "40000000000000000000000000000005",
+        "component": "rita.mesh_instance",
+        "field": "material",
+        "before": "2000000000000000000000000000000f",
+        "after": "20000000000000000000000000000001"
+      }
+    ]
+  },
+  "errors": [
+    "Error: stale source: read a new snapshot",
+    "Error: transaction gate-01 command[1] 00000000000000000000000000000000 rita.mesh_instance.material",
+    "",
+    "Caused by:",
+    "    unknown target 00000000000000000000000000000000"
+  ],
+  "savedCopy": {
+    "revision": 0,
+    "history_depth": 0,
+    "source": "463dda18b5803c74ad5137e31a4e13ea183fb320cd150e6c2e3e2548eabfbab7",
+    "source_version": 2,
+    "schema": 2,
+    "kind": "template",
+    "diagnostics": [
+      "40000000000000000000000000000001: preserved unknown component sample.gate v3"
+    ],
+    "edit_entities": 5,
+    "name": "Gate",
+    "scene": "gate-r1.scene",
+    "assets": "assets",
+    "backend": "vulkan",
+    "resolution": [
+      320,
+      180
+    ],
+    "nodes": 5,
+    "visible": 5,
+    "files": [
+      [
+        "gate-r1.scene",
+        2074
+      ],
+      [
+        "pixel.material",
+        1803
+      ]
+    ]
+  },
+  "vulkan": {
+    "events": [
+      "READY step=0 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=1",
+      "SMOKE step=1 frame=1 area=(836, 529)",
+      "READY step=1 mode=3D preview resolution=(320, 180) display=(640, 360) generation=1",
+      "SMOKE step=2 frame=2 area=(836, 529)",
+      "READY step=2 mode=Pixel render resolution=(640, 360) display=(640, 360) generation=1",
+      "SMOKE step=3 frame=4 area=(652, 405)",
+      "Open failed   ·   choose a .rita project",
+      "READY step=3 mode=Pixel render resolution=(640, 360) display=(640, 360) generation=1",
+      "SMOKE step=4 frame=4 area=(652, 405)",
+      "READY step=4 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=5 frame=1 area=(652, 405)",
+      "READY step=5 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=6 frame=1 area=(652, 405)",
+      "Edit rejected   ·   stale revision: expected 0, current 1",
+      "READY step=6 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "Edit rejected   ·   transaction ui-2-1 command[0] 00000000000000000000000000000000 rita.transform.translation: unknown target 00000000000000000000000000000000",
+      "SMOKE step=7 frame=2 area=(652, 405)",
+      "READY step=7 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=8 frame=2 area=(652, 405)"
+    ],
+    "report": {
+      "smoke_steps": 8,
+      "viewport": {
+        "project": {
+          "revision": 1,
+          "history_depth": 1,
+          "source": "12c6c826e26620357ca133d45869a2c8a0bb9275a3e1029477196e54e73832b5",
+          "source_version": 2,
+          "schema": 2,
+          "kind": "template",
+          "diagnostics": [
+            "40000000000000000000000000000001: preserved unknown component sample.gate v3"
+          ],
+          "edit_entities": 5,
+          "name": "Gate",
+          "scene": "gate.scene",
+          "assets": "assets",
+          "backend": "vulkan",
+          "resolution": [
+            320,
+            180
+          ],
+          "nodes": 5,
+          "visible": 5,
+          "files": [
+            [
+              "gate.scene",
+              2013
+            ],
+            [
+              "pixel.material",
+              1803
+            ]
+          ]
+        },
+        "generation": 2,
+        "frame": 2,
+        "mode": "Pixel render",
+        "area": [
+          652,
+          405
+        ],
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          6,
+          22
+        ],
+        "scale": 1,
+        "capabilities": {
+          "backend": "Vulkan",
+          "adapter": "NVIDIA GeForce RTX 3060 Ti",
+          "driver": "621.14",
+          "adapter_limits": {
+            "max_texture_dimension_2d": 32768,
+            "max_color_attachments": 8,
+            "max_color_attachment_bytes_per_sample": 128,
+            "max_buffer_size": 4294967295,
+            "max_bind_groups": 8,
+            "max_uniform_buffer_binding_size": 65536
+          },
+          "device_limits": {
+            "max_texture_dimension_2d": 8192,
+            "max_color_attachments": 3,
+            "max_color_attachment_bytes_per_sample": 20,
+            "max_buffer_size": 268435456,
+            "max_bind_groups": 4,
+            "max_uniform_buffer_binding_size": 16384
+          },
+          "timestamps": "enabled",
+          "timestamp_supported": true,
+          "bc1_enabled": false,
+          "bc1_uploads": 0,
+          "compression_supported": {
+            "bc": true,
+            "etc2": false,
+            "astc": false
+          },
+          "attachments": [
+            "Rgba8UnormSrgb",
+            "Rgba8Unorm",
+            "R32Uint",
+            "Depth32Float"
+          ],
+          "surface_generation": 0,
+          "target_generation": 2,
+          "present_format": null
+        }
+      }
+    }
+  },
+  "dx12": {
+    "events": [
+      "READY step=0 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=1",
+      "SMOKE step=1 frame=1 area=(836, 529)",
+      "READY step=1 mode=3D preview resolution=(320, 180) display=(640, 360) generation=1",
+      "SMOKE step=2 frame=2 area=(836, 529)",
+      "READY step=2 mode=Pixel render resolution=(640, 360) display=(640, 360) generation=1",
+      "SMOKE step=3 frame=4 area=(652, 405)",
+      "Open failed   ·   choose a .rita project",
+      "READY step=3 mode=Pixel render resolution=(640, 360) display=(640, 360) generation=1",
+      "SMOKE step=4 frame=4 area=(652, 405)",
+      "READY step=4 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=5 frame=1 area=(652, 405)",
+      "READY step=5 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=6 frame=1 area=(652, 405)",
+      "Edit rejected   ·   stale revision: expected 0, current 1",
+      "READY step=6 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "Edit rejected   ·   transaction ui-2-1 command[0] 00000000000000000000000000000000 rita.transform.translation: unknown target 00000000000000000000000000000000",
+      "SMOKE step=7 frame=2 area=(652, 405)",
+      "READY step=7 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=8 frame=2 area=(652, 405)"
+    ],
+    "report": {
+      "smoke_steps": 8,
+      "viewport": {
+        "project": {
+          "revision": 1,
+          "history_depth": 1,
+          "source": "12c6c826e26620357ca133d45869a2c8a0bb9275a3e1029477196e54e73832b5",
+          "source_version": 2,
+          "schema": 2,
+          "kind": "template",
+          "diagnostics": [
+            "40000000000000000000000000000001: preserved unknown component sample.gate v3"
+          ],
+          "edit_entities": 5,
+          "name": "Gate",
+          "scene": "gate.scene",
+          "assets": "assets",
+          "backend": "dx12",
+          "resolution": [
+            320,
+            180
+          ],
+          "nodes": 5,
+          "visible": 5,
+          "files": [
+            [
+              "gate.scene",
+              2013
+            ],
+            [
+              "pixel.material",
+              1803
+            ]
+          ]
+        },
+        "generation": 2,
+        "frame": 2,
+        "mode": "Pixel render",
+        "area": [
+          652,
+          405
+        ],
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          6,
+          22
+        ],
+        "scale": 1,
+        "capabilities": {
+          "backend": "Dx12",
+          "adapter": "NVIDIA GeForce RTX 3060 Ti",
+          "driver": "",
+          "adapter_limits": {
+            "max_texture_dimension_2d": 16384,
+            "max_color_attachments": 8,
+            "max_color_attachment_bytes_per_sample": 128,
+            "max_buffer_size": 2147483647,
+            "max_bind_groups": 8,
+            "max_uniform_buffer_binding_size": 65536
+          },
+          "device_limits": {
+            "max_texture_dimension_2d": 8192,
+            "max_color_attachments": 3,
+            "max_color_attachment_bytes_per_sample": 20,
+            "max_buffer_size": 268435456,
+            "max_bind_groups": 4,
+            "max_uniform_buffer_binding_size": 16384
+          },
+          "timestamps": "enabled",
+          "timestamp_supported": true,
+          "bc1_enabled": false,
+          "bc1_uploads": 0,
+          "compression_supported": {
+            "bc": true,
+            "etc2": false,
+            "astc": false
+          },
+          "attachments": [
+            "Rgba8UnormSrgb",
+            "Rgba8Unorm",
+            "R32Uint",
+            "Depth32Float"
+          ],
+          "surface_generation": 0,
+          "target_generation": 2,
+          "present_format": null
+        }
+      }
+    }
+  },
+  "ui-final": {
+    "events": [],
+    "report": {
+      "smoke_steps": 0,
+      "viewport": {
+        "project": {
+          "revision": 1,
+          "history_depth": 1,
+          "source": "12c6c826e26620357ca133d45869a2c8a0bb9275a3e1029477196e54e73832b5",
+          "source_version": 2,
+          "schema": 2,
+          "kind": "template",
+          "diagnostics": [
+            "40000000000000000000000000000001: preserved unknown component sample.gate v3"
+          ],
+          "edit_entities": 5,
+          "name": "Gate",
+          "scene": "gate.scene",
+          "assets": "assets",
+          "backend": "vulkan",
+          "resolution": [
+            320,
+            180
+          ],
+          "nodes": 5,
+          "visible": 5,
+          "files": [
+            [
+              "gate.scene",
+              2013
+            ],
+            [
+              "pixel.material",
+              1803
+            ]
+          ]
+        },
+        "generation": 1,
+        "frame": 2,
+        "mode": "Pixel render",
+        "area": [
+          836,
+          529
+        ],
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          98,
+          84
+        ],
+        "scale": 1,
+        "capabilities": {
+          "backend": "Vulkan",
+          "adapter": "NVIDIA GeForce RTX 3060 Ti",
+          "driver": "621.14",
+          "adapter_limits": {
+            "max_texture_dimension_2d": 32768,
+            "max_color_attachments": 8,
+            "max_color_attachment_bytes_per_sample": 128,
+            "max_buffer_size": 4294967295,
+            "max_bind_groups": 8,
+            "max_uniform_buffer_binding_size": 65536
+          },
+          "device_limits": {
+            "max_texture_dimension_2d": 8192,
+            "max_color_attachments": 3,
+            "max_color_attachment_bytes_per_sample": 20,
+            "max_buffer_size": 268435456,
+            "max_bind_groups": 4,
+            "max_uniform_buffer_binding_size": 16384
+          },
+          "timestamps": "enabled",
+          "timestamp_supported": true,
+          "bc1_enabled": false,
+          "bc1_uploads": 0,
+          "compression_supported": {
+            "bc": true,
+            "etc2": false,
+            "astc": false
+          },
+          "attachments": [
+            "Rgba8UnormSrgb",
+            "Rgba8Unorm",
+            "R32Uint",
+            "Depth32Float"
+          ],
+          "surface_generation": 0,
+          "target_generation": 2,
+          "present_format": null
+        }
+      }
+    }
+  }
+}

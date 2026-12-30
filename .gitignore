@@ -17,3 +17,4 @@
 /.aws/
 Thumbs.db
 Desktop.ini
+.rita-import.lock

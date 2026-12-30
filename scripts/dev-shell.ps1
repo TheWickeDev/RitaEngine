@@ -1,7 +1,7 @@
 # Dot-source this script: . .\scripts\dev-shell.ps1
 # Changes only the current process environment; no persistent system PATH edits.
 [CmdletBinding()]
-param()
+param([ValidateSet('x64','x86')][string]$TargetArch = 'x64')
 
 $ErrorActionPreference = 'Stop'
 if ($env:OS -ne 'Windows_NT') {
@@ -18,7 +18,7 @@ if (-not $ritaVsRoot) {
 }
 
 Import-Module (Join-Path $ritaVsRoot 'Common7\Tools\Microsoft.VisualStudio.DevShell.dll')
-Enter-VsDevShell -VsInstallPath $ritaVsRoot -SkipAutomaticLocation -DevCmdArguments '-arch=x64 -host_arch=x64' | Out-Null
+Enter-VsDevShell -VsInstallPath $ritaVsRoot -SkipAutomaticLocation -DevCmdArguments "-arch=$TargetArch -host_arch=x64" | Out-Null
 
 $ritaCargoRoot = if ($env:CARGO_HOME) { $env:CARGO_HOME } else { Join-Path $env:USERPROFILE '.cargo' }
 $ritaPaths = @(
@@ -32,4 +32,4 @@ foreach ($ritaPath in $ritaPaths) {
         $env:PATH = "$ritaPath;$env:PATH"
     }
 }
-Write-Host 'RitaEngine development environment: Rust + MSVC x64 + Windows SDK + CMake + Ninja.'
+Write-Host "RitaEngine development environment: Rust x64 host + MSVC $TargetArch target + Windows SDK + CMake + Ninja."

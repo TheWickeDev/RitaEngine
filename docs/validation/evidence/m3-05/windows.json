@@ -1,0 +1,739 @@
+{
+  "vulkan": {
+    "smoke_steps": 16,
+    "viewport": {
+      "project": {
+        "revision": 8,
+        "history_depth": 8,
+        "source": "58f4ffde5a8e9fd624b809ef084b4fe103b699c13a0498a2608a6c652cdc1e8b",
+        "source_version": 2,
+        "schema": 2,
+        "kind": "template",
+        "diagnostics": [],
+        "edit_entities": 5,
+        "name": "Gate",
+        "scene": "gate.scene",
+        "assets": "assets",
+        "backend": "vulkan",
+        "resolution": [
+          320,
+          180
+        ],
+        "nodes": 5,
+        "visible": 5,
+        "files": [
+          [
+            "gate.scene",
+            2013
+          ],
+          [
+            "pixel.material",
+            1803
+          ]
+        ]
+      },
+      "generation": 2,
+      "frame": 9,
+      "mode": "Pixel render",
+      "area": [
+        610,
+        405
+      ],
+      "display": [
+        320,
+        180
+      ],
+      "origin": [
+        145,
+        112
+      ],
+      "scale": 1,
+      "capabilities": {
+        "backend": "Vulkan",
+        "adapter": "NVIDIA GeForce RTX 3060 Ti",
+        "driver": "621.14",
+        "adapter_limits": {
+          "max_texture_dimension_2d": 32768,
+          "max_color_attachments": 8,
+          "max_color_attachment_bytes_per_sample": 128,
+          "max_buffer_size": 4294967295,
+          "max_bind_groups": 8,
+          "max_uniform_buffer_binding_size": 65536
+        },
+        "device_limits": {
+          "max_texture_dimension_2d": 8192,
+          "max_color_attachments": 3,
+          "max_color_attachment_bytes_per_sample": 20,
+          "max_buffer_size": 268435456,
+          "max_bind_groups": 4,
+          "max_uniform_buffer_binding_size": 16384
+        },
+        "timestamps": "enabled",
+        "timestamp_supported": true,
+        "bc1_enabled": false,
+        "bc1_uploads": 0,
+        "compression_supported": {
+          "bc": true,
+          "etc2": false,
+          "astc": false
+        },
+        "attachments": [
+          "Rgba8UnormSrgb",
+          "Rgba8Unorm",
+          "R32Uint",
+          "Depth32Float"
+        ],
+        "surface_generation": 0,
+        "target_generation": 3,
+        "present_format": null
+      }
+    }
+  },
+  "dx12": {
+    "smoke_steps": 16,
+    "viewport": {
+      "project": {
+        "revision": 8,
+        "history_depth": 8,
+        "source": "58f4ffde5a8e9fd624b809ef084b4fe103b699c13a0498a2608a6c652cdc1e8b",
+        "source_version": 2,
+        "schema": 2,
+        "kind": "template",
+        "diagnostics": [],
+        "edit_entities": 5,
+        "name": "Gate",
+        "scene": "gate.scene",
+        "assets": "assets",
+        "backend": "dx12",
+        "resolution": [
+          320,
+          180
+        ],
+        "nodes": 5,
+        "visible": 5,
+        "files": [
+          [
+            "gate.scene",
+            2013
+          ],
+          [
+            "pixel.material",
+            1803
+          ]
+        ]
+      },
+      "generation": 2,
+      "frame": 9,
+      "mode": "Pixel render",
+      "area": [
+        610,
+        405
+      ],
+      "display": [
+        320,
+        180
+      ],
+      "origin": [
+        145,
+        112
+      ],
+      "scale": 1,
+      "capabilities": {
+        "backend": "Dx12",
+        "adapter": "NVIDIA GeForce RTX 3060 Ti",
+        "driver": "",
+        "adapter_limits": {
+          "max_texture_dimension_2d": 16384,
+          "max_color_attachments": 8,
+          "max_color_attachment_bytes_per_sample": 128,
+          "max_buffer_size": 2147483647,
+          "max_bind_groups": 8,
+          "max_uniform_buffer_binding_size": 65536
+        },
+        "device_limits": {
+          "max_texture_dimension_2d": 8192,
+          "max_color_attachments": 3,
+          "max_color_attachment_bytes_per_sample": 20,
+          "max_buffer_size": 268435456,
+          "max_bind_groups": 4,
+          "max_uniform_buffer_binding_size": 16384
+        },
+        "timestamps": "enabled",
+        "timestamp_supported": true,
+        "bc1_enabled": false,
+        "bc1_uploads": 0,
+        "compression_supported": {
+          "bc": true,
+          "etc2": false,
+          "astc": false
+        },
+        "attachments": [
+          "Rgba8UnormSrgb",
+          "Rgba8Unorm",
+          "R32Uint",
+          "Depth32Float"
+        ],
+        "surface_generation": 0,
+        "target_generation": 3,
+        "present_format": null
+      }
+    }
+  },
+  "ui": {
+    "smoke_steps": 0,
+    "viewport": {
+      "project": {
+        "revision": 3,
+        "history_depth": 3,
+        "source": "2430a4fa1ec71845f40c22e6968f5d75e074dc67e0cbd3fbf9c23f064547a2f8",
+        "source_version": 2,
+        "schema": 2,
+        "kind": "template",
+        "diagnostics": [
+          "40000000000000000000000000000001: preserved unknown component sample.gate v3"
+        ],
+        "edit_entities": 5,
+        "name": "Gate",
+        "scene": "gate.scene",
+        "assets": "assets",
+        "backend": "vulkan",
+        "resolution": [
+          320,
+          180
+        ],
+        "nodes": 5,
+        "visible": 5,
+        "files": [
+          [
+            "gate.scene",
+            2013
+          ],
+          [
+            "pixel.material",
+            1803
+          ]
+        ]
+      },
+      "generation": 1,
+      "frame": 4,
+      "mode": "Pixel render",
+      "area": [
+        808,
+        529
+      ],
+      "display": [
+        640,
+        360
+      ],
+      "origin": [
+        84,
+        84
+      ],
+      "scale": 1,
+      "capabilities": {
+        "backend": "Vulkan",
+        "adapter": "NVIDIA GeForce RTX 3060 Ti",
+        "driver": "621.14",
+        "adapter_limits": {
+          "max_texture_dimension_2d": 32768,
+          "max_color_attachments": 8,
+          "max_color_attachment_bytes_per_sample": 128,
+          "max_buffer_size": 4294967295,
+          "max_bind_groups": 8,
+          "max_uniform_buffer_binding_size": 65536
+        },
+        "device_limits": {
+          "max_texture_dimension_2d": 8192,
+          "max_color_attachments": 3,
+          "max_color_attachment_bytes_per_sample": 20,
+          "max_buffer_size": 268435456,
+          "max_bind_groups": 4,
+          "max_uniform_buffer_binding_size": 16384
+        },
+        "timestamps": "enabled",
+        "timestamp_supported": true,
+        "bc1_enabled": false,
+        "bc1_uploads": 0,
+        "compression_supported": {
+          "bc": true,
+          "etc2": false,
+          "astc": false
+        },
+        "attachments": [
+          "Rgba8UnormSrgb",
+          "Rgba8Unorm",
+          "R32Uint",
+          "Depth32Float"
+        ],
+        "surface_generation": 0,
+        "target_generation": 3,
+        "present_format": null
+      }
+    }
+  },
+  "review": {
+    "smoke_steps": 0,
+    "viewport": {
+      "project": {
+        "revision": 0,
+        "history_depth": 0,
+        "source": "5f96df818552dca821884781326ac4b805d8c9f821e36293f057dad1da7059fd",
+        "source_version": 2,
+        "schema": 2,
+        "kind": "template",
+        "diagnostics": [],
+        "edit_entities": 5,
+        "name": "Gate",
+        "scene": "gate-r3.scene",
+        "assets": "assets",
+        "backend": "vulkan",
+        "resolution": [
+          320,
+          180
+        ],
+        "nodes": 5,
+        "visible": 5,
+        "files": [
+          [
+            "gate-r3.scene",
+            2233
+          ],
+          [
+            "pixel.material",
+            1803
+          ]
+        ]
+      },
+      "generation": 1,
+      "frame": 1,
+      "mode": "Pixel render",
+      "area": [
+        808,
+        529
+      ],
+      "display": [
+        640,
+        360
+      ],
+      "origin": [
+        84,
+        84
+      ],
+      "scale": 1,
+      "capabilities": {
+        "backend": "Vulkan",
+        "adapter": "NVIDIA GeForce RTX 3060 Ti",
+        "driver": "621.14",
+        "adapter_limits": {
+          "max_texture_dimension_2d": 32768,
+          "max_color_attachments": 8,
+          "max_color_attachment_bytes_per_sample": 128,
+          "max_buffer_size": 4294967295,
+          "max_bind_groups": 8,
+          "max_uniform_buffer_binding_size": 65536
+        },
+        "device_limits": {
+          "max_texture_dimension_2d": 8192,
+          "max_color_attachments": 3,
+          "max_color_attachment_bytes_per_sample": 20,
+          "max_buffer_size": 268435456,
+          "max_bind_groups": 4,
+          "max_uniform_buffer_binding_size": 16384
+        },
+        "timestamps": "enabled",
+        "timestamp_supported": true,
+        "bc1_enabled": false,
+        "bc1_uploads": 0,
+        "compression_supported": {
+          "bc": true,
+          "etc2": false,
+          "astc": false
+        },
+        "attachments": [
+          "Rgba8UnormSrgb",
+          "Rgba8Unorm",
+          "R32Uint",
+          "Depth32Float"
+        ],
+        "surface_generation": 0,
+        "target_generation": 1,
+        "present_format": null
+      }
+    }
+  },
+  "preview": {
+    "transaction_id": "inspector-5",
+    "committed": false,
+    "expected_revision": 0,
+    "revision": 0,
+    "next_revision": 1,
+    "changes": [
+      {
+        "target": "40000000000000000000000000000001",
+        "component": "rita.transform",
+        "field": "rotation_degrees",
+        "before": [
+          0,
+          0,
+          0
+        ],
+        "after": [
+          0,
+          35,
+          0
+        ]
+      },
+      {
+        "target": "scene",
+        "component": "rita.camera",
+        "field": "projection",
+        "before": "Orthographic",
+        "after": "Perspective"
+      },
+      {
+        "target": "scene",
+        "component": "rita.camera",
+        "field": "zoom",
+        "before": 1,
+        "after": 1.25
+      },
+      {
+        "target": "2000000000000000000000000000000a",
+        "component": "rita.material",
+        "field": "base_color",
+        "before": [
+          0.03500000014901161,
+          0.3199999928474426,
+          0.3700000047683716,
+          1
+        ],
+        "after": [
+          1,
+          0.5,
+          0,
+          1
+        ]
+      },
+      {
+        "target": "40000000000000000000000000000001",
+        "component": "sample.gate",
+        "field": "opening",
+        "before": 0,
+        "after": 0.75
+      }
+    ]
+  },
+  "apply": {
+    "transaction_id": "inspector-5",
+    "committed": true,
+    "expected_revision": 0,
+    "revision": 1,
+    "next_revision": 1,
+    "changes": [
+      {
+        "target": "40000000000000000000000000000001",
+        "component": "rita.transform",
+        "field": "rotation_degrees",
+        "before": [
+          0,
+          0,
+          0
+        ],
+        "after": [
+          0,
+          35,
+          0
+        ]
+      },
+      {
+        "target": "scene",
+        "component": "rita.camera",
+        "field": "projection",
+        "before": "Orthographic",
+        "after": "Perspective"
+      },
+      {
+        "target": "scene",
+        "component": "rita.camera",
+        "field": "zoom",
+        "before": 1,
+        "after": 1.25
+      },
+      {
+        "target": "2000000000000000000000000000000a",
+        "component": "rita.material",
+        "field": "base_color",
+        "before": [
+          0.03500000014901161,
+          0.3199999928474426,
+          0.3700000047683716,
+          1
+        ],
+        "after": [
+          1,
+          0.5,
+          0,
+          1
+        ]
+      },
+      {
+        "target": "40000000000000000000000000000001",
+        "component": "sample.gate",
+        "field": "opening",
+        "before": 0,
+        "after": 0.75
+      }
+    ]
+  },
+  "reopen": {
+    "source": "5f96df818552dca821884781326ac4b805d8c9f821e36293f057dad1da7059fd",
+    "revision": 0,
+    "history_depth": 0,
+    "scene": {
+      "version": 2,
+      "kind": "template",
+      "pixel_profile": {
+        "resolution": null,
+        "lighting": {
+          "direction": [
+            -0.35,
+            0.85,
+            0.5
+          ],
+          "ambient": [
+            0.52,
+            0.52,
+            0.52
+          ],
+          "direct": [
+            0.54,
+            0.54,
+            0.54
+          ],
+          "ramp": []
+        },
+        "shadow": {
+          "enabled": false,
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "extent": 8,
+          "bias": 0.003,
+          "soft": true
+        },
+        "outline": {
+          "width": 0,
+          "color": [
+            0.01,
+            0.015,
+            0.025
+          ],
+          "depth_threshold": 0.12,
+          "normal_cosine": 0.65
+        }
+      },
+      "materials": "pixel.material",
+      "camera": {
+        "target": [
+          0,
+          1.7,
+          0
+        ],
+        "yaw": 0.44,
+        "pitch": 0.28,
+        "zoom": 1,
+        "projection": "Perspective"
+      },
+      "material_overrides": {
+        "2000000000000000000000000000000a": {
+          "base_color": [
+            0.89126205,
+            0.19046287,
+            0.13035227,
+            1
+          ]
+        }
+      },
+      "nodes": [
+        {
+          "id": "40000000000000000000000000000001",
+          "parent": null,
+          "components": [
+            {
+              "type": "rita.transform",
+              "version": 1,
+              "data": {
+                "translation": [
+                  0,
+                  1.5,
+                  0
+                ],
+                "scale": [
+                  2,
+                  3,
+                  0.32
+                ]
+              }
+            },
+            {
+              "type": "rita.mesh_instance",
+              "version": 1,
+              "data": {
+                "mesh": "cube",
+                "material": "2000000000000000000000000000000a",
+                "layers": 2
+              }
+            },
+            {
+              "type": "sample.gate",
+              "version": 3,
+              "data": {
+                "opening": 1,
+                "label": "Gate A"
+              }
+            }
+          ]
+        },
+        {
+          "id": "40000000000000000000000000000002",
+          "parent": "40000000000000000000000000000001",
+          "components": [
+            {
+              "type": "rita.transform",
+              "version": 1,
+              "data": {
+                "translation": [
+                  0,
+                  0.55,
+                  0
+                ],
+                "scale": [
+                  1.45,
+                  0.11,
+                  1.8
+                ]
+              }
+            },
+            {
+              "type": "rita.mesh_instance",
+              "version": 1,
+              "data": {
+                "mesh": "cube",
+                "material": "20000000000000000000000000000008",
+                "layers": 2
+              }
+            }
+          ]
+        },
+        {
+          "id": "40000000000000000000000000000003",
+          "parent": "40000000000000000000000000000001",
+          "components": [
+            {
+              "type": "rita.transform",
+              "version": 1,
+              "data": {
+                "translation": [
+                  -0.58,
+                  0,
+                  0
+                ],
+                "scale": [
+                  0.16,
+                  1,
+                  1.6
+                ]
+              }
+            },
+            {
+              "type": "rita.mesh_instance",
+              "version": 1,
+              "data": {
+                "mesh": "cube",
+                "material": "20000000000000000000000000000008",
+                "layers": 2
+              }
+            }
+          ]
+        },
+        {
+          "id": "40000000000000000000000000000004",
+          "parent": "40000000000000000000000000000001",
+          "components": [
+            {
+              "type": "rita.transform",
+              "version": 1,
+              "data": {
+                "translation": [
+                  0.58,
+                  0,
+                  0
+                ],
+                "scale": [
+                  0.16,
+                  1,
+                  1.6
+                ]
+              }
+            },
+            {
+              "type": "rita.mesh_instance",
+              "version": 1,
+              "data": {
+                "mesh": "cube",
+                "material": "20000000000000000000000000000008",
+                "layers": 2
+              }
+            }
+          ]
+        },
+        {
+          "id": "40000000000000000000000000000005",
+          "parent": "40000000000000000000000000000001",
+          "components": [
+            {
+              "type": "rita.transform",
+              "version": 1,
+              "data": {
+                "translation": [
+                  0,
+                  0.24,
+                  0.51
+                ],
+                "scale": [
+                  0.44,
+                  0.055,
+                  0.1
+                ]
+              }
+            },
+            {
+              "type": "rita.mesh_instance",
+              "version": 1,
+              "data": {
+                "mesh": "cube",
+                "material": "2000000000000000000000000000000f",
+                "layers": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "camera": {
+      "target": [
+        0,
+        1.7,
+        0
+      ],
+      "yaw": 0.44,
+      "pitch": 0.28,
+      "zoom": 1,
+      "projection": "Perspective"
+    },
+    "diagnostics": []
+  },
+  "rejected": "Error: transaction inspector-5 command[4] 40000000000000000000000000000001 sample.gate.label\r\n\r\nCaused by:\r\n    read-only field label\r\n"
+}

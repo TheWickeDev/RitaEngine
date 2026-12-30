@@ -1,0 +1,117 @@
+{
+  "local": {
+    "passed": 29,
+    "ignored": 3,
+    "assets": [
+      "binary_model",
+      "reject_bad_models",
+      "model_template",
+      "stale_jobs",
+      "model_round_trip"
+    ]
+  },
+  "tests": {
+    "passed": 117,
+    "ignored": 24
+  },
+  "x86": {
+    "passed": 70,
+    "ignored": 0
+  },
+  "vulkan": {
+    "passed": 3,
+    "ignored": 0,
+    "gpu": {
+      "backend": "Vulkan",
+      "adapter": "NVIDIA GeForce RTX 3060 Ti",
+      "driver": "621.14",
+      "adapter_limits": {
+        "max_texture_dimension_2d": 32768,
+        "max_color_attachments": 8,
+        "max_color_attachment_bytes_per_sample": 128,
+        "max_buffer_size": 4294967295,
+        "max_bind_groups": 8,
+        "max_uniform_buffer_binding_size": 65536
+      },
+      "device_limits": {
+        "max_texture_dimension_2d": 8192,
+        "max_color_attachments": 3,
+        "max_color_attachment_bytes_per_sample": 20,
+        "max_buffer_size": 268435456,
+        "max_bind_groups": 4,
+        "max_uniform_buffer_binding_size": 16384
+      },
+      "timestamps": "enabled",
+      "timestamp_supported": true,
+      "bc1_enabled": false,
+      "bc1_uploads": 0,
+      "compression_supported": {
+        "bc": true,
+        "etc2": false,
+        "astc": false
+      },
+      "attachments": [
+        "Rgba8UnormSrgb",
+        "Rgba8Unorm",
+        "R32Uint",
+        "Depth32Float"
+      ],
+      "surface_generation": 0,
+      "target_generation": 1,
+      "present_format": null
+    },
+    "model": "vulkan changed=2592 pick=Fin undo=identical redo=identical reimport=blue"
+  },
+  "dx12": {
+    "passed": 3,
+    "ignored": 0,
+    "gpu": {
+      "backend": "Dx12",
+      "adapter": "NVIDIA GeForce RTX 3060 Ti",
+      "driver": "",
+      "adapter_limits": {
+        "max_texture_dimension_2d": 16384,
+        "max_color_attachments": 8,
+        "max_color_attachment_bytes_per_sample": 128,
+        "max_buffer_size": 2147483647,
+        "max_bind_groups": 8,
+        "max_uniform_buffer_binding_size": 65536
+      },
+      "device_limits": {
+        "max_texture_dimension_2d": 8192,
+        "max_color_attachments": 3,
+        "max_color_attachment_bytes_per_sample": 20,
+        "max_buffer_size": 268435456,
+        "max_bind_groups": 4,
+        "max_uniform_buffer_binding_size": 16384
+      },
+      "timestamps": "enabled",
+      "timestamp_supported": true,
+      "bc1_enabled": false,
+      "bc1_uploads": 0,
+      "compression_supported": {
+        "bc": true,
+        "etc2": false,
+        "astc": false
+      },
+      "attachments": [
+        "Rgba8UnormSrgb",
+        "Rgba8Unorm",
+        "R32Uint",
+        "Depth32Float"
+      ],
+      "surface_generation": 0,
+      "target_generation": 1,
+      "present_format": null
+    },
+    "model": "dx12 changed=2592 pick=Fin undo=identical redo=identical reimport=blue"
+  },
+  "gpu-vulkan": {
+    "passed": 21,
+    "ignored": 0
+  },
+  "gpu-dx12": {
+    "passed": 21,
+    "ignored": 0
+  }
+}

@@ -1,0 +1,37 @@
+[package]
+name = "rita-m0"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[features]
+default = []
+gpu = ["dep:rita_render", "dep:rita_render_wgpu", "dep:pollster"]
+player = ["gpu", "dep:rita_player"]
+editor = ["gpu", "dep:gpui", "dep:image"]
+# Compatibility umbrella for the existing Windows x64 launcher.
+desktop = ["player", "editor"]
+
+[dependencies]
+rita_render = { path = "../../crates/rita_render", optional = true }
+rita_demo = { path = "../../crates/rita_demo" }
+rita_render_wgpu = { path = "../../crates/rita_render_wgpu", optional = true }
+rita_player = { path = "../../crates/rita_player", optional = true }
+bevy_asset.workspace = true
+bevy_input.workspace = true
+anyhow = "1"
+serde_json = "1"
+pollster = { workspace = true, optional = true }
+image = { version = "=0.25.10", default-features = false, features = ["png"], optional = true }
+
+[target.'cfg(windows)'.dependencies]
+gpui = { workspace = true, optional = true }
+
+[dev-dependencies]
+image = { version = "=0.25.10", default-features = false, features = ["png"] }
+wgpu.workspace = true
+rita-cook = { path = "../rita-cook" }
+
+[lints]
+workspace = true

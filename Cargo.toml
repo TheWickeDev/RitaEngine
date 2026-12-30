@@ -1,5 +1,16 @@
 [workspace]
-members = ["tools/env-check"]
+members = [
+    "crates/rita_platform",
+    "crates/rita_core",
+    "crates/rita_render",
+    "crates/rita_render_wgpu",
+    "crates/rita_demo",
+    "crates/rita_player",
+    "crates/rita_editor",
+    "tools/env-check",
+    "tools/rita-cook",
+    "tools/m0-lab",
+]
 resolver = "3"
 
 [workspace.package]
@@ -17,9 +28,19 @@ bevy_transform = "=0.20.0"
 bevy_asset = { version = "=0.20.0", features = ["multi_threaded"] }
 bevy_time = "=0.20.0"
 bevy_input = { version = "=0.20.0", features = ["keyboard", "mouse"] }
-wgpu = { version = "=30.0.1", default-features = false, features = ["std", "parking_lot", "dx12", "vulkan", "wgsl"] }
+wgpu = { version = "=30.0.1", default-features = false, features = ["std", "parking_lot", "wgsl"] }
 gpui = { version = "=0.2.2", default-features = false, features = ["windows-manifest"] }
 pollster = "0.4"
 
 [workspace.lints.rust]
 unsafe_code = "forbid"
+
+# Optimize our per-pixel bridge loops while keeping the dev toolchain/debug assertions.
+[profile.dev.package.rita-m0]
+opt-level = 2
+
+[profile.dev.package.rita_render_wgpu]
+opt-level = 2
+
+[profile.dev.package.gpui]
+opt-level = 2

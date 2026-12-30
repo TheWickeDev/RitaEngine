@@ -1,0 +1,758 @@
+[
+  {
+    "target": "native",
+    "pe_machine": "0x8664",
+    "executable_sha256": "ADC4EACF68038B1CC53581821B85E3536A33617186BFA8DEC1F713364C24A8D4",
+    "host_os_64bit": true,
+    "interactive": true,
+    "cycle": 1,
+    "exit_code": 0,
+    "elapsed_seconds": 6.9063755,
+    "report": {
+      "backend": "vulkan",
+      "baseline": false,
+      "capabilities": {
+        "adapter": "NVIDIA GeForce RTX 3060 Ti",
+        "adapter_limits": {
+          "max_bind_groups": 8,
+          "max_buffer_size": 4294967295,
+          "max_color_attachment_bytes_per_sample": 128,
+          "max_color_attachments": 8,
+          "max_texture_dimension_2d": 32768,
+          "max_uniform_buffer_binding_size": 65536
+        },
+        "attachments": [
+          "Rgba8UnormSrgb",
+          "Rgba8Unorm",
+          "R32Uint",
+          "Depth32Float"
+        ],
+        "backend": "Vulkan",
+        "bc1_enabled": false,
+        "bc1_uploads": 0,
+        "compression_supported": {
+          "astc": false,
+          "bc": true,
+          "etc2": false
+        },
+        "device_limits": {
+          "max_bind_groups": 4,
+          "max_buffer_size": 268435456,
+          "max_color_attachment_bytes_per_sample": 20,
+          "max_color_attachments": 3,
+          "max_texture_dimension_2d": 8192,
+          "max_uniform_buffer_binding_size": 16384
+        },
+        "driver": "621.14",
+        "present_format": "Bgra8UnormSrgb",
+        "surface_generation": 4,
+        "target_generation": 5,
+        "timestamp_supported": true,
+        "timestamps": "enabled"
+      },
+      "fixed_ticks": 298,
+      "metrics": {
+        "cpu_update_render_present_ms": {
+          "count": 234,
+          "max": 5.9786,
+          "p50": 4.6274999999999995,
+          "p95": 5.2594,
+          "p99": 5.7184
+        },
+        "encode_submit_present_ms": {
+          "count": 234,
+          "max": 4.3905,
+          "p50": 3.3976,
+          "p95": 3.8459000000000003,
+          "p99": 4.037
+        },
+        "extract_resize_acquire_ms": {
+          "count": 234,
+          "max": 0.44470000000000004,
+          "p50": 0.254,
+          "p95": 0.3372,
+          "p99": 0.38180000000000003
+        },
+        "gpu_room_ms": {
+          "count": 240,
+          "max": 0.154624,
+          "p50": 0.083968,
+          "p95": 0.145408,
+          "p99": 0.150528
+        },
+        "host_interval_ms": {
+          "count": 234,
+          "max": 18.207500000000003,
+          "p50": 17.055799999999998,
+          "p95": 17.6401,
+          "p99": 18.0577
+        },
+        "post_present_poll_ms": {
+          "count": 234,
+          "max": 0.3774,
+          "p50": 0.0502,
+          "p95": 0.1298,
+          "p99": 0.1464
+        },
+        "readback_ms": {
+          "count": 240,
+          "max": 18.669600000000003,
+          "p50": 17.2119,
+          "p95": 17.796,
+          "p99": 18.304199999999998
+        },
+        "runtime_update_ms": {
+          "count": 234,
+          "max": 1.4728,
+          "p50": 0.9047000000000001,
+          "p95": 1.1026,
+          "p99": 1.3175999999999999
+        },
+        "surface_acquire_ms": {
+          "count": 234,
+          "max": 0.1528,
+          "p50": 0.048600000000000004,
+          "p95": 0.0812,
+          "p99": 0.1234
+        }
+      },
+      "mode": "window",
+      "player_position": [
+        -1.0,
+        0.6000000238418579,
+        0.0
+      ],
+      "preview_mode": "Pixel render",
+      "render_package": {
+        "key": "b939421d84c47e43b0929bbbd0b1c45a83ecb879e4665ef316eba2234a1e1920",
+        "manifest": {
+          "assets": [
+            {
+              "cooked_sha256": "2ee1e0dd96eb610ed625075acef83ddc116a3db3999bde415f8128eba603db4d",
+              "file": "room.wgsl",
+              "sha256": "a08156d84bd24929a4a4cf7df511d2a2c409458d94b5bb3eccced0eea53db365",
+              "source": "room.wgsl"
+            },
+            {
+              "cooked_sha256": "e6dadbebcc8ddba4743805f445eb3c000ee8065af06ad9209fe4f0c0f605c226",
+              "file": "outline.wgsl",
+              "sha256": "c139babdd0bfb139fa53d7779934bf200db9f1c505b79fcb15800c53b836aec3",
+              "source": "outline.wgsl"
+            },
+            {
+              "cooked_sha256": "2a4064f6e5becb53a52601382652b718bff3e5b7404eb4ebf13b2ed09560a690",
+              "file": "grading.wgsl",
+              "sha256": "b2506d964305d2912fb94db63f7be496580f512b2874b6e01c717b9c1881ea28",
+              "source": "grading.wgsl"
+            },
+            {
+              "cooked_sha256": "491e1a2f8bb76fa8471e264a98a4f5cf94a2be4ba0a2ba3d320014994a3f7230",
+              "file": "upscale.wgsl",
+              "sha256": "4fa525634e728dd000fa948a05f21ba7f594f96888dedb64a31bb70ef59818db",
+              "source": "upscale.wgsl"
+            },
+            {
+              "cooked_sha256": "0a4a162be7a174c842150310f33d92914e4f2fd1e1f47fc26af86d872229048f",
+              "file": "tiles.rtx",
+              "sha256": "9bcdf5b5d68645d4e62adf0a15db6998a16f56d76824becae2a0bce66d867190",
+              "source": "tiles.png"
+            }
+          ],
+          "compiler": "naga-30.0.1-wgsl-v1",
+          "compression": "rgba8",
+          "renderer": "vulkan",
+          "schema": 1,
+          "target": "x86_64-pc-windows-msvc",
+          "texture": "rgba8",
+          "texture_recipe": "srgb-straight-box-bc1-two-colors-v1"
+        }
+      },
+      "render_size": [
+        330,
+        190
+      ],
+      "resolution": [
+        320,
+        180
+      ],
+      "runtime_status": "tick 298 | yaw 0.84 | orbit paused | asset Loaded | sim running 1x | view orbit | move XZ | set Station | interact 0 | scene 235 | issues 0",
+      "scenario": "Station",
+      "scene_frames": 285,
+      "scene_frames_after_recreation": null,
+      "scene_issues": 0,
+      "scene_nodes": 235,
+      "settings_loaded": true,
+      "submitted_frames": 286,
+      "target_profile": {
+        "name": "desktop-60",
+        "native_class": true,
+        "p95_ms": 16.67,
+        "p99_ms": 33.33,
+        "peak_pixel_bytes": 5781248,
+        "pixel_bytes": 12582912,
+        "process_mib": 1024,
+        "render_fps": 60,
+        "thermal_minutes": 60,
+        "version": 1
+      },
+      "timed_exit": true,
+      "viewport": {
+        "display": [
+          960,
+          540
+        ],
+        "logical_insets": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin": [
+          0,
+          30
+        ],
+        "scale": 1.0,
+        "surface": [
+          960,
+          600
+        ]
+      }
+    },
+    "source": "20261223-195543-012-native-player-vulkan-320"
+  },
+  {
+    "target": "native",
+    "pe_machine": "0x8664",
+    "executable_sha256": "ADC4EACF68038B1CC53581821B85E3536A33617186BFA8DEC1F713364C24A8D4",
+    "host_os_64bit": true,
+    "interactive": true,
+    "cycle": 1,
+    "exit_code": 0,
+    "elapsed_seconds": 6.1696476,
+    "report": {
+      "backend": "dx12",
+      "baseline": false,
+      "capabilities": {
+        "adapter": "NVIDIA GeForce RTX 3060 Ti",
+        "adapter_limits": {
+          "max_bind_groups": 8,
+          "max_buffer_size": 2147483647,
+          "max_color_attachment_bytes_per_sample": 128,
+          "max_color_attachments": 8,
+          "max_texture_dimension_2d": 16384,
+          "max_uniform_buffer_binding_size": 65536
+        },
+        "attachments": [
+          "Rgba8UnormSrgb",
+          "Rgba8Unorm",
+          "R32Uint",
+          "Depth32Float"
+        ],
+        "backend": "Dx12",
+        "bc1_enabled": false,
+        "bc1_uploads": 0,
+        "compression_supported": {
+          "astc": false,
+          "bc": true,
+          "etc2": false
+        },
+        "device_limits": {
+          "max_bind_groups": 4,
+          "max_buffer_size": 268435456,
+          "max_color_attachment_bytes_per_sample": 20,
+          "max_color_attachments": 3,
+          "max_texture_dimension_2d": 8192,
+          "max_uniform_buffer_binding_size": 16384
+        },
+        "driver": "",
+        "present_format": "Bgra8UnormSrgb",
+        "surface_generation": 4,
+        "target_generation": 5,
+        "timestamp_supported": true,
+        "timestamps": "enabled"
+      },
+      "fixed_ticks": 298,
+      "metrics": {
+        "cpu_update_render_present_ms": {
+          "count": 234,
+          "max": 12.125800000000002,
+          "p50": 8.6059,
+          "p95": 10.1275,
+          "p99": 10.8178
+        },
+        "encode_submit_present_ms": {
+          "count": 234,
+          "max": 9.6669,
+          "p50": 7.1518,
+          "p95": 8.0091,
+          "p99": 8.5731
+        },
+        "extract_resize_acquire_ms": {
+          "count": 234,
+          "max": 0.5635,
+          "p50": 0.2812,
+          "p95": 0.3461,
+          "p99": 0.39189999999999997
+        },
+        "gpu_room_ms": {
+          "count": 242,
+          "max": 0.272384,
+          "p50": 0.197632,
+          "p95": 0.252928,
+          "p99": 0.270336
+        },
+        "host_interval_ms": {
+          "count": 234,
+          "max": 17.5975,
+          "p50": 17.0597,
+          "p95": 17.458000000000002,
+          "p99": 17.555899999999998
+        },
+        "post_present_poll_ms": {
+          "count": 234,
+          "max": 1.2245,
+          "p50": 0.1454,
+          "p95": 0.964,
+          "p99": 1.1411
+        },
+        "readback_ms": {
+          "count": 242,
+          "max": 36.379099999999994,
+          "p50": 17.2826,
+          "p95": 18.319100000000002,
+          "p99": 19.1244
+        },
+        "runtime_update_ms": {
+          "count": 234,
+          "max": 1.5147,
+          "p50": 0.9611,
+          "p95": 1.1448999999999998,
+          "p99": 1.3509
+        },
+        "surface_acquire_ms": {
+          "count": 234,
+          "max": 0.34249999999999997,
+          "p50": 0.054599999999999996,
+          "p95": 0.09720000000000001,
+          "p99": 0.1192
+        }
+      },
+      "mode": "window",
+      "player_position": [
+        -1.0,
+        0.6000000238418579,
+        0.0
+      ],
+      "preview_mode": "Pixel render",
+      "render_package": {
+        "key": "96f61f5e7beba6c7ce41c5a2e6380f1b7c27894f5ea3cda593565a7d87d7fac7",
+        "manifest": {
+          "assets": [
+            {
+              "cooked_sha256": "2ee1e0dd96eb610ed625075acef83ddc116a3db3999bde415f8128eba603db4d",
+              "file": "room.wgsl",
+              "sha256": "a08156d84bd24929a4a4cf7df511d2a2c409458d94b5bb3eccced0eea53db365",
+              "source": "room.wgsl"
+            },
+            {
+              "cooked_sha256": "e6dadbebcc8ddba4743805f445eb3c000ee8065af06ad9209fe4f0c0f605c226",
+              "file": "outline.wgsl",
+              "sha256": "c139babdd0bfb139fa53d7779934bf200db9f1c505b79fcb15800c53b836aec3",
+              "source": "outline.wgsl"
+            },
+            {
+              "cooked_sha256": "2a4064f6e5becb53a52601382652b718bff3e5b7404eb4ebf13b2ed09560a690",
+              "file": "grading.wgsl",
+              "sha256": "b2506d964305d2912fb94db63f7be496580f512b2874b6e01c717b9c1881ea28",
+              "source": "grading.wgsl"
+            },
+            {
+              "cooked_sha256": "491e1a2f8bb76fa8471e264a98a4f5cf94a2be4ba0a2ba3d320014994a3f7230",
+              "file": "upscale.wgsl",
+              "sha256": "4fa525634e728dd000fa948a05f21ba7f594f96888dedb64a31bb70ef59818db",
+              "source": "upscale.wgsl"
+            },
+            {
+              "cooked_sha256": "0a4a162be7a174c842150310f33d92914e4f2fd1e1f47fc26af86d872229048f",
+              "file": "tiles.rtx",
+              "sha256": "9bcdf5b5d68645d4e62adf0a15db6998a16f56d76824becae2a0bce66d867190",
+              "source": "tiles.png"
+            }
+          ],
+          "compiler": "naga-30.0.1-wgsl-v1",
+          "compression": "rgba8",
+          "renderer": "dx12",
+          "schema": 1,
+          "target": "x86_64-pc-windows-msvc",
+          "texture": "rgba8",
+          "texture_recipe": "srgb-straight-box-bc1-two-colors-v1"
+        }
+      },
+      "render_size": [
+        650,
+        370
+      ],
+      "resolution": [
+        640,
+        360
+      ],
+      "runtime_status": "tick 298 | yaw 0.84 | orbit paused | asset Loaded | sim running 1x | view orbit | move XZ | set Station | interact 0 | scene 235 | issues 0",
+      "scenario": "Station",
+      "scene_frames": 282,
+      "scene_frames_after_recreation": null,
+      "scene_issues": 0,
+      "scene_nodes": 235,
+      "settings_loaded": true,
+      "submitted_frames": 283,
+      "target_profile": {
+        "name": "desktop-60",
+        "native_class": true,
+        "p95_ms": 16.67,
+        "p99_ms": 33.33,
+        "peak_pixel_bytes": 11168160,
+        "pixel_bytes": 12582912,
+        "process_mib": 1024,
+        "render_fps": 60,
+        "thermal_minutes": 60,
+        "version": 1
+      },
+      "timed_exit": true,
+      "viewport": {
+        "display": [
+          640,
+          360
+        ],
+        "logical_insets": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin": [
+          160,
+          120
+        ],
+        "scale": 1.0,
+        "surface": [
+          960,
+          600
+        ]
+      }
+    },
+    "source": "20261223-195550-007-native-player-dx12-640"
+  },
+  {
+    "target": "i686-pc-windows-msvc",
+    "pe_machine": "0x014c",
+    "executable_sha256": "8AEBFBAB44EE90D378F6258A53101CAFEB665962C4B9F0A02D0475B1601CEC2E",
+    "host_os_64bit": true,
+    "interactive": true,
+    "cycle": 1,
+    "exit_code": 0,
+    "elapsed_seconds": 12.0142374,
+    "report": {
+      "backend": "vulkan",
+      "baseline": false,
+      "capabilities": {
+        "adapter": "NVIDIA GeForce RTX 3060 Ti",
+        "adapter_limits": {
+          "max_bind_groups": 8,
+          "max_buffer_size": 4294967295,
+          "max_color_attachment_bytes_per_sample": 128,
+          "max_color_attachments": 8,
+          "max_texture_dimension_2d": 32768,
+          "max_uniform_buffer_binding_size": 65536
+        },
+        "attachments": [
+          "Rgba8UnormSrgb",
+          "Rgba8Unorm",
+          "R32Uint",
+          "Depth32Float"
+        ],
+        "backend": "Vulkan",
+        "bc1_enabled": false,
+        "bc1_uploads": 0,
+        "compression_supported": {
+          "astc": false,
+          "bc": true,
+          "etc2": false
+        },
+        "device_limits": {
+          "max_bind_groups": 4,
+          "max_buffer_size": 268435456,
+          "max_color_attachment_bytes_per_sample": 20,
+          "max_color_attachments": 3,
+          "max_texture_dimension_2d": 8192,
+          "max_uniform_buffer_binding_size": 16384
+        },
+        "driver": "621.14",
+        "present_format": "Bgra8UnormSrgb",
+        "surface_generation": 4,
+        "target_generation": 5,
+        "timestamp_supported": true,
+        "timestamps": "enabled"
+      },
+      "fixed_ticks": 296,
+      "metrics": {
+        "cpu_update_render_present_ms": {
+          "count": 234,
+          "max": 8.035499999999999,
+          "p50": 5.3248,
+          "p95": 6.0904,
+          "p99": 6.6191
+        },
+        "encode_submit_present_ms": {
+          "count": 234,
+          "max": 6.5337,
+          "p50": 3.9734000000000003,
+          "p95": 4.5261,
+          "p99": 4.9152
+        },
+        "extract_resize_acquire_ms": {
+          "count": 234,
+          "max": 0.5310999999999999,
+          "p50": 0.3031,
+          "p95": 0.3852,
+          "p99": 0.4708
+        },
+        "gpu_room_ms": {
+          "count": 244,
+          "max": 0.156672,
+          "p50": 0.090112,
+          "p95": 0.14848,
+          "p99": 0.154624
+        },
+        "host_interval_ms": {
+          "count": 234,
+          "max": 18.1018,
+          "p50": 17.059,
+          "p95": 17.4419,
+          "p99": 17.828799999999998
+        },
+        "post_present_poll_ms": {
+          "count": 234,
+          "max": 0.2314,
+          "p50": 0.0517,
+          "p95": 0.1571,
+          "p99": 0.16620000000000001
+        },
+        "readback_ms": {
+          "count": 244,
+          "max": 18.851,
+          "p50": 17.1591,
+          "p95": 17.9076,
+          "p99": 18.664199999999997
+        },
+        "runtime_update_ms": {
+          "count": 234,
+          "max": 1.472,
+          "p50": 0.9962000000000001,
+          "p95": 1.1637,
+          "p99": 1.3912
+        },
+        "surface_acquire_ms": {
+          "count": 234,
+          "max": 0.1778,
+          "p50": 0.049499999999999995,
+          "p95": 0.10969999999999999,
+          "p99": 0.12940000000000002
+        }
+      },
+      "mode": "window",
+      "player_position": [
+        -1.0,
+        0.6000000238418579,
+        0.0
+      ],
+      "preview_mode": "Pixel render",
+      "render_package": {
+        "key": "54b89386b4c48900ebfaea5fd2b5eea01a063df0967c364ad536bf90d803c27c",
+        "manifest": {
+          "assets": [
+            {
+              "cooked_sha256": "2ee1e0dd96eb610ed625075acef83ddc116a3db3999bde415f8128eba603db4d",
+              "file": "room.wgsl",
+              "sha256": "a08156d84bd24929a4a4cf7df511d2a2c409458d94b5bb3eccced0eea53db365",
+              "source": "room.wgsl"
+            },
+            {
+              "cooked_sha256": "e6dadbebcc8ddba4743805f445eb3c000ee8065af06ad9209fe4f0c0f605c226",
+              "file": "outline.wgsl",
+              "sha256": "c139babdd0bfb139fa53d7779934bf200db9f1c505b79fcb15800c53b836aec3",
+              "source": "outline.wgsl"
+            },
+            {
+              "cooked_sha256": "2a4064f6e5becb53a52601382652b718bff3e5b7404eb4ebf13b2ed09560a690",
+              "file": "grading.wgsl",
+              "sha256": "b2506d964305d2912fb94db63f7be496580f512b2874b6e01c717b9c1881ea28",
+              "source": "grading.wgsl"
+            },
+            {
+              "cooked_sha256": "491e1a2f8bb76fa8471e264a98a4f5cf94a2be4ba0a2ba3d320014994a3f7230",
+              "file": "upscale.wgsl",
+              "sha256": "4fa525634e728dd000fa948a05f21ba7f594f96888dedb64a31bb70ef59818db",
+              "source": "upscale.wgsl"
+            },
+            {
+              "cooked_sha256": "0a4a162be7a174c842150310f33d92914e4f2fd1e1f47fc26af86d872229048f",
+              "file": "tiles.rtx",
+              "sha256": "9bcdf5b5d68645d4e62adf0a15db6998a16f56d76824becae2a0bce66d867190",
+              "source": "tiles.png"
+            }
+          ],
+          "compiler": "naga-30.0.1-wgsl-v1",
+          "compression": "bc1",
+          "renderer": "vulkan",
+          "schema": 1,
+          "target": "i686-pc-windows-msvc",
+          "texture": "rgba8",
+          "texture_recipe": "srgb-straight-box-bc1-two-colors-v1"
+        }
+      },
+      "render_size": [
+        330,
+        190
+      ],
+      "resolution": [
+        320,
+        180
+      ],
+      "runtime_status": "tick 296 | yaw 0.84 | orbit paused | asset Loaded | sim running 1x | view orbit | move XZ | set Station | interact 0 | scene 235 | issues 0",
+      "scenario": "Station",
+      "scene_frames": 284,
+      "scene_frames_after_recreation": null,
+      "scene_issues": 0,
+      "scene_nodes": 235,
+      "settings_loaded": true,
+      "submitted_frames": 285,
+      "target_profile": {
+        "name": "x86-60",
+        "native_class": true,
+        "p95_ms": 16.67,
+        "p99_ms": 33.33,
+        "peak_pixel_bytes": 5781248,
+        "pixel_bytes": 12582912,
+        "process_mib": 768,
+        "render_fps": 60,
+        "thermal_minutes": 60,
+        "version": 1
+      },
+      "timed_exit": true,
+      "viewport": {
+        "display": [
+          960,
+          540
+        ],
+        "logical_insets": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin": [
+          0,
+          30
+        ],
+        "scale": 1.0,
+        "surface": [
+          960,
+          600
+        ]
+      }
+    },
+    "source": "20261223-195556-215-i686-pc-windows-msvc-player-vulkan-320"
+  },
+  {
+    "target": "i686-pc-windows-msvc",
+    "pe_machine": "0x014c",
+    "executable_sha256": "8AEBFBAB44EE90D378F6258A53101CAFEB665962C4B9F0A02D0475B1601CEC2E",
+    "host_os_64bit": true,
+    "interactive": true,
+    "cycle": 1,
+    "exit_code": 1,
+    "elapsed_seconds": 1.019277,
+    "report": {
+      "backend": "dx12",
+      "baseline": false,
+      "capabilities": null,
+      "fixed_ticks": 0,
+      "metrics": {},
+      "mode": "window",
+      "player_position": null,
+      "preview_mode": "Pixel render",
+      "render_package": {
+        "key": "218b651345acb68a7593864cbbd0ab96daa3b20dc25de50d3c42a96b5c708bdd",
+        "manifest": {
+          "assets": [
+            {
+              "cooked_sha256": "2ee1e0dd96eb610ed625075acef83ddc116a3db3999bde415f8128eba603db4d",
+              "file": "room.wgsl",
+              "sha256": "a08156d84bd24929a4a4cf7df511d2a2c409458d94b5bb3eccced0eea53db365",
+              "source": "room.wgsl"
+            },
+            {
+              "cooked_sha256": "e6dadbebcc8ddba4743805f445eb3c000ee8065af06ad9209fe4f0c0f605c226",
+              "file": "outline.wgsl",
+              "sha256": "c139babdd0bfb139fa53d7779934bf200db9f1c505b79fcb15800c53b836aec3",
+              "source": "outline.wgsl"
+            },
+            {
+              "cooked_sha256": "2a4064f6e5becb53a52601382652b718bff3e5b7404eb4ebf13b2ed09560a690",
+              "file": "grading.wgsl",
+              "sha256": "b2506d964305d2912fb94db63f7be496580f512b2874b6e01c717b9c1881ea28",
+              "source": "grading.wgsl"
+            },
+            {
+              "cooked_sha256": "491e1a2f8bb76fa8471e264a98a4f5cf94a2be4ba0a2ba3d320014994a3f7230",
+              "file": "upscale.wgsl",
+              "sha256": "4fa525634e728dd000fa948a05f21ba7f594f96888dedb64a31bb70ef59818db",
+              "source": "upscale.wgsl"
+            },
+            {
+              "cooked_sha256": "0a4a162be7a174c842150310f33d92914e4f2fd1e1f47fc26af86d872229048f",
+              "file": "tiles.rtx",
+              "sha256": "9bcdf5b5d68645d4e62adf0a15db6998a16f56d76824becae2a0bce66d867190",
+              "source": "tiles.png"
+            }
+          ],
+          "compiler": "naga-30.0.1-wgsl-v1",
+          "compression": "bc1",
+          "renderer": "dx12",
+          "schema": 1,
+          "target": "i686-pc-windows-msvc",
+          "texture": "rgba8",
+          "texture_recipe": "srgb-straight-box-bc1-two-colors-v1"
+        }
+      },
+      "render_size": null,
+      "resolution": [
+        320,
+        180
+      ],
+      "runtime_status": "tick 0 | yaw 0.70 | orbit running | asset Loading | sim running 1x | view orbit | move XZ | set Classic | interact 0 | scene 0 | issues 0",
+      "scenario": "Classic",
+      "scene_frames": 0,
+      "scene_frames_after_recreation": null,
+      "scene_issues": 0,
+      "scene_nodes": 0,
+      "settings_loaded": false,
+      "submitted_frames": null,
+      "target_profile": {
+        "name": "x86-60",
+        "native_class": true,
+        "p95_ms": 16.67,
+        "p99_ms": 33.33,
+        "peak_pixel_bytes": 0,
+        "pixel_bytes": 12582912,
+        "process_mib": 768,
+        "render_fps": 60,
+        "thermal_minutes": 60,
+        "version": 1
+      },
+      "timed_exit": false,
+      "viewport": null
+    },
+    "error": "Error: room pipeline initialization failed: Validation Error\n\nCaused by:\n  In Device::create_render_pipeline, label = 'room_vertex'\n    Internal error in ShaderStages(VERTEX | FRAGMENT) shader: 參數錯誤。 (0x80070057)\n\nValidation Error\n\nCaused by:\n  In Device::create_render_pipeline, label = 'room_vertex'\n    Internal error in ShaderStages(VERTEX | FRAGMENT) shader: 參數錯誤。 (0x80070057)\n\nValidation Error\n\nCaused by:\n  In Device::create_render_pipeline, label = 'shadow_vertex'\n    Internal error in ShaderStages(VERTEX | FRAGMENT) shader: 參數錯誤。 (0x80070057)\n\nValidation Error\n\nCaused by:\n  In Device::create_render_pipeline, label = 'outline_vertex'\n    Internal error in ShaderStages(VERTEX | FRAGMENT) shader: 參數錯誤。 (0x80070057)\n\nValidation Error\n\nCaused by:\n  In Device::create_render_pipeline, label = 'grade_vertex'\n    Internal error in ShaderStages(VERTEX | FRAGMENT) shader: 參數錯誤。 (0x80070057)\n\n",
+    "source": "20261223-195608-267-i686-pc-windows-msvc-player-dx12-320"
+  }
+]

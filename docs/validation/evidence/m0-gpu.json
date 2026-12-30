@@ -1,0 +1,190 @@
+﻿[
+    {
+        "source":  "20261021-201408-563-gpu-vulkan-320",
+        "result":  {
+                       "cycle":  1,
+                       "exit_code":  0,
+                       "elapsed_seconds":  0.77122839999999993,
+                       "report":  {
+                                      "mode":  "gpu",
+                                      "adapter":  "AdapterInfo { name: \"NVIDIA GeForce RTX 3060 Ti\", vendor: 4318, device: 9353, device_type: DiscreteGpu, device_pci_bus_id: \"0000:2b:00.0\", driver: \"NVIDIA\", driver_info: \"616.56\", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }",
+                                      "resolution":  [
+                                                         320,
+                                                         180
+                                                     ],
+                                      "frames":  120,
+                                      "metrics":  {
+                                                      "cpu_update_encode_poll_ms":  {
+                                                                                        "count":  123,
+                                                                                        "p50":  1.7206000000000001,
+                                                                                        "p95":  2.0014999999999996,
+                                                                                        "p99":  2.5967,
+                                                                                        "max":  3.4659999999999997
+                                                                                    },
+                                                      "gpu_room_ms":  {
+                                                                          "count":  120,
+                                                                          "p50":  0.003072,
+                                                                          "p95":  0.004096,
+                                                                          "p99":  0.00512,
+                                                                          "max":  0.007168
+                                                                      },
+                                                      "readback_age_submissions":  {
+                                                                                       "count":  120,
+                                                                                       "p50":  1.0,
+                                                                                       "p95":  1.0,
+                                                                                       "p99":  1.0,
+                                                                                       "max":  1.0
+                                                                                   },
+                                                      "readback_ms":  {
+                                                                          "count":  120,
+                                                                          "p50":  4.023599999999999,
+                                                                          "p95":  4.2949,
+                                                                          "p99":  4.4622,
+                                                                          "max":  4.5392
+                                                                      }
+                                                  }
+                                  }
+                   }
+    },
+    {
+        "source":  "20261021-201409-341-gpu-vulkan-640",
+        "result":  {
+                       "cycle":  1,
+                       "exit_code":  0,
+                       "elapsed_seconds":  1.08972,
+                       "report":  {
+                                      "mode":  "gpu",
+                                      "adapter":  "AdapterInfo { name: \"NVIDIA GeForce RTX 3060 Ti\", vendor: 4318, device: 9353, device_type: DiscreteGpu, device_pci_bus_id: \"0000:2b:00.0\", driver: \"NVIDIA\", driver_info: \"616.56\", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }",
+                                      "resolution":  [
+                                                         640,
+                                                         360
+                                                     ],
+                                      "frames":  120,
+                                      "metrics":  {
+                                                      "cpu_update_encode_poll_ms":  {
+                                                                                        "count":  121,
+                                                                                        "p50":  4.6811,
+                                                                                        "p95":  4.9416,
+                                                                                        "p99":  5.4565,
+                                                                                        "max":  6.023
+                                                                                    },
+                                                      "gpu_room_ms":  {
+                                                                          "count":  120,
+                                                                          "p50":  0.005088,
+                                                                          "p95":  0.00608,
+                                                                          "p99":  0.006144,
+                                                                          "max":  0.009184
+                                                                      },
+                                                      "readback_age_submissions":  {
+                                                                                       "count":  120,
+                                                                                       "p50":  1.0,
+                                                                                       "p95":  1.0,
+                                                                                       "p99":  1.0,
+                                                                                       "max":  1.0
+                                                                                   },
+                                                      "readback_ms":  {
+                                                                          "count":  120,
+                                                                          "p50":  7.0856,
+                                                                          "p95":  7.3464,
+                                                                          "p99":  7.757,
+                                                                          "max":  8.3406
+                                                                      }
+                                                  }
+                                  }
+                   }
+    },
+    {
+        "source":  "20261021-201410-436-gpu-dx12-320",
+        "result":  {
+                       "cycle":  1,
+                       "exit_code":  0,
+                       "elapsed_seconds":  1.2135167,
+                       "report":  {
+                                      "mode":  "gpu",
+                                      "adapter":  "AdapterInfo { name: \"NVIDIA GeForce RTX 3060 Ti\", vendor: 4318, device: 9353, device_type: DiscreteGpu, device_pci_bus_id: \"0000:2b:00.0\", driver: \"32.0.16.1656\", driver_info: \"\", backend: Dx12, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }",
+                                      "resolution":  [
+                                                         320,
+                                                         180
+                                                     ],
+                                      "frames":  120,
+                                      "metrics":  {
+                                                      "cpu_update_encode_poll_ms":  {
+                                                                                        "count":  217,
+                                                                                        "p50":  1.8246,
+                                                                                        "p95":  2.1927000000000003,
+                                                                                        "p99":  2.6419,
+                                                                                        "max":  12.682
+                                                                                    },
+                                                      "gpu_room_ms":  {
+                                                                          "count":  120,
+                                                                          "p50":  0.003072,
+                                                                          "p95":  0.004096,
+                                                                          "p99":  0.00512,
+                                                                          "max":  0.006144
+                                                                      },
+                                                      "readback_age_submissions":  {
+                                                                                       "count":  120,
+                                                                                       "p50":  0.0,
+                                                                                       "p95":  1.0,
+                                                                                       "p99":  1.0,
+                                                                                       "max":  1.0
+                                                                                   },
+                                                      "readback_ms":  {
+                                                                          "count":  120,
+                                                                          "p50":  0.1143,
+                                                                          "p95":  3.2195,
+                                                                          "p99":  4.101,
+                                                                          "max":  4.9563999999999995
+                                                                      }
+                                                  }
+                                  }
+                   }
+    },
+    {
+        "source":  "20261021-201411-656-gpu-dx12-640",
+        "result":  {
+                       "cycle":  1,
+                       "exit_code":  0,
+                       "elapsed_seconds":  1.4090354999999999,
+                       "report":  {
+                                      "mode":  "gpu",
+                                      "adapter":  "AdapterInfo { name: \"NVIDIA GeForce RTX 3060 Ti\", vendor: 4318, device: 9353, device_type: DiscreteGpu, device_pci_bus_id: \"0000:2b:00.0\", driver: \"32.0.16.1656\", driver_info: \"\", backend: Dx12, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }",
+                                      "resolution":  [
+                                                         640,
+                                                         360
+                                                     ],
+                                      "frames":  120,
+                                      "metrics":  {
+                                                      "cpu_update_encode_poll_ms":  {
+                                                                                        "count":  153,
+                                                                                        "p50":  4.8836,
+                                                                                        "p95":  5.6543,
+                                                                                        "p99":  6.320799999999999,
+                                                                                        "max":  16.598000000000003
+                                                                                    },
+                                                      "gpu_room_ms":  {
+                                                                          "count":  120,
+                                                                          "p50":  0.004096,
+                                                                          "p95":  0.00512,
+                                                                          "p99":  0.006144,
+                                                                          "max":  0.008192
+                                                                      },
+                                                      "readback_age_submissions":  {
+                                                                                       "count":  120,
+                                                                                       "p50":  1.0,
+                                                                                       "p95":  1.0,
+                                                                                       "p99":  1.0,
+                                                                                       "max":  1.0
+                                                                                   },
+                                                      "readback_ms":  {
+                                                                          "count":  120,
+                                                                          "p50":  7.003900000000001,
+                                                                          "p95":  7.6993,
+                                                                          "p99":  8.1486,
+                                                                          "max":  8.630600000000001
+                                                                      }
+                                                  }
+                                  }
+                   }
+    }
+]

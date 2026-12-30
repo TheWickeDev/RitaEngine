@@ -12,7 +12,7 @@ permissions:
 jobs:
   core:
     runs-on: windows-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Load pinned Rust toolchain
@@ -20,6 +20,51 @@ jobs:
       - name: Check formatting
         run: cargo fmt --all -- --check
       - name: Check Rust diagnostics
-        run: cargo clippy --locked --workspace --all-targets -- -D warnings
+        run: cargo clippy --locked --workspace --all-features --all-targets -- -D warnings
       - name: Run core environment check
         run: cargo run --locked -p rita-env-check
+      - name: Test engine crates and desktop adapters
+        run: cargo test --locked --workspace --all-features
+      - name: Verify native Windows Player and desktop boundaries
+        run: python scripts/verify-desktop.py x86_64-pc-windows-msvc test
+      - name: Check source and function documentation
+        run: python scripts/check-docs.py
+
+  windows-x86-player:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install pinned x86 target standard library
+        run: rustup target add i686-pc-windows-msvc
+      - name: Build and test x86 Player under WOW64
+        shell: pwsh
+        run: |
+          . .\scripts\dev-shell.ps1 -TargetArch x86
+          python scripts/verify-desktop.py i686-pc-windows-msvc test
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          cargo build --locked -p rita-m0 --target i686-pc-windows-msvc --no-default-features --features player
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          cargo test --locked -p rita-m0 --target i686-pc-windows-msvc --no-default-features --features player
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          cargo clippy --locked -p rita-m0 --target i686-pc-windows-msvc --no-default-features --features player --all-targets -- -D warnings
+
+  desktop-native:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: ubuntu-latest
+            target: x86_64-unknown-linux-gnu
+          - runner: macos-15
+            target: aarch64-apple-darwin
+          - runner: macos-15-intel
+            target: x86_64-apple-darwin
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Load pinned Rust toolchain
+        run: rustup show
+      - name: Build and test native desktop Player without opening a window
+        run: python3 scripts/verify-desktop.py ${{ matrix.target }} test

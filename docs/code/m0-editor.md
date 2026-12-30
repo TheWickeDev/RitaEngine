@@ -1,0 +1,31 @@
+# tools/m0-lab/src/editor.rs
+
+用途：以 GPUI 的原生 event loop 驅動 Bevy 與 wgpu，並將真正的 3D 畫面嵌入 GPUI 面板。Preview 擁有 Runtime、Renderer、FocusHandle、最後 CPU Frame、目前 RenderImage、metrics 以及目前的輸入焦點與 drag anchor。畫面不是預先產生的動畫或假 viewport。
+
+`PreviewMode` 分為 Pixel／Scene，僅控制預覽的渲染解析度。F5 觸發 [RenderReload](m0-renderer.md)，最多一個背景工作。狀態列顯示版本與結果，完整錯誤寫入 stderr。關閉預覽會放棄未套用結果，工作只持有候選及 device。Preview 另外保存啟動時的 `pixel_size`、目前 mode 與切換次數；切換不重建 Runtime，也不修改相機、場景或暫停狀態。預設仍為 Pixel。
+
+| 函式 | 用途 | 輸入 | 輸出 | 呼叫關係 | 副作用／錯誤 | 驗證 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `new` | 建 Preview 並追蹤視窗及 viewport 焦點 | Runtime、Renderer、秒數、failure、Window／Context | Preview | run → cx.new → Preview；以 Metrics.for_host 設定量測，初始化版本 0、空任務與 F5 提示。掛載 activation、on_focus 與 on_blur 閉包 | 保存原 pixel_size，Pixel 起始；焦點回呼都呼叫 sync_input_focus。初次嘗試取得 viewport 焦點 | 真實啟動、焦點切換 |
+| `update_frame` | 同步 target、取得最新 readback、重建 image、推進 runtime | Window | Result | render → runtime.update → Metrics.begin_sample → pixel_size → PreviewMode.plan → render_viewport → resize_targets → take_frame → make_image → FrameRenderer.render | is_some_and 閉包只對已完成任務 join，背景 panic 轉為錯誤。and_then 呼叫 apply，成功更新版本並清掉舊 CPU 幀，失敗保留版本且顯示最多 220 個原因字元。有效面積且間隔達 1 ms 時先更新模擬，then 閉包抽取快照，map_or 閉包選用擴展尺寸或保留現有配置。讀取上幀量測的面板，空面積略過並重設時間基準。target 改變就清 last_pixels 與舊 image，舊 atlas image 延至下一幀 drop；只 Poll、不等 GPU；兩模式共用 pixel_size 的 aspect 與顯示矩形。Metrics.record 分記 GPU、幀齡、讀回、BGRA 轉圖、bridge 與 UI 回呼，基準另取 cache_stats、bridge_slots 與顯示大小 | GPU 切換測試、實際 UI、timing |
+| `set_mode` | 切換預覽尺寸並取得 viewport 焦點 | mode、Window／Context | 無 | 模式按鈕／key_down → focus／sync_input_focus／notify | 不同 mode 才計數並結束拖曳。切換本身不清空遊戲按鍵，印相機狀態，下一幀更換 targets | 按鈕及 P 往返 |
+| `key_down` | 轉接遊戲按鍵與工具快捷鍵 | GPUI KeyDownEvent、Window／Context | 無 | viewport listener → sync_input_focus → action_key／HostEvent 或時間與預覽控制 | 只接受有焦點且非 repeat 的按下。方向鍵、WASD、U／J、H、E、C 交給核心。B 呼叫 cycle_scenario，M 呼叫 cycle_movement。R／O／Z／X／L／F 轉成 control_camera 命令。V 呼叫 DebugView.cycle 立即改變檢視。保留 Space、K／N／1／2／3、P、Q；F5 在沒有待處理工作時呼叫 RenderReload.start，建立失敗顯示錯誤。T 呼叫 cycle_profile，G 呼叫 toggle_resolution 切換 320／640 並通知重畫，Escape 放掉焦點 | 視窗及 demo actions 測試 |
+| `camera_button` | 建立鏡位及鏡頭按鈕 | ID、標籤、CameraCommand、選取狀態、Context | GPUI element | render → hover／on_click → control_camera、focus、sync_input_focus、notify | hover 回呼標示底線，點擊回呼送出命令並恢復焦點及重繪 | 點選鏡位後按 R |
+| `key_up` | 轉接遊戲按鍵釋放 | KeyUpEvent、Window | 無 | viewport listener → sync_input_focus → action_key → HostEvent::Key(false) | 對焦且有映射才排隊。下個固定 tick 交付邊緣 | held／release 測例 |
+| `mouse_down` | 由 viewport 取得焦點並開始左鍵拖曳 | MouseDownEvent、Window | 無 | viewport listener → FocusHandle.focus／sync_input_focus／HostEvent::MouseButton | 活躍時保存 logical-pixel 起點並送出按下 | 點擊及拖曳 |
+| `mouse_move` | 將視窗內的左鍵拖曳轉為相對位移 | MouseMoveEvent、Context | 無 | 最外層 div listener → HostEvent::MouseMotion 或 end_drag → notify | 起點須在 viewport。以目前減前次座標取得 dx／dy，並更新起點；暫停留到下一個固定 tick。若已放開則清理拖曳 | Look 單步及拖曳方向測試 |
+| `render` | 組合工具面板、換版狀態和嵌入畫面 | Window／Context | GPUI element tree | GPUI → update_frame、pixel_size、profile_label、Renderer.cache_stats、runtime.status；註冊鍵鼠 listeners | canvas prepaint 閉包將實際面板尺寸乘 DPI 存進 Rc<Cell>，空 paint 不繪製。以 origin 絕對定位影像，顯示可見來源和目的尺寸，結束報告另列實際附件與 Pixel 基準。初始化失敗寫 failure 並 quit；每幀 request_animation_frame。標題列用 map 建立 Scenario.ALL 按鈕，hover 加底線，點擊呼叫 select_scenario 並恢復焦點，提示依情境顯示 Pilot 或 Orange box。狀態列依 input_focused 顯示 Input active 或 Click viewport to focus。顯示本幀繪製與剔除數、GPU 駐留數、檢視圖例和可捲動操作欄。map 閉包建立四個檢視按鈕，底色標示選取，hover 閉包加底線，點擊回呼更新 DebugView、恢復焦點並通知重繪。另以 map 閉包將五鏡位送入 camera_button，右側按鈕顯示投影、倍率與裁切並可重設，Depth 依 depth_range 產生圖例。移動列用 map 建立四個選項，hover 閉包加底線，點擊回呼呼叫 set_movement_mode 並恢復焦點。map_or_else 依 player_position 格式化座標或顯示目標缺失。兩模式按鈕呼叫 set_mode，orbit 按鈕依所在鏡位呼叫 toggle_orbit 或切回環繞 後恢復 viewport 焦點並同步狀態。viewport 外點擊會 blur 並同步焦點；左鍵在 viewport 內外放開都呼叫 mouse_up | 實際 viewport、button、resize |
+| `drop` | 輸出呈現量測及最後的遊戲狀態 | Preview 結束 | JSON 至 stdout | GPUI entity 釋放 → Renderer.capability_report、Metrics.report、label、Runtime.status | 呼叫 pixel_size、profile_label，回報 capabilities（離屏 surface_generation 為 0）、baseline、render_revision、風格、實際可見基準、最終 preview_mode、mode_switches、最後顯示幀、遊戲視角、移動模式、player_position 局部座標與互動計數；不阻塞等待 GPU 或 loader | 正常關閉 exit code／report |
+| `make_image` | nearest 映射並轉 BGRA | owned Frame 引用、physical width/height | Result<Arc RenderImage> | update_frame → [Frame.bgra](render-wgpu.md) → image.Frame → RenderImage | 只用讀回幀自身的 grid 重算取樣偏移。Scene 未達上限時 source=display，逐像素 1:1；Pixel 放大，超上限 Scene 才放大至 display；檢查位元組乘法並嘗試預留 BGRA 空間，失敗傳給 render；透明度沿用來源 | UI 色彩、Pixel／3D 邊緣差異 |
+| `action_key` | 映射 GPUI 鍵名 | key 字串 | Option<HostKey> | key_down／key_up → action_key | 將 left/right/up/down、w/a/s/d、u/j、h、e、c 對應共用主機鍵，其餘 None | UI 鍵盤／demo 按鍵測試 |
+| `preview_resolution_policy` | 檢查兩模式尺寸與上限 | 無 | 測試結果 | cargo test → PreviewMode.plan | 無 GPU；覆蓋一般尺寸、大視窗、非整數列寬及零尺寸防護 | all-features tests |
+| `run` | 開啟唯一 GPUI loop 並回傳結果 | backend、width、height、seconds | Result | CLI → Runtime.try_new → Renderer.new → Application.run → open_window → Preview.new | Metrics.for_host 啟用基準時初始視窗為 1570×1010 logical。seconds timer 在 foreground async task 透過 background timer 喚醒，獨立於 redraw；on_window_closed 在最後視窗關閉時 quit；open error 存 failure | 人工關閉／自動關閉／重複啟動 |
+| `sync_input_focus` | 同步視窗活躍及 viewport 焦點狀態 | Window | 無 | new、GPUI 焦點閉包、鍵盤及點擊 → is_window_active／FocusHandle.is_focused → FocusGained 或 Runtime.clear_input | 只在狀態變動時通知核心；失焦清除拖曳起點並紀錄 FOCUS released | 失焦及恢復測試 |
+| `end_drag` | 結束從 viewport 開始的拖曳 | 原拖曳起點 | 無 | mouse_up／mouse_move → HostEvent::MouseButton(false) | 取得並清空起點；有起點才送釋放 | 左鍵釋放及後續 Look 測試 |
+| `mouse_up` | 在 viewport 內外轉接左鍵放開 | MouseUpEvent | 無 | viewport 的 mouse-up／mouse-up-out listener → end_drag | 留在遊戲焦點內時仍解除左鍵狀態 | 真實拖曳及相對位移測試 |
+
+縮放流程：邏輯 viewport 尺寸乘 window.scale_factor → [實體像素配置](viewport.md) → CPU nearest 至 physical 尺寸 → img 元件使用 physical/scale 的 logical 尺寸。這避免 GPUI 預設 filtering 再次模糊低解析度圖像。與 OS DPI 事件相關的行為仍需在各支援平台實機驗收。
+
+3D preview 在同一顯示矩形內以較高解析度重新畫幾何，不是對低解析度圖套平滑濾鏡。M0 只有低解析度＋nearest 的像素化，未實作完整 M2 光照／輪廓／調色；Scene 目前共用 room shader。CPU bridge 的渲染上限為 3840×2160；超大視窗仍會放大，因此不宣稱全尺寸 native preview。對照時先按 Space 暫停自動 orbit。
+
+依據：固定 GPUI 0.2.2 的 Windows directx_renderer 使用 D3D11，paint_surface 在本版僅 macOS 公開；[RenderImage 官方文件](https://docs.rs/gpui/0.2.2/gpui/struct.RenderImage.html)規定 BGRA。此 M0 選擇非同步 CPU image 接合，不宣稱零拷貝，也沒有修改第三方 GPUI。render-to-image proxy 在 GPUI 真正 paint 前截止，不等於 input-to-photon。

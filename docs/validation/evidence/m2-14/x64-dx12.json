@@ -1,0 +1,992 @@
+{
+  "version": 1,
+  "os": "windows",
+  "arch": "x86_64",
+  "capabilities": {
+    "backend": "Dx12",
+    "adapter": "NVIDIA GeForce RTX 3060 Ti",
+    "driver": "",
+    "adapter_limits": {
+      "max_texture_dimension_2d": 16384,
+      "max_color_attachments": 8,
+      "max_color_attachment_bytes_per_sample": 128,
+      "max_buffer_size": 2147483647,
+      "max_bind_groups": 8,
+      "max_uniform_buffer_binding_size": 65536
+    },
+    "device_limits": {
+      "max_texture_dimension_2d": 8192,
+      "max_color_attachments": 3,
+      "max_color_attachment_bytes_per_sample": 20,
+      "max_buffer_size": 268435456,
+      "max_bind_groups": 4,
+      "max_uniform_buffer_binding_size": 16384
+    },
+    "timestamps": "enabled",
+    "timestamp_supported": true,
+    "compression_supported": {
+      "bc": true,
+      "etc2": false,
+      "astc": false
+    },
+    "attachments": [
+      "Rgba8UnormSrgb",
+      "Rgba8Unorm",
+      "R32Uint",
+      "Depth32Float"
+    ],
+    "surface_generation": 1,
+    "target_generation": 9,
+    "present_format": "Rgba8UnormSrgb"
+  },
+  "compared_to": {
+    "os": "windows",
+    "arch": "x86_64",
+    "backend": "Vulkan"
+  },
+  "layouts": [
+    {
+      "layout": "desktop-100",
+      "surface": [
+        1001,
+        601
+      ],
+      "scale": 1.0,
+      "insets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": [
+        320,
+        180
+      ],
+      "origin": [
+        20,
+        30
+      ],
+      "display": [
+        960,
+        540
+      ]
+    },
+    {
+      "layout": "desktop-150",
+      "surface": [
+        1502,
+        902
+      ],
+      "scale": 1.5,
+      "insets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": [
+        320,
+        180
+      ],
+      "origin": [
+        111,
+        91
+      ],
+      "display": [
+        1280,
+        720
+      ]
+    },
+    {
+      "layout": "retina-200",
+      "surface": [
+        2002,
+        1202
+      ],
+      "scale": 2.0,
+      "insets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": [
+        320,
+        180
+      ],
+      "origin": [
+        41,
+        61
+      ],
+      "display": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "layout": "left",
+      "surface": [
+        2532,
+        1170
+      ],
+      "scale": 3.0,
+      "insets": [
+        47.0,
+        0.0,
+        0.0,
+        21.0
+      ],
+      "source": [
+        320,
+        180
+      ],
+      "origin": [
+        376,
+        13
+      ],
+      "display": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "layout": "portrait",
+      "surface": [
+        1170,
+        2532
+      ],
+      "scale": 3.0,
+      "insets": [
+        0.0,
+        47.0,
+        0.0,
+        34.0
+      ],
+      "source": [
+        320,
+        180
+      ],
+      "origin": [
+        105,
+        1015
+      ],
+      "display": [
+        960,
+        540
+      ]
+    },
+    {
+      "layout": "right",
+      "surface": [
+        2532,
+        1170
+      ],
+      "scale": 3.0,
+      "insets": [
+        0.0,
+        0.0,
+        47.0,
+        21.0
+      ],
+      "source": [
+        320,
+        180
+      ],
+      "origin": [
+        235,
+        13
+      ],
+      "display": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "layout": "small",
+      "surface": [
+        319,
+        179
+      ],
+      "scale": 1.0,
+      "insets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": [
+        320,
+        180
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "display": [
+        318,
+        179
+      ]
+    },
+    {
+      "layout": "desktop-100",
+      "surface": [
+        1001,
+        601
+      ],
+      "scale": 1.0,
+      "insets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": [
+        640,
+        360
+      ],
+      "origin": [
+        180,
+        120
+      ],
+      "display": [
+        640,
+        360
+      ]
+    },
+    {
+      "layout": "desktop-150",
+      "surface": [
+        1502,
+        902
+      ],
+      "scale": 1.5,
+      "insets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": [
+        640,
+        360
+      ],
+      "origin": [
+        111,
+        91
+      ],
+      "display": [
+        1280,
+        720
+      ]
+    },
+    {
+      "layout": "retina-200",
+      "surface": [
+        2002,
+        1202
+      ],
+      "scale": 2.0,
+      "insets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": [
+        640,
+        360
+      ],
+      "origin": [
+        41,
+        61
+      ],
+      "display": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "layout": "left",
+      "surface": [
+        2532,
+        1170
+      ],
+      "scale": 3.0,
+      "insets": [
+        47.0,
+        0.0,
+        0.0,
+        21.0
+      ],
+      "source": [
+        640,
+        360
+      ],
+      "origin": [
+        376,
+        13
+      ],
+      "display": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "layout": "portrait",
+      "surface": [
+        1170,
+        2532
+      ],
+      "scale": 3.0,
+      "insets": [
+        0.0,
+        47.0,
+        0.0,
+        34.0
+      ],
+      "source": [
+        640,
+        360
+      ],
+      "origin": [
+        265,
+        1105
+      ],
+      "display": [
+        640,
+        360
+      ]
+    },
+    {
+      "layout": "right",
+      "surface": [
+        2532,
+        1170
+      ],
+      "scale": 3.0,
+      "insets": [
+        0.0,
+        0.0,
+        47.0,
+        21.0
+      ],
+      "source": [
+        640,
+        360
+      ],
+      "origin": [
+        235,
+        13
+      ],
+      "display": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "layout": "small",
+      "surface": [
+        319,
+        179
+      ],
+      "scale": 1.0,
+      "insets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": [
+        640,
+        360
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "display": [
+        318,
+        179
+      ]
+    }
+  ],
+  "poses": [
+    {
+      "case": 0,
+      "quarter": 0,
+      "raster": [
+        330,
+        190
+      ],
+      "depth_pixels": 27277,
+      "outline_pixels": 16520,
+      "diff": {
+        "pixels": 62700,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 0,
+      "quarter": 1,
+      "raster": [
+        330,
+        190
+      ],
+      "depth_pixels": 16161,
+      "outline_pixels": 9172,
+      "diff": {
+        "pixels": 62700,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 0,
+      "quarter": 2,
+      "raster": [
+        330,
+        190
+      ],
+      "depth_pixels": 8855,
+      "outline_pixels": 5224,
+      "diff": {
+        "pixels": 62700,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 0,
+      "quarter": 3,
+      "raster": [
+        330,
+        190
+      ],
+      "depth_pixels": 15347,
+      "outline_pixels": 9820,
+      "diff": {
+        "pixels": 62700,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 1,
+      "quarter": 0,
+      "raster": [
+        650,
+        370
+      ],
+      "depth_pixels": 108465,
+      "outline_pixels": 41106,
+      "diff": {
+        "pixels": 240500,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 1,
+      "quarter": 1,
+      "raster": [
+        650,
+        370
+      ],
+      "depth_pixels": 64675,
+      "outline_pixels": 21934,
+      "diff": {
+        "pixels": 240500,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 1,
+      "quarter": 2,
+      "raster": [
+        650,
+        370
+      ],
+      "depth_pixels": 35446,
+      "outline_pixels": 12374,
+      "diff": {
+        "pixels": 240500,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 1,
+      "quarter": 3,
+      "raster": [
+        650,
+        370
+      ],
+      "depth_pixels": 61392,
+      "outline_pixels": 24375,
+      "diff": {
+        "pixels": 240500,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 2,
+      "quarter": 0,
+      "raster": [
+        320,
+        180
+      ],
+      "depth_pixels": 25667,
+      "outline_pixels": 13770,
+      "diff": {
+        "pixels": 57600,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 2,
+      "quarter": 1,
+      "raster": [
+        320,
+        180
+      ],
+      "depth_pixels": 17053,
+      "outline_pixels": 9167,
+      "diff": {
+        "pixels": 57600,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 2,
+      "quarter": 2,
+      "raster": [
+        320,
+        180
+      ],
+      "depth_pixels": 9687,
+      "outline_pixels": 6258,
+      "diff": {
+        "pixels": 57600,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 2,
+      "quarter": 3,
+      "raster": [
+        320,
+        180
+      ],
+      "depth_pixels": 15731,
+      "outline_pixels": 8523,
+      "diff": {
+        "pixels": 57600,
+        "color": 1,
+        "peak": 221,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 1
+      }
+    },
+    {
+      "case": 3,
+      "quarter": 0,
+      "raster": [
+        640,
+        360
+      ],
+      "depth_pixels": 102631,
+      "outline_pixels": 35871,
+      "diff": {
+        "pixels": 230400,
+        "color": 1,
+        "peak": 66,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 1
+      }
+    },
+    {
+      "case": 3,
+      "quarter": 1,
+      "raster": [
+        640,
+        360
+      ],
+      "depth_pixels": 68229,
+      "outline_pixels": 23321,
+      "diff": {
+        "pixels": 230400,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 3,
+      "quarter": 2,
+      "raster": [
+        640,
+        360
+      ],
+      "depth_pixels": 38786,
+      "outline_pixels": 15757,
+      "diff": {
+        "pixels": 230400,
+        "color": 1,
+        "peak": 13,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 1
+      }
+    },
+    {
+      "case": 3,
+      "quarter": 3,
+      "raster": [
+        640,
+        360
+      ],
+      "depth_pixels": 62822,
+      "outline_pixels": 22331,
+      "diff": {
+        "pixels": 230400,
+        "color": 7,
+        "peak": 114,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 7
+      }
+    },
+    {
+      "case": 4,
+      "quarter": 0,
+      "raster": [
+        330,
+        190
+      ],
+      "depth_pixels": 27277,
+      "outline_pixels": 9645,
+      "diff": {
+        "pixels": 62700,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 4,
+      "quarter": 1,
+      "raster": [
+        330,
+        190
+      ],
+      "depth_pixels": 16161,
+      "outline_pixels": 5285,
+      "diff": {
+        "pixels": 62700,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 4,
+      "quarter": 2,
+      "raster": [
+        330,
+        190
+      ],
+      "depth_pixels": 8855,
+      "outline_pixels": 3340,
+      "diff": {
+        "pixels": 62700,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 4,
+      "quarter": 3,
+      "raster": [
+        330,
+        190
+      ],
+      "depth_pixels": 15347,
+      "outline_pixels": 5993,
+      "diff": {
+        "pixels": 62700,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 5,
+      "quarter": 0,
+      "raster": [
+        650,
+        370
+      ],
+      "depth_pixels": 108465,
+      "outline_pixels": 22743,
+      "diff": {
+        "pixels": 240500,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 5,
+      "quarter": 1,
+      "raster": [
+        650,
+        370
+      ],
+      "depth_pixels": 64675,
+      "outline_pixels": 12909,
+      "diff": {
+        "pixels": 240500,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 5,
+      "quarter": 2,
+      "raster": [
+        650,
+        370
+      ],
+      "depth_pixels": 35446,
+      "outline_pixels": 7347,
+      "diff": {
+        "pixels": 240500,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 5,
+      "quarter": 3,
+      "raster": [
+        650,
+        370
+      ],
+      "depth_pixels": 61392,
+      "outline_pixels": 13935,
+      "diff": {
+        "pixels": 240500,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 6,
+      "quarter": 0,
+      "raster": [
+        320,
+        180
+      ],
+      "depth_pixels": 25667,
+      "outline_pixels": 8618,
+      "diff": {
+        "pixels": 57600,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 6,
+      "quarter": 1,
+      "raster": [
+        320,
+        180
+      ],
+      "depth_pixels": 17053,
+      "outline_pixels": 5799,
+      "diff": {
+        "pixels": 57600,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 6,
+      "quarter": 2,
+      "raster": [
+        320,
+        180
+      ],
+      "depth_pixels": 9687,
+      "outline_pixels": 3962,
+      "diff": {
+        "pixels": 57600,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 6,
+      "quarter": 3,
+      "raster": [
+        320,
+        180
+      ],
+      "depth_pixels": 15731,
+      "outline_pixels": 5455,
+      "diff": {
+        "pixels": 57600,
+        "color": 1,
+        "peak": 80,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 1
+      }
+    },
+    {
+      "case": 7,
+      "quarter": 0,
+      "raster": [
+        640,
+        360
+      ],
+      "depth_pixels": 102631,
+      "outline_pixels": 19871,
+      "diff": {
+        "pixels": 230400,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 7,
+      "quarter": 1,
+      "raster": [
+        640,
+        360
+      ],
+      "depth_pixels": 68229,
+      "outline_pixels": 13629,
+      "diff": {
+        "pixels": 230400,
+        "color": 0,
+        "peak": 0,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 0
+      }
+    },
+    {
+      "case": 7,
+      "quarter": 2,
+      "raster": [
+        640,
+        360
+      ],
+      "depth_pixels": 38786,
+      "outline_pixels": 9057,
+      "diff": {
+        "pixels": 230400,
+        "color": 2,
+        "peak": 131,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 2
+      }
+    },
+    {
+      "case": 7,
+      "quarter": 3,
+      "raster": [
+        640,
+        360
+      ],
+      "depth_pixels": 62822,
+      "outline_pixels": 12784,
+      "diff": {
+        "pixels": 230400,
+        "color": 10,
+        "peak": 80,
+        "depth": 0,
+        "coverage": 0,
+        "outline": 10
+      }
+    }
+  ],
+  "presentations": 224
+}

@@ -1,0 +1,778 @@
+{
+  "session": [
+    {
+      "op": "snapshot",
+      "source": "68f51b290c86a61ab6155e39fdbb4a958d4ad868579640290cd9b00e928b8eb7",
+      "revision": 0,
+      "history_depth": 0,
+      "redo_depth": 0
+    },
+    {
+      "op": "preview",
+      "transaction_id": "batch",
+      "committed": false,
+      "expected_revision": 0,
+      "revision": 0,
+      "next_revision": 1,
+      "source": "68f51b290c86a61ab6155e39fdbb4a958d4ad868579640290cd9b00e928b8eb7",
+      "history_depth": 0,
+      "redo_depth": 0,
+      "changes": [
+        {
+          "target": "40000000000000000000000000000001",
+          "component": "rita.transform",
+          "field": "translation",
+          "before": [
+            0.0,
+            1.5,
+            0.0
+          ],
+          "after": [
+            4.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "target": "40000000000000000000000000000002",
+          "component": "rita.transform",
+          "field": "translation",
+          "before": [
+            0.0,
+            0.550000011920929,
+            0.0
+          ],
+          "after": [
+            5.0,
+            1.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "op": "commit",
+      "transaction_id": "batch",
+      "committed": true,
+      "expected_revision": 0,
+      "revision": 1,
+      "next_revision": 1,
+      "source": "c8611265e28de1148dfafdc93356fc1813dda82c8c964780d7b7e7352e3ddeb6",
+      "history_depth": 1,
+      "redo_depth": 0,
+      "changes": [
+        {
+          "target": "40000000000000000000000000000001",
+          "component": "rita.transform",
+          "field": "translation",
+          "before": [
+            0.0,
+            1.5,
+            0.0
+          ],
+          "after": [
+            4.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "target": "40000000000000000000000000000002",
+          "component": "rita.transform",
+          "field": "translation",
+          "before": [
+            0.0,
+            0.550000011920929,
+            0.0
+          ],
+          "after": [
+            5.0,
+            1.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "op": "snapshot",
+      "source": "c8611265e28de1148dfafdc93356fc1813dda82c8c964780d7b7e7352e3ddeb6",
+      "revision": 1,
+      "history_depth": 1,
+      "redo_depth": 0
+    },
+    {
+      "op": "undo",
+      "direction": "undo",
+      "transaction_id": "batch",
+      "revision": 2,
+      "source": "68f51b290c86a61ab6155e39fdbb4a958d4ad868579640290cd9b00e928b8eb7",
+      "history_depth": 0,
+      "redo_depth": 1
+    },
+    {
+      "op": "stale",
+      "error": "stale revision: expected 0, current 2",
+      "revision": 2
+    },
+    {
+      "op": "bad",
+      "error": "expected value at line 1 column 1",
+      "revision": 2
+    },
+    {
+      "op": "snapshot",
+      "source": "68f51b290c86a61ab6155e39fdbb4a958d4ad868579640290cd9b00e928b8eb7",
+      "revision": 2,
+      "history_depth": 0,
+      "redo_depth": 1
+    },
+    {
+      "op": "redo",
+      "direction": "redo",
+      "transaction_id": "batch",
+      "revision": 3,
+      "source": "c8611265e28de1148dfafdc93356fc1813dda82c8c964780d7b7e7352e3ddeb6",
+      "history_depth": 1,
+      "redo_depth": 0
+    },
+    {
+      "op": "undo",
+      "direction": "undo",
+      "transaction_id": "batch",
+      "revision": 4,
+      "source": "68f51b290c86a61ab6155e39fdbb4a958d4ad868579640290cd9b00e928b8eb7",
+      "history_depth": 0,
+      "redo_depth": 1
+    },
+    {
+      "op": "branch",
+      "transaction_id": "fork",
+      "committed": true,
+      "expected_revision": 4,
+      "revision": 5,
+      "next_revision": 5,
+      "source": "2dc2bb49ba02ecbe59d5fc455a328d10dba35c3c81fc0d94f5ec60bd65f1e93a",
+      "history_depth": 1,
+      "redo_depth": 0,
+      "changes": [
+        {
+          "target": "40000000000000000000000000000001",
+          "component": "rita.transform",
+          "field": "translation",
+          "before": [
+            0.0,
+            1.5,
+            0.0
+          ],
+          "after": [
+            4.0,
+            1.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "op": "empty",
+      "error": "nothing to redo",
+      "revision": 5
+    },
+    {
+      "op": "snapshot",
+      "source": "2dc2bb49ba02ecbe59d5fc455a328d10dba35c3c81fc0d94f5ec60bd65f1e93a",
+      "revision": 5,
+      "history_depth": 1,
+      "redo_depth": 0
+    }
+  ],
+  "vulkan": {
+    "device": {
+      "backend": "Vulkan",
+      "adapter": "NVIDIA GeForce RTX 3060 Ti",
+      "driver": "621.14",
+      "adapter_limits": {
+        "max_texture_dimension_2d": 32768,
+        "max_color_attachments": 8,
+        "max_color_attachment_bytes_per_sample": 128,
+        "max_buffer_size": 4294967295,
+        "max_bind_groups": 8,
+        "max_uniform_buffer_binding_size": 65536
+      },
+      "device_limits": {
+        "max_texture_dimension_2d": 8192,
+        "max_color_attachments": 3,
+        "max_color_attachment_bytes_per_sample": 20,
+        "max_buffer_size": 268435456,
+        "max_bind_groups": 4,
+        "max_uniform_buffer_binding_size": 16384
+      },
+      "timestamps": "enabled",
+      "timestamp_supported": true,
+      "bc1_enabled": false,
+      "bc1_uploads": 0,
+      "compression_supported": {
+        "bc": true,
+        "etc2": false,
+        "astc": false
+      },
+      "attachments": [
+        "Rgba8UnormSrgb",
+        "Rgba8Unorm",
+        "R32Uint",
+        "Depth32Float"
+      ],
+      "surface_generation": 0,
+      "target_generation": 1,
+      "present_format": null
+    },
+    "history": [
+      {
+        "tool": "Move",
+        "dpi": 1.0,
+        "mode": "Pixel render",
+        "frames": [
+          5,
+          6,
+          7
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-0-40000000000000000000000000000001",
+          "revision": 2,
+          "source": "68f51b290c86a61ab6155e39fdbb4a958d4ad868579640290cd9b00e928b8eb7",
+          "history_depth": 0,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-0-40000000000000000000000000000001",
+          "revision": 3,
+          "source": "5fd4998e217057d1b95d17d13413eba3f946ee1dfed8a96ced4233b82dd5b093",
+          "history_depth": 1,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Scale",
+        "dpi": 1.0,
+        "mode": "Pixel render",
+        "frames": [
+          12,
+          13,
+          14
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-3-40000000000000000000000000000001",
+          "revision": 5,
+          "source": "5fd4998e217057d1b95d17d13413eba3f946ee1dfed8a96ced4233b82dd5b093",
+          "history_depth": 1,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-3-40000000000000000000000000000001",
+          "revision": 6,
+          "source": "64cecc81570e7eea00c47b0ca9fddda282e0adad80db5d66447e50a1015884cd",
+          "history_depth": 2,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Rotate",
+        "dpi": 1.0,
+        "mode": "Pixel render",
+        "frames": [
+          19,
+          20,
+          21
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-6-40000000000000000000000000000001",
+          "revision": 8,
+          "source": "64cecc81570e7eea00c47b0ca9fddda282e0adad80db5d66447e50a1015884cd",
+          "history_depth": 2,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-6-40000000000000000000000000000001",
+          "revision": 9,
+          "source": "b750bc1ebe13820a98044b3bcb31bf27b554a117bee583cb0a2fead27021594e",
+          "history_depth": 3,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Move",
+        "dpi": 1.5,
+        "mode": "Pixel render",
+        "frames": [
+          5,
+          6,
+          7
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-1-40000000000000000000000000000001",
+          "revision": 3,
+          "source": "0f33d3214c98cc9ff5d7e9ea390b689a0c61e1e516db1b2ba22780e6c53e2258",
+          "history_depth": 1,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-1-40000000000000000000000000000001",
+          "revision": 4,
+          "source": "c2e04e67691fa40cd846c522baa2de8c87ee589c5e5a39d9dee25869b940f851",
+          "history_depth": 2,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Scale",
+        "dpi": 1.5,
+        "mode": "Pixel render",
+        "frames": [
+          12,
+          13,
+          14
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-4-40000000000000000000000000000001",
+          "revision": 6,
+          "source": "c2e04e67691fa40cd846c522baa2de8c87ee589c5e5a39d9dee25869b940f851",
+          "history_depth": 2,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-4-40000000000000000000000000000001",
+          "revision": 7,
+          "source": "3f3a3ca429e6c3ccdd37d484ce1633efb16b921b0d142fbaeade2be857877ff3",
+          "history_depth": 3,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Rotate",
+        "dpi": 1.5,
+        "mode": "Pixel render",
+        "frames": [
+          19,
+          20,
+          21
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-7-40000000000000000000000000000001",
+          "revision": 9,
+          "source": "3f3a3ca429e6c3ccdd37d484ce1633efb16b921b0d142fbaeade2be857877ff3",
+          "history_depth": 3,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-7-40000000000000000000000000000001",
+          "revision": 10,
+          "source": "6cca019791d91889d93573aa5eb887b9c045d0ca74411cc3dc2d0bac112b5b7c",
+          "history_depth": 4,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Move",
+        "dpi": 2.0,
+        "mode": "3D preview",
+        "frames": [
+          5,
+          6,
+          7
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-0-40000000000000000000000000000001",
+          "revision": 2,
+          "source": "68f51b290c86a61ab6155e39fdbb4a958d4ad868579640290cd9b00e928b8eb7",
+          "history_depth": 0,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-0-40000000000000000000000000000001",
+          "revision": 3,
+          "source": "e46689fe4c399931a3066977e2cb61f12d31ec3c4dbaf464097638eb476a8851",
+          "history_depth": 1,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Scale",
+        "dpi": 2.0,
+        "mode": "3D preview",
+        "frames": [
+          12,
+          13,
+          14
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-3-40000000000000000000000000000001",
+          "revision": 5,
+          "source": "e46689fe4c399931a3066977e2cb61f12d31ec3c4dbaf464097638eb476a8851",
+          "history_depth": 1,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-3-40000000000000000000000000000001",
+          "revision": 6,
+          "source": "384434cb78f5ca4944a19703e32a96937a55da504a067e5133315ee131a3740c",
+          "history_depth": 2,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Rotate",
+        "dpi": 2.0,
+        "mode": "3D preview",
+        "frames": [
+          19,
+          20,
+          21
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-6-40000000000000000000000000000001",
+          "revision": 8,
+          "source": "384434cb78f5ca4944a19703e32a96937a55da504a067e5133315ee131a3740c",
+          "history_depth": 2,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-6-40000000000000000000000000000001",
+          "revision": 9,
+          "source": "78c13702a1bb2b5238bd69347df2d8f1470f4d42a1ddd556daac32c8a643df33",
+          "history_depth": 3,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      }
+    ]
+  },
+  "dx12": {
+    "device": {
+      "backend": "Dx12",
+      "adapter": "NVIDIA GeForce RTX 3060 Ti",
+      "driver": "",
+      "adapter_limits": {
+        "max_texture_dimension_2d": 16384,
+        "max_color_attachments": 8,
+        "max_color_attachment_bytes_per_sample": 128,
+        "max_buffer_size": 2147483647,
+        "max_bind_groups": 8,
+        "max_uniform_buffer_binding_size": 65536
+      },
+      "device_limits": {
+        "max_texture_dimension_2d": 8192,
+        "max_color_attachments": 3,
+        "max_color_attachment_bytes_per_sample": 20,
+        "max_buffer_size": 268435456,
+        "max_bind_groups": 4,
+        "max_uniform_buffer_binding_size": 16384
+      },
+      "timestamps": "enabled",
+      "timestamp_supported": true,
+      "bc1_enabled": false,
+      "bc1_uploads": 0,
+      "compression_supported": {
+        "bc": true,
+        "etc2": false,
+        "astc": false
+      },
+      "attachments": [
+        "Rgba8UnormSrgb",
+        "Rgba8Unorm",
+        "R32Uint",
+        "Depth32Float"
+      ],
+      "surface_generation": 0,
+      "target_generation": 1,
+      "present_format": null
+    },
+    "history": [
+      {
+        "tool": "Move",
+        "dpi": 1.0,
+        "mode": "Pixel render",
+        "frames": [
+          5,
+          6,
+          7
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-0-40000000000000000000000000000001",
+          "revision": 2,
+          "source": "68f51b290c86a61ab6155e39fdbb4a958d4ad868579640290cd9b00e928b8eb7",
+          "history_depth": 0,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-0-40000000000000000000000000000001",
+          "revision": 3,
+          "source": "5fd4998e217057d1b95d17d13413eba3f946ee1dfed8a96ced4233b82dd5b093",
+          "history_depth": 1,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Scale",
+        "dpi": 1.0,
+        "mode": "Pixel render",
+        "frames": [
+          12,
+          13,
+          14
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-3-40000000000000000000000000000001",
+          "revision": 5,
+          "source": "5fd4998e217057d1b95d17d13413eba3f946ee1dfed8a96ced4233b82dd5b093",
+          "history_depth": 1,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-3-40000000000000000000000000000001",
+          "revision": 6,
+          "source": "64cecc81570e7eea00c47b0ca9fddda282e0adad80db5d66447e50a1015884cd",
+          "history_depth": 2,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Rotate",
+        "dpi": 1.0,
+        "mode": "Pixel render",
+        "frames": [
+          19,
+          20,
+          21
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-6-40000000000000000000000000000001",
+          "revision": 8,
+          "source": "64cecc81570e7eea00c47b0ca9fddda282e0adad80db5d66447e50a1015884cd",
+          "history_depth": 2,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-6-40000000000000000000000000000001",
+          "revision": 9,
+          "source": "b750bc1ebe13820a98044b3bcb31bf27b554a117bee583cb0a2fead27021594e",
+          "history_depth": 3,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Move",
+        "dpi": 1.5,
+        "mode": "Pixel render",
+        "frames": [
+          5,
+          6,
+          7
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-1-40000000000000000000000000000001",
+          "revision": 3,
+          "source": "0f33d3214c98cc9ff5d7e9ea390b689a0c61e1e516db1b2ba22780e6c53e2258",
+          "history_depth": 1,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-1-40000000000000000000000000000001",
+          "revision": 4,
+          "source": "c2e04e67691fa40cd846c522baa2de8c87ee589c5e5a39d9dee25869b940f851",
+          "history_depth": 2,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Scale",
+        "dpi": 1.5,
+        "mode": "Pixel render",
+        "frames": [
+          12,
+          13,
+          14
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-4-40000000000000000000000000000001",
+          "revision": 6,
+          "source": "c2e04e67691fa40cd846c522baa2de8c87ee589c5e5a39d9dee25869b940f851",
+          "history_depth": 2,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-4-40000000000000000000000000000001",
+          "revision": 7,
+          "source": "3f3a3ca429e6c3ccdd37d484ce1633efb16b921b0d142fbaeade2be857877ff3",
+          "history_depth": 3,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Rotate",
+        "dpi": 1.5,
+        "mode": "Pixel render",
+        "frames": [
+          19,
+          20,
+          21
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-7-40000000000000000000000000000001",
+          "revision": 9,
+          "source": "3f3a3ca429e6c3ccdd37d484ce1633efb16b921b0d142fbaeade2be857877ff3",
+          "history_depth": 3,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-7-40000000000000000000000000000001",
+          "revision": 10,
+          "source": "6cca019791d91889d93573aa5eb887b9c045d0ca74411cc3dc2d0bac112b5b7c",
+          "history_depth": 4,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Move",
+        "dpi": 2.0,
+        "mode": "3D preview",
+        "frames": [
+          5,
+          6,
+          7
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-0-40000000000000000000000000000001",
+          "revision": 2,
+          "source": "68f51b290c86a61ab6155e39fdbb4a958d4ad868579640290cd9b00e928b8eb7",
+          "history_depth": 0,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-0-40000000000000000000000000000001",
+          "revision": 3,
+          "source": "e46689fe4c399931a3066977e2cb61f12d31ec3c4dbaf464097638eb476a8851",
+          "history_depth": 1,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Scale",
+        "dpi": 2.0,
+        "mode": "3D preview",
+        "frames": [
+          12,
+          13,
+          14
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-3-40000000000000000000000000000001",
+          "revision": 5,
+          "source": "e46689fe4c399931a3066977e2cb61f12d31ec3c4dbaf464097638eb476a8851",
+          "history_depth": 1,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-3-40000000000000000000000000000001",
+          "revision": 6,
+          "source": "384434cb78f5ca4944a19703e32a96937a55da504a067e5133315ee131a3740c",
+          "history_depth": 2,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      },
+      {
+        "tool": "Rotate",
+        "dpi": 2.0,
+        "mode": "3D preview",
+        "frames": [
+          19,
+          20,
+          21
+        ],
+        "undo": {
+          "direction": "undo",
+          "transaction_id": "gizmo-6-40000000000000000000000000000001",
+          "revision": 8,
+          "source": "384434cb78f5ca4944a19703e32a96937a55da504a067e5133315ee131a3740c",
+          "history_depth": 2,
+          "redo_depth": 1
+        },
+        "redo": {
+          "direction": "redo",
+          "transaction_id": "gizmo-6-40000000000000000000000000000001",
+          "revision": 9,
+          "source": "78c13702a1bb2b5238bd69347df2d8f1470f4d42a1ddd556daac32c8a643df33",
+          "history_depth": 3,
+          "redo_depth": 0
+        },
+        "matching_images": true,
+        "stale_pick": false
+      }
+    ]
+  }
+}

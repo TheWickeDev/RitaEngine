@@ -1,0 +1,187 @@
+﻿[
+    {
+        "source":  "20261021-201030-035-editor-vulkan-320",
+        "result":  {
+                       "cycle":  1,
+                       "exit_code":  0,
+                       "elapsed_seconds":  13.878124999999999,
+                       "report":  {
+                                      "mode":  "editor",
+                                      "adapter":  "AdapterInfo { name: \"NVIDIA GeForce RTX 3060 Ti\", vendor: 4318, device: 9353, device_type: DiscreteGpu, device_pci_bus_id: \"0000:2b:00.0\", driver: \"NVIDIA\", driver_info: \"616.56\", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }",
+                                      "resolution":  [
+                                                         320,
+                                                         180
+                                                     ],
+                                      "submitted_frames":  708,
+                                      "last_displayed_frame":  707,
+                                      "metrics":  {
+                                                      "bridge_to_image_ms":  {
+                                                                                 "count":  661,
+                                                                                 "p50":  16.1295,
+                                                                                 "p95":  17.1672,
+                                                                                 "p99":  24.2788,
+                                                                                 "max":  28.8033
+                                                                             },
+                                                      "cpu_bgra_upscale_ms":  {
+                                                                                  "count":  661,
+                                                                                  "p50":  1.5548,
+                                                                                  "p95":  1.6676,
+                                                                                  "p99":  1.6957,
+                                                                                  "max":  1.777
+                                                                              },
+                                                      "cpu_ui_update_ms":  {
+                                                                               "count":  661,
+                                                                               "p50":  2.1944,
+                                                                               "p95":  2.5202,
+                                                                               "p99":  2.9676,
+                                                                               "max":  3.7922
+                                                                           },
+                                                      "gpu_room_ms":  {
+                                                                          "count":  661,
+                                                                          "p50":  0.032768,
+                                                                          "p95":  0.034816,
+                                                                          "p99":  0.03584,
+                                                                          "max":  0.049152
+                                                                      },
+                                                      "host_interval_ms":  {
+                                                                               "count":  661,
+                                                                               "p50":  16.6721,
+                                                                               "p95":  17.831699999999998,
+                                                                               "p99":  24.5766,
+                                                                               "max":  29.3572
+                                                                           },
+                                                      "readback_age_submissions":  {
+                                                                                       "count":  661,
+                                                                                       "p50":  0.0,
+                                                                                       "p95":  0.0,
+                                                                                       "p99":  0.0,
+                                                                                       "max":  0.0
+                                                                                   },
+                                                      "readback_ms":  {
+                                                                          "count":  661,
+                                                                          "p50":  14.5366,
+                                                                          "p95":  15.6218,
+                                                                          "p99":  22.6421,
+                                                                          "max":  27.3587
+                                                                      }
+                                                  }
+                                  }
+                   }
+    },
+    {
+        "source":  "20261021-201043-998-editor-dx12-640",
+        "result":  {
+                       "cycle":  1,
+                       "exit_code":  0,
+                       "elapsed_seconds":  13.1931946,
+                       "report":  {
+                                      "mode":  "editor",
+                                      "adapter":  "AdapterInfo { name: \"NVIDIA GeForce RTX 3060 Ti\", vendor: 4318, device: 9353, device_type: DiscreteGpu, device_pci_bus_id: \"0000:2b:00.0\", driver: \"32.0.16.1656\", driver_info: \"\", backend: Dx12, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }",
+                                      "resolution":  [
+                                                         640,
+                                                         360
+                                                     ],
+                                      "submitted_frames":  703,
+                                      "last_displayed_frame":  702,
+                                      "metrics":  {
+                                                      "bridge_to_image_ms":  {
+                                                                                 "count":  660,
+                                                                                 "p50":  15.782,
+                                                                                 "p95":  16.807199999999998,
+                                                                                 "p99":  19.2703,
+                                                                                 "max":  26.1706
+                                                                             },
+                                                      "cpu_bgra_upscale_ms":  {
+                                                                                  "count":  660,
+                                                                                  "p50":  1.5088,
+                                                                                  "p95":  1.6341999999999999,
+                                                                                  "p99":  1.6672,
+                                                                                  "max":  1.6913
+                                                                              },
+                                                      "cpu_ui_update_ms":  {
+                                                                               "count":  660,
+                                                                               "p50":  2.5856,
+                                                                               "p95":  3.0374999999999996,
+                                                                               "p99":  3.2482,
+                                                                               "max":  3.5074
+                                                                           },
+                                                      "gpu_room_ms":  {
+                                                                          "count":  660,
+                                                                          "p50":  0.033792,
+                                                                          "p95":  0.036864,
+                                                                          "p99":  0.037888,
+                                                                          "max":  0.04608
+                                                                      },
+                                                      "host_interval_ms":  {
+                                                                               "count":  660,
+                                                                               "p50":  16.6449,
+                                                                               "p95":  17.758300000000002,
+                                                                               "p99":  20.2766,
+                                                                               "max":  27.3325
+                                                                           },
+                                                      "readback_age_submissions":  {
+                                                                                       "count":  660,
+                                                                                       "p50":  0.0,
+                                                                                       "p95":  0.0,
+                                                                                       "p99":  0.0,
+                                                                                       "max":  0.0
+                                                                                   },
+                                                      "readback_ms":  {
+                                                                          "count":  660,
+                                                                          "p50":  14.2755,
+                                                                          "p95":  15.3096,
+                                                                          "p99":  17.7578,
+                                                                          "max":  24.6679
+                                                                      }
+                                                  }
+                                  }
+                   }
+    },
+    {
+        "source":  "20261021-201057-199-window-dx12-640",
+        "result":  {
+                       "cycle":  1,
+                       "exit_code":  0,
+                       "elapsed_seconds":  8.9432133,
+                       "report":  {
+                                      "mode":  "window",
+                                      "backend":  "dx12",
+                                      "resolution":  [
+                                                         640,
+                                                         360
+                                                     ],
+                                      "submitted_frames":  462,
+                                      "metrics":  {
+                                                      "cpu_update_render_present_ms":  {
+                                                                                           "count":  411,
+                                                                                           "p50":  1.6594,
+                                                                                           "p95":  2.3074,
+                                                                                           "p99":  3.1002,
+                                                                                           "max":  3.4285
+                                                                                       },
+                                                      "gpu_room_ms":  {
+                                                                          "count":  430,
+                                                                          "p50":  0.029696,
+                                                                          "p95":  0.038912,
+                                                                          "p99":  0.039936,
+                                                                          "max":  0.113664
+                                                                      },
+                                                      "host_interval_ms":  {
+                                                                               "count":  411,
+                                                                               "p50":  17.0554,
+                                                                               "p95":  17.2174,
+                                                                               "p99":  17.3122,
+                                                                               "max":  17.5027
+                                                                           },
+                                                      "readback_ms":  {
+                                                                          "count":  430,
+                                                                          "p50":  17.39,
+                                                                          "p95":  17.8804,
+                                                                          "p99":  18.102,
+                                                                          "max":  64.1698
+                                                                      }
+                                                  }
+                                  }
+                   }
+    }
+]

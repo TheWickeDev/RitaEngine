@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "Gate",
+  "assets": "assets",
+  "scene": "gate.scene",
+  "backend": "vulkan",
+  "resolution": [320, 180],
+  "layers": 6,
+  "camera": { "target": [0, 1.7, 0], "yaw": 0.44, "pitch": 0.28, "zoom": 1.0 },
+  "labels": {
+    "40000000000000000000000000000001": "Gate panel",
+    "40000000000000000000000000000002": "Lintel",
+    "40000000000000000000000000000003": "Left post",
+    "40000000000000000000000000000004": "Right post",
+    "40000000000000000000000000000005": "Indicator"
+  }
+}

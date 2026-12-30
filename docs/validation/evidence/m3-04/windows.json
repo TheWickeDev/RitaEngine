@@ -1,0 +1,681 @@
+{
+  "preview": {
+    "transaction_id": "gate-tree",
+    "committed": false,
+    "expected_revision": 0,
+    "revision": 0,
+    "next_revision": 1,
+    "changes": [
+      {
+        "target": "50000000000000000000000000000001",
+        "component": "rita.hierarchy",
+        "field": "create",
+        "before": null,
+        "after": {
+          "id": "50000000000000000000000000000001",
+          "parent": "40000000000000000000000000000001",
+          "components": [
+            {
+              "type": "rita.transform",
+              "version": 1,
+              "data": {
+                "translation": [
+                  1.5,
+                  0,
+                  0
+                ],
+                "rotation_degrees": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  0.25,
+                  0.25,
+                  0.25
+                ]
+              }
+            },
+            {
+              "type": "rita.mesh_instance",
+              "version": 1,
+              "data": {
+                "mesh": "cube",
+                "material": "2000000000000000000000000000000a",
+                "layers": 2
+              }
+            }
+          ]
+        }
+      },
+      {
+        "target": "50000000000000000000000000000002",
+        "component": "rita.hierarchy",
+        "field": "create",
+        "before": null,
+        "after": {
+          "id": "50000000000000000000000000000002",
+          "parent": "50000000000000000000000000000001",
+          "components": [
+            {
+              "type": "rita.transform",
+              "version": 1,
+              "data": {
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation_degrees": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "type": "rita.mesh_instance",
+              "version": 1,
+              "data": {
+                "mesh": "cube",
+                "material": "2000000000000000000000000000000a",
+                "layers": 2
+              }
+            }
+          ]
+        }
+      },
+      {
+        "target": "50000000000000000000000000000001",
+        "component": "rita.hierarchy",
+        "field": "duplicate",
+        "before": null,
+        "after": {
+          "id": "50000000000000000000000000000003",
+          "ids": {
+            "50000000000000000000000000000001": "50000000000000000000000000000003",
+            "50000000000000000000000000000002": "fd8f4e6f0745d091dfe474f1f5a6e314"
+          }
+        }
+      },
+      {
+        "target": "50000000000000000000000000000003",
+        "component": "rita.hierarchy",
+        "field": "reparent",
+        "before": {
+          "parent": "40000000000000000000000000000001"
+        },
+        "after": {
+          "parent": "40000000000000000000000000000003",
+          "keep_world": true
+        }
+      },
+      {
+        "target": "50000000000000000000000000000001",
+        "component": "rita.hierarchy",
+        "field": "delete",
+        "before": {
+          "ids": [
+            "50000000000000000000000000000001",
+            "50000000000000000000000000000002"
+          ]
+        },
+        "after": null
+      }
+    ]
+  },
+  "commit": {
+    "transaction_id": "gate-tree",
+    "committed": true,
+    "expected_revision": 0,
+    "revision": 1,
+    "next_revision": 1,
+    "changes": [
+      {
+        "target": "50000000000000000000000000000001",
+        "component": "rita.hierarchy",
+        "field": "create",
+        "before": null,
+        "after": {
+          "id": "50000000000000000000000000000001",
+          "parent": "40000000000000000000000000000001",
+          "components": [
+            {
+              "type": "rita.transform",
+              "version": 1,
+              "data": {
+                "translation": [
+                  1.5,
+                  0,
+                  0
+                ],
+                "rotation_degrees": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  0.25,
+                  0.25,
+                  0.25
+                ]
+              }
+            },
+            {
+              "type": "rita.mesh_instance",
+              "version": 1,
+              "data": {
+                "mesh": "cube",
+                "material": "2000000000000000000000000000000a",
+                "layers": 2
+              }
+            }
+          ]
+        }
+      },
+      {
+        "target": "50000000000000000000000000000002",
+        "component": "rita.hierarchy",
+        "field": "create",
+        "before": null,
+        "after": {
+          "id": "50000000000000000000000000000002",
+          "parent": "50000000000000000000000000000001",
+          "components": [
+            {
+              "type": "rita.transform",
+              "version": 1,
+              "data": {
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation_degrees": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "type": "rita.mesh_instance",
+              "version": 1,
+              "data": {
+                "mesh": "cube",
+                "material": "2000000000000000000000000000000a",
+                "layers": 2
+              }
+            }
+          ]
+        }
+      },
+      {
+        "target": "50000000000000000000000000000001",
+        "component": "rita.hierarchy",
+        "field": "duplicate",
+        "before": null,
+        "after": {
+          "id": "50000000000000000000000000000003",
+          "ids": {
+            "50000000000000000000000000000001": "50000000000000000000000000000003",
+            "50000000000000000000000000000002": "fd8f4e6f0745d091dfe474f1f5a6e314"
+          }
+        }
+      },
+      {
+        "target": "50000000000000000000000000000003",
+        "component": "rita.hierarchy",
+        "field": "reparent",
+        "before": {
+          "parent": "40000000000000000000000000000001"
+        },
+        "after": {
+          "parent": "40000000000000000000000000000003",
+          "keep_world": true
+        }
+      },
+      {
+        "target": "50000000000000000000000000000001",
+        "component": "rita.hierarchy",
+        "field": "delete",
+        "before": {
+          "ids": [
+            "50000000000000000000000000000001",
+            "50000000000000000000000000000002"
+          ]
+        },
+        "after": null
+      }
+    ]
+  },
+  "reopened": {
+    "revision": 0,
+    "history_depth": 0,
+    "source": "6c26ba81e25caef251888f4e23634f5276b9c2a328d98ad1376503024ccd12b3",
+    "source_version": 2,
+    "schema": 2,
+    "kind": "template",
+    "diagnostics": [
+      "40000000000000000000000000000001: preserved unknown component sample.gate v3"
+    ],
+    "edit_entities": 7,
+    "name": "Gate",
+    "scene": "hierarchy.scene",
+    "assets": "assets",
+    "backend": "vulkan",
+    "resolution": [
+      320,
+      180
+    ],
+    "nodes": 7,
+    "visible": 7,
+    "files": [
+      [
+        "hierarchy.scene",
+        2772
+      ],
+      [
+        "pixel.material",
+        1803
+      ]
+    ]
+  },
+  "failure": [
+    "Error: transaction gate-tree command[3] 50000000000000000000000000000003 rita.hierarchy.reparent",
+    "",
+    "Caused by:",
+    "    reparent would create a cycle"
+  ],
+  "savedNode": {
+    "id": "6dac280315982a89a4706fd79908be5e",
+    "parent": "40000000000000000000000000000003",
+    "components": [
+      {
+        "type": "rita.transform",
+        "version": 1,
+        "data": {
+          "translation": [
+            13.000001,
+            5.9604645e-8,
+            0
+          ],
+          "rotation_degrees": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.5625001,
+            0.25000003,
+            0.15625
+          ]
+        }
+      },
+      {
+        "type": "rita.mesh_instance",
+        "version": 1,
+        "data": {
+          "mesh": "cube",
+          "material": "2000000000000000000000000000000a",
+          "layers": 6
+        }
+      }
+    ]
+  },
+  "vulkan": {
+    "events": [
+      "READY step=0 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=1",
+      "SMOKE step=1 frame=1 area=(836, 529)",
+      "READY step=1 mode=3D preview resolution=(320, 180) display=(640, 360) generation=1",
+      "SMOKE step=2 frame=2 area=(836, 529)",
+      "READY step=2 mode=Pixel render resolution=(640, 360) display=(640, 360) generation=1",
+      "SMOKE step=3 frame=4 area=(652, 405)",
+      "Open failed   ·   choose a .rita project",
+      "READY step=3 mode=Pixel render resolution=(640, 360) display=(640, 360) generation=1",
+      "SMOKE step=4 frame=4 area=(652, 405)",
+      "READY step=4 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=5 frame=1 area=(652, 405)",
+      "READY step=5 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=6 frame=1 area=(652, 405)",
+      "Edit rejected   ·   stale revision: expected 0, current 1",
+      "READY step=6 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=7 frame=2 area=(652, 405)",
+      "Edit rejected   ·   transaction ui-2-1 command[0] 00000000000000000000000000000000 rita.transform.translation: unknown target 00000000000000000000000000000000",
+      "READY step=7 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=8 frame=2 area=(652, 405)",
+      "READY step=8 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=9 frame=3 area=(652, 405)",
+      "READY step=9 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=10 frame=4 area=(652, 405)",
+      "READY step=10 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=11 frame=5 area=(652, 405)",
+      "READY step=11 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=12 frame=6 area=(652, 405)",
+      "READY step=12 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=13 frame=7 area=(652, 405)"
+    ],
+    "report": {
+      "smoke_steps": 13,
+      "viewport": {
+        "project": {
+          "revision": 6,
+          "history_depth": 6,
+          "source": "12c6c826e26620357ca133d45869a2c8a0bb9275a3e1029477196e54e73832b5",
+          "source_version": 2,
+          "schema": 2,
+          "kind": "template",
+          "diagnostics": [
+            "40000000000000000000000000000001: preserved unknown component sample.gate v3"
+          ],
+          "edit_entities": 5,
+          "name": "Gate",
+          "scene": "gate.scene",
+          "assets": "assets",
+          "backend": "vulkan",
+          "resolution": [
+            320,
+            180
+          ],
+          "nodes": 5,
+          "visible": 5,
+          "files": [
+            [
+              "gate.scene",
+              2013
+            ],
+            [
+              "pixel.material",
+              1803
+            ]
+          ]
+        },
+        "generation": 2,
+        "frame": 7,
+        "mode": "Pixel render",
+        "area": [
+          652,
+          405
+        ],
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          6,
+          22
+        ],
+        "scale": 1,
+        "capabilities": {
+          "backend": "Vulkan",
+          "adapter": "NVIDIA GeForce RTX 3060 Ti",
+          "driver": "621.14",
+          "adapter_limits": {
+            "max_texture_dimension_2d": 32768,
+            "max_color_attachments": 8,
+            "max_color_attachment_bytes_per_sample": 128,
+            "max_buffer_size": 4294967295,
+            "max_bind_groups": 8,
+            "max_uniform_buffer_binding_size": 65536
+          },
+          "device_limits": {
+            "max_texture_dimension_2d": 8192,
+            "max_color_attachments": 3,
+            "max_color_attachment_bytes_per_sample": 20,
+            "max_buffer_size": 268435456,
+            "max_bind_groups": 4,
+            "max_uniform_buffer_binding_size": 16384
+          },
+          "timestamps": "enabled",
+          "timestamp_supported": true,
+          "bc1_enabled": false,
+          "bc1_uploads": 0,
+          "compression_supported": {
+            "bc": true,
+            "etc2": false,
+            "astc": false
+          },
+          "attachments": [
+            "Rgba8UnormSrgb",
+            "Rgba8Unorm",
+            "R32Uint",
+            "Depth32Float"
+          ],
+          "surface_generation": 0,
+          "target_generation": 2,
+          "present_format": null
+        }
+      }
+    }
+  },
+  "dx12": {
+    "events": [
+      "READY step=0 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=1",
+      "SMOKE step=1 frame=1 area=(836, 529)",
+      "READY step=1 mode=3D preview resolution=(320, 180) display=(640, 360) generation=1",
+      "SMOKE step=2 frame=2 area=(836, 529)",
+      "READY step=2 mode=Pixel render resolution=(640, 360) display=(640, 360) generation=1",
+      "SMOKE step=3 frame=4 area=(652, 405)",
+      "Open failed   ·   choose a .rita project",
+      "READY step=3 mode=Pixel render resolution=(640, 360) display=(640, 360) generation=1",
+      "SMOKE step=4 frame=4 area=(652, 405)",
+      "READY step=4 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=5 frame=1 area=(652, 405)",
+      "READY step=5 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=6 frame=1 area=(652, 405)",
+      "Edit rejected   ·   stale revision: expected 0, current 1",
+      "READY step=6 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=7 frame=2 area=(652, 405)",
+      "Edit rejected   ·   transaction ui-2-1 command[0] 00000000000000000000000000000000 rita.transform.translation: unknown target 00000000000000000000000000000000",
+      "READY step=7 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=8 frame=2 area=(652, 405)",
+      "READY step=8 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=9 frame=3 area=(652, 405)",
+      "READY step=9 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=10 frame=4 area=(652, 405)",
+      "READY step=10 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=11 frame=5 area=(652, 405)",
+      "READY step=11 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=12 frame=6 area=(652, 405)",
+      "READY step=12 mode=Pixel render resolution=(320, 180) display=(640, 360) generation=2",
+      "SMOKE step=13 frame=7 area=(652, 405)"
+    ],
+    "report": {
+      "smoke_steps": 13,
+      "viewport": {
+        "project": {
+          "revision": 6,
+          "history_depth": 6,
+          "source": "12c6c826e26620357ca133d45869a2c8a0bb9275a3e1029477196e54e73832b5",
+          "source_version": 2,
+          "schema": 2,
+          "kind": "template",
+          "diagnostics": [
+            "40000000000000000000000000000001: preserved unknown component sample.gate v3"
+          ],
+          "edit_entities": 5,
+          "name": "Gate",
+          "scene": "gate.scene",
+          "assets": "assets",
+          "backend": "dx12",
+          "resolution": [
+            320,
+            180
+          ],
+          "nodes": 5,
+          "visible": 5,
+          "files": [
+            [
+              "gate.scene",
+              2013
+            ],
+            [
+              "pixel.material",
+              1803
+            ]
+          ]
+        },
+        "generation": 2,
+        "frame": 7,
+        "mode": "Pixel render",
+        "area": [
+          652,
+          405
+        ],
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          6,
+          22
+        ],
+        "scale": 1,
+        "capabilities": {
+          "backend": "Dx12",
+          "adapter": "NVIDIA GeForce RTX 3060 Ti",
+          "driver": "",
+          "adapter_limits": {
+            "max_texture_dimension_2d": 16384,
+            "max_color_attachments": 8,
+            "max_color_attachment_bytes_per_sample": 128,
+            "max_buffer_size": 2147483647,
+            "max_bind_groups": 8,
+            "max_uniform_buffer_binding_size": 65536
+          },
+          "device_limits": {
+            "max_texture_dimension_2d": 8192,
+            "max_color_attachments": 3,
+            "max_color_attachment_bytes_per_sample": 20,
+            "max_buffer_size": 268435456,
+            "max_bind_groups": 4,
+            "max_uniform_buffer_binding_size": 16384
+          },
+          "timestamps": "enabled",
+          "timestamp_supported": true,
+          "bc1_enabled": false,
+          "bc1_uploads": 0,
+          "compression_supported": {
+            "bc": true,
+            "etc2": false,
+            "astc": false
+          },
+          "attachments": [
+            "Rgba8UnormSrgb",
+            "Rgba8Unorm",
+            "R32Uint",
+            "Depth32Float"
+          ],
+          "surface_generation": 0,
+          "target_generation": 2,
+          "present_format": null
+        }
+      }
+    }
+  },
+  "ui-final": {
+    "events": [],
+    "report": {
+      "smoke_steps": 0,
+      "viewport": {
+        "project": {
+          "revision": 2,
+          "history_depth": 2,
+          "source": "98d0395437f79081102b732a408a1c540bf51acea9d95f2c01f6b6136a05b564",
+          "source_version": 2,
+          "schema": 2,
+          "kind": "template",
+          "diagnostics": [
+            "40000000000000000000000000000001: preserved unknown component sample.gate v3"
+          ],
+          "edit_entities": 6,
+          "name": "Gate",
+          "scene": "gate.scene",
+          "assets": "assets",
+          "backend": "vulkan",
+          "resolution": [
+            320,
+            180
+          ],
+          "nodes": 6,
+          "visible": 6,
+          "files": [
+            [
+              "gate.scene",
+              2013
+            ],
+            [
+              "pixel.material",
+              1803
+            ]
+          ]
+        },
+        "generation": 1,
+        "frame": 3,
+        "mode": "Pixel render",
+        "area": [
+          836,
+          529
+        ],
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          98,
+          84
+        ],
+        "scale": 1,
+        "capabilities": {
+          "backend": "Vulkan",
+          "adapter": "NVIDIA GeForce RTX 3060 Ti",
+          "driver": "621.14",
+          "adapter_limits": {
+            "max_texture_dimension_2d": 32768,
+            "max_color_attachments": 8,
+            "max_color_attachment_bytes_per_sample": 128,
+            "max_buffer_size": 4294967295,
+            "max_bind_groups": 8,
+            "max_uniform_buffer_binding_size": 65536
+          },
+          "device_limits": {
+            "max_texture_dimension_2d": 8192,
+            "max_color_attachments": 3,
+            "max_color_attachment_bytes_per_sample": 20,
+            "max_buffer_size": 268435456,
+            "max_bind_groups": 4,
+            "max_uniform_buffer_binding_size": 16384
+          },
+          "timestamps": "enabled",
+          "timestamp_supported": true,
+          "bc1_enabled": false,
+          "bc1_uploads": 0,
+          "compression_supported": {
+            "bc": true,
+            "etc2": false,
+            "astc": false
+          },
+          "attachments": [
+            "Rgba8UnormSrgb",
+            "Rgba8Unorm",
+            "R32Uint",
+            "Depth32Float"
+          ],
+          "surface_generation": 0,
+          "target_generation": 2,
+          "present_format": null
+        }
+      }
+    }
+  }
+}

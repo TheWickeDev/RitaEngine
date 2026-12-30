@@ -1,0 +1,880 @@
+{
+  "vulkan": {
+    "gpu": {
+      "backend": "Vulkan",
+      "adapter": "NVIDIA GeForce RTX 3060 Ti",
+      "driver": "621.14",
+      "adapter_limits": {
+        "max_texture_dimension_2d": 32768,
+        "max_color_attachments": 8,
+        "max_color_attachment_bytes_per_sample": 128,
+        "max_buffer_size": 4294967295,
+        "max_bind_groups": 8,
+        "max_uniform_buffer_binding_size": 65536
+      },
+      "device_limits": {
+        "max_texture_dimension_2d": 8192,
+        "max_color_attachments": 3,
+        "max_color_attachment_bytes_per_sample": 20,
+        "max_buffer_size": 268435456,
+        "max_bind_groups": 4,
+        "max_uniform_buffer_binding_size": 16384
+      },
+      "timestamps": "enabled",
+      "timestamp_supported": true,
+      "bc1_enabled": false,
+      "bc1_uploads": 0,
+      "compression_supported": {
+        "bc": true,
+        "etc2": false,
+        "astc": false
+      },
+      "attachments": [
+        "Rgba8UnormSrgb",
+        "Rgba8Unorm",
+        "R32Uint",
+        "Depth32Float"
+      ],
+      "surface_generation": 0,
+      "target_generation": 1,
+      "present_format": null
+    },
+    "drags": [
+      {
+        "tool": "Move",
+        "mode": "Pixel render",
+        "local": false,
+        "dpi": 1,
+        "projection": "Orthographic",
+        "frame": 1,
+        "preview": 4,
+        "committed": 5,
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          57,
+          46
+        ],
+        "steps": 12,
+        "history": 1,
+        "receipt": {
+          "transaction_id": "gizmo-0-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 0,
+          "revision": 1,
+          "next_revision": 1,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "translation",
+              "before": [
+                0,
+                1.5,
+                0
+              ],
+              "after": [
+                0.75,
+                1.5,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Scale",
+        "mode": "Pixel render",
+        "local": false,
+        "dpi": 1,
+        "projection": "Orthographic",
+        "frame": 6,
+        "preview": 9,
+        "committed": 10,
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          57,
+          46
+        ],
+        "steps": 12,
+        "history": 2,
+        "receipt": {
+          "transaction_id": "gizmo-1-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 1,
+          "revision": 2,
+          "next_revision": 2,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "scale",
+              "before": [
+                2,
+                3,
+                0.3199999928474426
+              ],
+              "after": [
+                2.6000001430511475,
+                3,
+                0.3199999928474426
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Rotate",
+        "mode": "Pixel render",
+        "local": false,
+        "dpi": 1,
+        "projection": "Orthographic",
+        "frame": 11,
+        "preview": 14,
+        "committed": 15,
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          57,
+          46
+        ],
+        "steps": 12,
+        "history": 3,
+        "receipt": {
+          "transaction_id": "gizmo-2-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 2,
+          "revision": 3,
+          "next_revision": 3,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "rotation_degrees",
+              "before": [
+                0,
+                0,
+                0
+              ],
+              "after": [
+                0,
+                0,
+                30.000001907348633
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Move",
+        "mode": "Pixel render",
+        "local": true,
+        "dpi": 1.5,
+        "projection": "Perspective",
+        "frame": 1,
+        "preview": 4,
+        "committed": 5,
+        "display": [
+          960,
+          540
+        ],
+        "origin": [
+          7,
+          41
+        ],
+        "steps": 12,
+        "history": 2,
+        "receipt": {
+          "transaction_id": "gizmo-1-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 1,
+          "revision": 2,
+          "next_revision": 2,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "translation",
+              "before": [
+                0,
+                1.5,
+                0
+              ],
+              "after": [
+                0.75,
+                1.5,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Scale",
+        "mode": "Pixel render",
+        "local": false,
+        "dpi": 1.5,
+        "projection": "Perspective",
+        "frame": 6,
+        "preview": 9,
+        "committed": 10,
+        "display": [
+          960,
+          540
+        ],
+        "origin": [
+          7,
+          41
+        ],
+        "steps": 12,
+        "history": 3,
+        "receipt": {
+          "transaction_id": "gizmo-2-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 2,
+          "revision": 3,
+          "next_revision": 3,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "scale",
+              "before": [
+                2,
+                3,
+                0.3199999928474426
+              ],
+              "after": [
+                2.6000001430511475,
+                3,
+                0.3199999928474426
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Rotate",
+        "mode": "Pixel render",
+        "local": true,
+        "dpi": 1.5,
+        "projection": "Perspective",
+        "frame": 11,
+        "preview": 14,
+        "committed": 15,
+        "display": [
+          960,
+          540
+        ],
+        "origin": [
+          7,
+          41
+        ],
+        "steps": 12,
+        "history": 4,
+        "receipt": {
+          "transaction_id": "gizmo-3-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 3,
+          "revision": 4,
+          "next_revision": 4,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "rotation_degrees",
+              "before": [
+                0,
+                0,
+                0
+              ],
+              "after": [
+                0,
+                0,
+                30.000003814697266
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Move",
+        "mode": "3D preview",
+        "local": false,
+        "dpi": 2,
+        "projection": "Orthographic",
+        "frame": 1,
+        "preview": 4,
+        "committed": 5,
+        "display": [
+          960,
+          540
+        ],
+        "origin": [
+          32,
+          45
+        ],
+        "steps": 12,
+        "history": 1,
+        "receipt": {
+          "transaction_id": "gizmo-0-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 0,
+          "revision": 1,
+          "next_revision": 1,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "translation",
+              "before": [
+                0,
+                1.5,
+                0
+              ],
+              "after": [
+                1,
+                1.5,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Scale",
+        "mode": "3D preview",
+        "local": true,
+        "dpi": 2,
+        "projection": "Orthographic",
+        "frame": 6,
+        "preview": 9,
+        "committed": 10,
+        "display": [
+          960,
+          540
+        ],
+        "origin": [
+          32,
+          45
+        ],
+        "steps": 12,
+        "history": 2,
+        "receipt": {
+          "transaction_id": "gizmo-1-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 1,
+          "revision": 2,
+          "next_revision": 2,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "scale",
+              "before": [
+                2,
+                3,
+                0.3199999928474426
+              ],
+              "after": [
+                2.6000001430511475,
+                3,
+                0.3199999928474426
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Rotate",
+        "mode": "3D preview",
+        "local": true,
+        "dpi": 2,
+        "projection": "Orthographic",
+        "frame": 11,
+        "preview": 14,
+        "committed": 15,
+        "display": [
+          960,
+          540
+        ],
+        "origin": [
+          32,
+          45
+        ],
+        "steps": 12,
+        "history": 3,
+        "receipt": {
+          "transaction_id": "gizmo-2-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 2,
+          "revision": 3,
+          "next_revision": 3,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "rotation_degrees",
+              "before": [
+                0,
+                0,
+                0
+              ],
+              "after": [
+                0,
+                0,
+                30.000003814697266
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dx12": {
+    "gpu": {
+      "backend": "Dx12",
+      "adapter": "NVIDIA GeForce RTX 3060 Ti",
+      "driver": "",
+      "adapter_limits": {
+        "max_texture_dimension_2d": 16384,
+        "max_color_attachments": 8,
+        "max_color_attachment_bytes_per_sample": 128,
+        "max_buffer_size": 2147483647,
+        "max_bind_groups": 8,
+        "max_uniform_buffer_binding_size": 65536
+      },
+      "device_limits": {
+        "max_texture_dimension_2d": 8192,
+        "max_color_attachments": 3,
+        "max_color_attachment_bytes_per_sample": 20,
+        "max_buffer_size": 268435456,
+        "max_bind_groups": 4,
+        "max_uniform_buffer_binding_size": 16384
+      },
+      "timestamps": "enabled",
+      "timestamp_supported": true,
+      "bc1_enabled": false,
+      "bc1_uploads": 0,
+      "compression_supported": {
+        "bc": true,
+        "etc2": false,
+        "astc": false
+      },
+      "attachments": [
+        "Rgba8UnormSrgb",
+        "Rgba8Unorm",
+        "R32Uint",
+        "Depth32Float"
+      ],
+      "surface_generation": 0,
+      "target_generation": 1,
+      "present_format": null
+    },
+    "drags": [
+      {
+        "tool": "Move",
+        "mode": "Pixel render",
+        "local": false,
+        "dpi": 1,
+        "projection": "Orthographic",
+        "frame": 1,
+        "preview": 4,
+        "committed": 5,
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          57,
+          46
+        ],
+        "steps": 12,
+        "history": 1,
+        "receipt": {
+          "transaction_id": "gizmo-0-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 0,
+          "revision": 1,
+          "next_revision": 1,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "translation",
+              "before": [
+                0,
+                1.5,
+                0
+              ],
+              "after": [
+                0.75,
+                1.5,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Scale",
+        "mode": "Pixel render",
+        "local": false,
+        "dpi": 1,
+        "projection": "Orthographic",
+        "frame": 6,
+        "preview": 9,
+        "committed": 10,
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          57,
+          46
+        ],
+        "steps": 12,
+        "history": 2,
+        "receipt": {
+          "transaction_id": "gizmo-1-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 1,
+          "revision": 2,
+          "next_revision": 2,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "scale",
+              "before": [
+                2,
+                3,
+                0.3199999928474426
+              ],
+              "after": [
+                2.6000001430511475,
+                3,
+                0.3199999928474426
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Rotate",
+        "mode": "Pixel render",
+        "local": false,
+        "dpi": 1,
+        "projection": "Orthographic",
+        "frame": 11,
+        "preview": 14,
+        "committed": 15,
+        "display": [
+          640,
+          360
+        ],
+        "origin": [
+          57,
+          46
+        ],
+        "steps": 12,
+        "history": 3,
+        "receipt": {
+          "transaction_id": "gizmo-2-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 2,
+          "revision": 3,
+          "next_revision": 3,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "rotation_degrees",
+              "before": [
+                0,
+                0,
+                0
+              ],
+              "after": [
+                0,
+                0,
+                30.000001907348633
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Move",
+        "mode": "Pixel render",
+        "local": true,
+        "dpi": 1.5,
+        "projection": "Perspective",
+        "frame": 1,
+        "preview": 4,
+        "committed": 5,
+        "display": [
+          960,
+          540
+        ],
+        "origin": [
+          7,
+          41
+        ],
+        "steps": 12,
+        "history": 2,
+        "receipt": {
+          "transaction_id": "gizmo-1-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 1,
+          "revision": 2,
+          "next_revision": 2,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "translation",
+              "before": [
+                0,
+                1.5,
+                0
+              ],
+              "after": [
+                0.75,
+                1.5,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Scale",
+        "mode": "Pixel render",
+        "local": false,
+        "dpi": 1.5,
+        "projection": "Perspective",
+        "frame": 6,
+        "preview": 9,
+        "committed": 10,
+        "display": [
+          960,
+          540
+        ],
+        "origin": [
+          7,
+          41
+        ],
+        "steps": 12,
+        "history": 3,
+        "receipt": {
+          "transaction_id": "gizmo-2-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 2,
+          "revision": 3,
+          "next_revision": 3,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "scale",
+              "before": [
+                2,
+                3,
+                0.3199999928474426
+              ],
+              "after": [
+                2.6000001430511475,
+                3,
+                0.3199999928474426
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Rotate",
+        "mode": "Pixel render",
+        "local": true,
+        "dpi": 1.5,
+        "projection": "Perspective",
+        "frame": 11,
+        "preview": 14,
+        "committed": 15,
+        "display": [
+          960,
+          540
+        ],
+        "origin": [
+          7,
+          41
+        ],
+        "steps": 12,
+        "history": 4,
+        "receipt": {
+          "transaction_id": "gizmo-3-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 3,
+          "revision": 4,
+          "next_revision": 4,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "rotation_degrees",
+              "before": [
+                0,
+                0,
+                0
+              ],
+              "after": [
+                0,
+                0,
+                30.000003814697266
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Move",
+        "mode": "3D preview",
+        "local": false,
+        "dpi": 2,
+        "projection": "Orthographic",
+        "frame": 1,
+        "preview": 4,
+        "committed": 5,
+        "display": [
+          960,
+          540
+        ],
+        "origin": [
+          32,
+          45
+        ],
+        "steps": 12,
+        "history": 1,
+        "receipt": {
+          "transaction_id": "gizmo-0-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 0,
+          "revision": 1,
+          "next_revision": 1,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "translation",
+              "before": [
+                0,
+                1.5,
+                0
+              ],
+              "after": [
+                1,
+                1.5,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Scale",
+        "mode": "3D preview",
+        "local": true,
+        "dpi": 2,
+        "projection": "Orthographic",
+        "frame": 6,
+        "preview": 9,
+        "committed": 10,
+        "display": [
+          960,
+          540
+        ],
+        "origin": [
+          32,
+          45
+        ],
+        "steps": 12,
+        "history": 2,
+        "receipt": {
+          "transaction_id": "gizmo-1-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 1,
+          "revision": 2,
+          "next_revision": 2,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "scale",
+              "before": [
+                2,
+                3,
+                0.3199999928474426
+              ],
+              "after": [
+                2.6000001430511475,
+                3,
+                0.3199999928474426
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "tool": "Rotate",
+        "mode": "3D preview",
+        "local": true,
+        "dpi": 2,
+        "projection": "Orthographic",
+        "frame": 11,
+        "preview": 14,
+        "committed": 15,
+        "display": [
+          960,
+          540
+        ],
+        "origin": [
+          32,
+          45
+        ],
+        "steps": 12,
+        "history": 3,
+        "receipt": {
+          "transaction_id": "gizmo-2-40000000000000000000000000000001",
+          "committed": true,
+          "expected_revision": 2,
+          "revision": 3,
+          "next_revision": 3,
+          "changes": [
+            {
+              "target": "40000000000000000000000000000001",
+              "component": "rita.transform",
+              "field": "rotation_degrees",
+              "before": [
+                0,
+                0,
+                0
+              ],
+              "after": [
+                0,
+                0,
+                30.000003814697266
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

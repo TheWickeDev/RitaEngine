@@ -1,0 +1,134 @@
+{
+  "all-vulkan": {
+    "passed": 21,
+    "capabilities": {
+      "backend": "Vulkan",
+      "adapter": "NVIDIA GeForce RTX 3060 Ti",
+      "driver": "621.14",
+      "adapter_limits": {
+        "max_texture_dimension_2d": 32768,
+        "max_color_attachments": 8,
+        "max_color_attachment_bytes_per_sample": 128,
+        "max_buffer_size": 4294967295,
+        "max_bind_groups": 8,
+        "max_uniform_buffer_binding_size": 65536
+      },
+      "device_limits": {
+        "max_texture_dimension_2d": 8192,
+        "max_color_attachments": 3,
+        "max_color_attachment_bytes_per_sample": 20,
+        "max_buffer_size": 268435456,
+        "max_bind_groups": 4,
+        "max_uniform_buffer_binding_size": 16384
+      },
+      "timestamps": "enabled",
+      "timestamp_supported": true,
+      "bc1_enabled": true,
+      "bc1_uploads": 1,
+      "compression_supported": {
+        "bc": true,
+        "etc2": false,
+        "astc": false
+      },
+      "attachments": [
+        "Rgba8UnormSrgb",
+        "Rgba8Unorm",
+        "R32Uint",
+        "Depth32Float"
+      ],
+      "surface_generation": 1,
+      "target_generation": 10,
+      "present_format": "Rgba8UnormSrgb"
+    }
+  },
+  "all-dx12": {
+    "passed": 21,
+    "capabilities": {
+      "backend": "Dx12",
+      "adapter": "NVIDIA GeForce RTX 3060 Ti",
+      "driver": "",
+      "adapter_limits": {
+        "max_texture_dimension_2d": 16384,
+        "max_color_attachments": 8,
+        "max_color_attachment_bytes_per_sample": 128,
+        "max_buffer_size": 2147483647,
+        "max_bind_groups": 8,
+        "max_uniform_buffer_binding_size": 65536
+      },
+      "device_limits": {
+        "max_texture_dimension_2d": 8192,
+        "max_color_attachments": 3,
+        "max_color_attachment_bytes_per_sample": 20,
+        "max_buffer_size": 268435456,
+        "max_bind_groups": 4,
+        "max_uniform_buffer_binding_size": 16384
+      },
+      "timestamps": "enabled",
+      "timestamp_supported": true,
+      "bc1_enabled": true,
+      "bc1_uploads": 1,
+      "compression_supported": {
+        "bc": true,
+        "etc2": false,
+        "astc": false
+      },
+      "attachments": [
+        "Rgba8UnormSrgb",
+        "Rgba8Unorm",
+        "R32Uint",
+        "Depth32Float"
+      ],
+      "surface_generation": 1,
+      "target_generation": 10,
+      "present_format": "Rgba8UnormSrgb"
+    }
+  },
+  "x86gpu": {
+    "passed": 1,
+    "capabilities": {
+      "adapter": "NVIDIA GeForce RTX 3060 Ti",
+      "adapter_limits": {
+        "max_bind_groups": 8,
+        "max_buffer_size": 4294967295,
+        "max_color_attachment_bytes_per_sample": 128,
+        "max_color_attachments": 8,
+        "max_texture_dimension_2d": 32768,
+        "max_uniform_buffer_binding_size": 65536
+      },
+      "attachments": [
+        "Rgba8UnormSrgb",
+        "Rgba8Unorm",
+        "R32Uint",
+        "Depth32Float"
+      ],
+      "backend": "Vulkan",
+      "bc1_enabled": true,
+      "bc1_uploads": 1,
+      "compression_supported": {
+        "astc": false,
+        "bc": true,
+        "etc2": false
+      },
+      "device_limits": {
+        "max_bind_groups": 4,
+        "max_buffer_size": 268435456,
+        "max_color_attachment_bytes_per_sample": 20,
+        "max_color_attachments": 3,
+        "max_texture_dimension_2d": 8192,
+        "max_uniform_buffer_binding_size": 16384
+      },
+      "driver": "621.14",
+      "present_format": "Rgba8UnormSrgb",
+      "surface_generation": 1,
+      "target_generation": 10,
+      "timestamp_supported": true,
+      "timestamps": "enabled"
+    }
+  },
+  "workspace": {
+    "passed": 82
+  },
+  "x86-tests": {
+    "passed": 48
+  }
+}

@@ -1,0 +1,821 @@
+[
+  {
+    "target": "native",
+    "pe_machine": "0x8664",
+    "executable_sha256": "A4019BD7F72408B68D94D4A7731FA3501DD7EF43A9582F6F381FD6A3D9E1DB0C",
+    "host_os_64bit": true,
+    "interactive": true,
+    "cycle": 1,
+    "exit_code": 0,
+    "elapsed_seconds": 6.0383948,
+    "report": {
+      "mode": "editor",
+      "baseline": false,
+      "adapter": "AdapterInfo { name: \"NVIDIA GeForce RTX 3060 Ti\", vendor: 4318, device: 9353, device_type: DiscreteGpu, device_pci_bus_id: \"0000:2b:00.0\", driver: \"32.0.16.2114\", driver_info: \"\", backend: Dx12, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }",
+      "capabilities": {
+        "backend": "Dx12",
+        "adapter": "NVIDIA GeForce RTX 3060 Ti",
+        "driver": "",
+        "adapter_limits": {
+          "max_texture_dimension_2d": 16384,
+          "max_color_attachments": 8,
+          "max_color_attachment_bytes_per_sample": 128,
+          "max_buffer_size": 2147483647,
+          "max_bind_groups": 8,
+          "max_uniform_buffer_binding_size": 65536
+        },
+        "device_limits": {
+          "max_texture_dimension_2d": 8192,
+          "max_color_attachments": 3,
+          "max_color_attachment_bytes_per_sample": 20,
+          "max_buffer_size": 268435456,
+          "max_bind_groups": 4,
+          "max_uniform_buffer_binding_size": 16384
+        },
+        "timestamps": "enabled",
+        "timestamp_supported": true,
+        "compression_supported": {
+          "bc": true,
+          "etc2": false,
+          "astc": false
+        },
+        "attachments": [
+          "Rgba8UnormSrgb",
+          "Rgba8Unorm",
+          "R32Uint",
+          "Depth32Float"
+        ],
+        "surface_generation": 0,
+        "target_generation": 2,
+        "present_format": null
+      },
+      "resolution": [
+        650,
+        370
+      ],
+      "submitted_frames": 203,
+      "pixel_resolution": [
+        640,
+        360
+      ],
+      "profile": "Scene",
+      "preview_mode": "Pixel render",
+      "mode_switches": 0,
+      "last_displayed_frame": 202,
+      "render_revision": 0,
+      "runtime_status": "tick 239 | yaw 0.84 | orbit paused | asset Loaded | sim running 1x | view orbit | move XZ | set Station | interact 0 | scene 235 | issues 0",
+      "player_position": [
+        -1.0,
+        0.6000000238418579,
+        0.0
+      ],
+      "metrics": {
+        "bridge_to_image_ms": {
+          "count": 174,
+          "p50": 10.386800000000001,
+          "p95": 18.506300000000003,
+          "p99": 28.3926,
+          "max": 30.697499999999998
+        },
+        "cpu_bgra_upscale_ms": {
+          "count": 174,
+          "p50": 1.423,
+          "p95": 1.5413000000000001,
+          "p99": 1.7505000000000002,
+          "max": 1.899
+        },
+        "cpu_ui_update_ms": {
+          "count": 175,
+          "p50": 9.1415,
+          "p95": 10.8345,
+          "p99": 12.1389,
+          "max": 15.2027
+        },
+        "gpu_room_ms": {
+          "count": 174,
+          "p50": 0.028672,
+          "p95": 0.089088,
+          "p99": 0.091136,
+          "max": 0.091136
+        },
+        "host_interval_ms": {
+          "count": 175,
+          "p50": 16.6673,
+          "p95": 27.0438,
+          "p99": 34.3508,
+          "max": 36.4898
+        },
+        "readback_age_submissions": {
+          "count": 174,
+          "p50": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "readback_ms": {
+          "count": 174,
+          "p50": 8.9889,
+          "p95": 17.097,
+          "p99": 26.9725,
+          "max": 29.273899999999998
+        }
+      }
+    }
+  },
+  {
+    "target": "native",
+    "pe_machine": "0x8664",
+    "executable_sha256": "6744D7F7E5A89499FEE78931110E57EDFE5373875CECFA32B005D1190036D842",
+    "host_os_64bit": true,
+    "interactive": true,
+    "cycle": 1,
+    "exit_code": 0,
+    "elapsed_seconds": 6.85736,
+    "report": {
+      "mode": "window",
+      "baseline": false,
+      "backend": "vulkan",
+      "resolution": [
+        320,
+        180
+      ],
+      "preview_mode": "Pixel render",
+      "render_size": [
+        330,
+        190
+      ],
+      "target_profile": {
+        "version": 1,
+        "name": "mobile-30",
+        "native_class": false,
+        "render_fps": 30,
+        "p95_ms": 33.33,
+        "p99_ms": 66.67,
+        "process_mib": 512,
+        "thermal_minutes": 60,
+        "pixel_bytes": 12582912,
+        "peak_pixel_bytes": 5781248
+      },
+      "viewport": {
+        "scale": 1.0,
+        "logical_insets": [
+          47.0,
+          0.0,
+          0.0,
+          21.0
+        ],
+        "origin": [
+          183,
+          109
+        ],
+        "display": [
+          640,
+          360
+        ],
+        "surface": [
+          960,
+          600
+        ]
+      },
+      "capabilities": {
+        "backend": "Vulkan",
+        "adapter": "NVIDIA GeForce RTX 3060 Ti",
+        "driver": "621.14",
+        "adapter_limits": {
+          "max_texture_dimension_2d": 32768,
+          "max_color_attachments": 8,
+          "max_color_attachment_bytes_per_sample": 128,
+          "max_buffer_size": 4294967295,
+          "max_bind_groups": 8,
+          "max_uniform_buffer_binding_size": 65536
+        },
+        "device_limits": {
+          "max_texture_dimension_2d": 8192,
+          "max_color_attachments": 3,
+          "max_color_attachment_bytes_per_sample": 20,
+          "max_buffer_size": 268435456,
+          "max_bind_groups": 4,
+          "max_uniform_buffer_binding_size": 16384
+        },
+        "timestamps": "enabled",
+        "timestamp_supported": true,
+        "compression_supported": {
+          "bc": true,
+          "etc2": false,
+          "astc": false
+        },
+        "attachments": [
+          "Rgba8UnormSrgb",
+          "Rgba8Unorm",
+          "R32Uint",
+          "Depth32Float"
+        ],
+        "surface_generation": 4,
+        "target_generation": 5,
+        "present_format": "Bgra8UnormSrgb"
+      },
+      "scene_frames_after_recreation": null,
+      "timed_exit": true,
+      "scene_frames": 140,
+      "fixed_ticks": 296,
+      "scene_nodes": 235,
+      "scene_issues": 0,
+      "scenario": "Station",
+      "settings_loaded": true,
+      "submitted_frames": 141,
+      "runtime_status": "tick 296 | yaw 0.84 | orbit paused | asset Loaded | sim running 1x | view orbit | move XZ | set Station | interact 0 | scene 235 | issues 0",
+      "player_position": [
+        -1.0,
+        0.6000000238418579,
+        0.0
+      ],
+      "metrics": {
+        "cpu_update_render_present_ms": {
+          "count": 119,
+          "p50": 5.557,
+          "p95": 6.282,
+          "p99": 6.5785,
+          "max": 9.8729
+        },
+        "encode_submit_present_ms": {
+          "count": 119,
+          "p50": 3.8324000000000003,
+          "p95": 4.431100000000001,
+          "p99": 4.810499999999999,
+          "max": 6.4734
+        },
+        "extract_resize_acquire_ms": {
+          "count": 119,
+          "p50": 0.3368,
+          "p95": 0.4037,
+          "p99": 0.48050000000000004,
+          "max": 0.7071999999999999
+        },
+        "gpu_room_ms": {
+          "count": 113,
+          "p50": 0.080896,
+          "p95": 0.119808,
+          "p99": 0.124928,
+          "max": 0.124928
+        },
+        "host_interval_ms": {
+          "count": 119,
+          "p50": 33.6086,
+          "p95": 34.053399999999996,
+          "p99": 34.579,
+          "max": 34.7337
+        },
+        "post_present_poll_ms": {
+          "count": 119,
+          "p50": 0.0688,
+          "p95": 0.15990000000000001,
+          "p99": 0.2209,
+          "max": 0.3532
+        },
+        "readback_ms": {
+          "count": 113,
+          "p50": 33.6999,
+          "p95": 34.4178,
+          "p99": 37.913599999999995,
+          "max": 56.5965
+        },
+        "runtime_update_ms": {
+          "count": 119,
+          "p50": 1.277,
+          "p95": 1.5814,
+          "p99": 1.8531000000000002,
+          "max": 2.3308
+        },
+        "surface_acquire_ms": {
+          "count": 119,
+          "p50": 0.11230000000000001,
+          "p95": 0.14980000000000002,
+          "p99": 0.1908,
+          "max": 0.2574
+        }
+      }
+    }
+  },
+  {
+    "target": "native",
+    "pe_machine": "0x8664",
+    "executable_sha256": "6744D7F7E5A89499FEE78931110E57EDFE5373875CECFA32B005D1190036D842",
+    "host_os_64bit": true,
+    "interactive": true,
+    "cycle": 1,
+    "exit_code": 0,
+    "elapsed_seconds": 6.1935405,
+    "report": {
+      "mode": "window",
+      "baseline": false,
+      "backend": "dx12",
+      "resolution": [
+        320,
+        180
+      ],
+      "preview_mode": "Pixel render",
+      "render_size": [
+        330,
+        190
+      ],
+      "target_profile": {
+        "version": 1,
+        "name": "mobile-60",
+        "native_class": false,
+        "render_fps": 60,
+        "p95_ms": 16.67,
+        "p99_ms": 33.33,
+        "process_mib": 512,
+        "thermal_minutes": 60,
+        "pixel_bytes": 12582912,
+        "peak_pixel_bytes": 6073120
+      },
+      "viewport": {
+        "scale": 1.0,
+        "logical_insets": [
+          0.0,
+          0.0,
+          47.0,
+          21.0
+        ],
+        "origin": [
+          136,
+          109
+        ],
+        "display": [
+          640,
+          360
+        ],
+        "surface": [
+          960,
+          600
+        ]
+      },
+      "capabilities": {
+        "backend": "Dx12",
+        "adapter": "NVIDIA GeForce RTX 3060 Ti",
+        "driver": "",
+        "adapter_limits": {
+          "max_texture_dimension_2d": 16384,
+          "max_color_attachments": 8,
+          "max_color_attachment_bytes_per_sample": 128,
+          "max_buffer_size": 2147483647,
+          "max_bind_groups": 8,
+          "max_uniform_buffer_binding_size": 65536
+        },
+        "device_limits": {
+          "max_texture_dimension_2d": 8192,
+          "max_color_attachments": 3,
+          "max_color_attachment_bytes_per_sample": 20,
+          "max_buffer_size": 268435456,
+          "max_bind_groups": 4,
+          "max_uniform_buffer_binding_size": 16384
+        },
+        "timestamps": "enabled",
+        "timestamp_supported": true,
+        "compression_supported": {
+          "bc": true,
+          "etc2": false,
+          "astc": false
+        },
+        "attachments": [
+          "Rgba8UnormSrgb",
+          "Rgba8Unorm",
+          "R32Uint",
+          "Depth32Float"
+        ],
+        "surface_generation": 4,
+        "target_generation": 5,
+        "present_format": "Bgra8UnormSrgb"
+      },
+      "scene_frames_after_recreation": null,
+      "timed_exit": true,
+      "scene_frames": 269,
+      "fixed_ticks": 298,
+      "scene_nodes": 235,
+      "scene_issues": 0,
+      "scenario": "Station",
+      "settings_loaded": true,
+      "submitted_frames": 270,
+      "runtime_status": "tick 298 | yaw 0.84 | orbit paused | asset Loaded | sim running 1x | view orbit | move XZ | set Station | interact 0 | scene 235 | issues 0",
+      "player_position": [
+        -1.0,
+        0.6000000238418579,
+        0.0
+      ],
+      "metrics": {
+        "cpu_update_render_present_ms": {
+          "count": 228,
+          "p50": 8.5335,
+          "p95": 17.9886,
+          "p99": 32.7992,
+          "max": 34.522999999999996
+        },
+        "encode_submit_present_ms": {
+          "count": 228,
+          "p50": 7.0539000000000005,
+          "p95": 7.904700000000001,
+          "p99": 8.268899999999999,
+          "max": 8.361
+        },
+        "extract_resize_acquire_ms": {
+          "count": 228,
+          "p50": 0.2969,
+          "p95": 9.3009,
+          "p99": 24.2482,
+          "max": 25.3221
+        },
+        "gpu_room_ms": {
+          "count": 220,
+          "p50": 0.064512,
+          "p95": 0.083968,
+          "p99": 0.09216,
+          "max": 0.139264
+        },
+        "host_interval_ms": {
+          "count": 228,
+          "p50": 17.0712,
+          "p95": 18.0933,
+          "p99": 33.3257,
+          "max": 34.7778
+        },
+        "post_present_poll_ms": {
+          "count": 228,
+          "p50": 0.0921,
+          "p95": 0.3265,
+          "p99": 0.4749,
+          "max": 0.6312
+        },
+        "readback_ms": {
+          "count": 220,
+          "p50": 16.8035,
+          "p95": 18.4397,
+          "p99": 28.056500000000003,
+          "max": 44.8535
+        },
+        "runtime_update_ms": {
+          "count": 228,
+          "p50": 1.0069000000000001,
+          "p95": 1.2246,
+          "p99": 1.3661999999999999,
+          "max": 1.4604
+        },
+        "surface_acquire_ms": {
+          "count": 228,
+          "p50": 0.0698,
+          "p95": 9.082099999999999,
+          "p99": 24.0119,
+          "max": 25.1174
+        }
+      }
+    }
+  },
+  {
+    "target": "i686-pc-windows-msvc",
+    "pe_machine": "0x014c",
+    "executable_sha256": "16016C7735792019CD472C28D38F0DD133CCD062AC61EDF818B62E50212FDC7D",
+    "host_os_64bit": true,
+    "interactive": true,
+    "cycle": 1,
+    "exit_code": 0,
+    "elapsed_seconds": 6.081421,
+    "report": {
+      "backend": "vulkan",
+      "baseline": false,
+      "capabilities": {
+        "adapter": "NVIDIA GeForce RTX 3060 Ti",
+        "adapter_limits": {
+          "max_bind_groups": 8,
+          "max_buffer_size": 4294967295,
+          "max_color_attachment_bytes_per_sample": 128,
+          "max_color_attachments": 8,
+          "max_texture_dimension_2d": 32768,
+          "max_uniform_buffer_binding_size": 65536
+        },
+        "attachments": [
+          "Rgba8UnormSrgb",
+          "Rgba8Unorm",
+          "R32Uint",
+          "Depth32Float"
+        ],
+        "backend": "Vulkan",
+        "compression_supported": {
+          "astc": false,
+          "bc": true,
+          "etc2": false
+        },
+        "device_limits": {
+          "max_bind_groups": 4,
+          "max_buffer_size": 268435456,
+          "max_color_attachment_bytes_per_sample": 20,
+          "max_color_attachments": 3,
+          "max_texture_dimension_2d": 8192,
+          "max_uniform_buffer_binding_size": 16384
+        },
+        "driver": "621.14",
+        "present_format": "Bgra8UnormSrgb",
+        "surface_generation": 4,
+        "target_generation": 5,
+        "timestamp_supported": true,
+        "timestamps": "enabled"
+      },
+      "fixed_ticks": 297,
+      "metrics": {
+        "cpu_update_render_present_ms": {
+          "count": 119,
+          "max": 24.528100000000002,
+          "p50": 6.3657,
+          "p95": 19.1159,
+          "p99": 23.5066
+        },
+        "encode_submit_present_ms": {
+          "count": 119,
+          "max": 5.7218,
+          "p50": 4.4497,
+          "p95": 5.162,
+          "p99": 5.4608
+        },
+        "extract_resize_acquire_ms": {
+          "count": 119,
+          "max": 18.4164,
+          "p50": 0.3864,
+          "p95": 13.234,
+          "p99": 17.4799
+        },
+        "gpu_room_ms": {
+          "count": 132,
+          "max": 0.162816,
+          "p50": 0.029696,
+          "p95": 0.11776,
+          "p99": 0.120832
+        },
+        "host_interval_ms": {
+          "count": 119,
+          "max": 34.6804,
+          "p50": 33.624,
+          "p95": 34.1012,
+          "p99": 34.6371
+        },
+        "post_present_poll_ms": {
+          "count": 119,
+          "max": 0.2863,
+          "p50": 0.1087,
+          "p95": 0.2039,
+          "p99": 0.2457
+        },
+        "readback_ms": {
+          "count": 132,
+          "max": 35.5135,
+          "p50": 0.7743,
+          "p95": 34.7452,
+          "p99": 35.07
+        },
+        "runtime_update_ms": {
+          "count": 119,
+          "max": 1.7685000000000002,
+          "p50": 1.391,
+          "p95": 1.5487000000000002,
+          "p99": 1.6171
+        },
+        "surface_acquire_ms": {
+          "count": 119,
+          "max": 18.128600000000002,
+          "p50": 0.1155,
+          "p95": 12.960299999999998,
+          "p99": 17.176099999999998
+        }
+      },
+      "mode": "window",
+      "player_position": [
+        -1.0,
+        0.6000000238418579,
+        0.0
+      ],
+      "preview_mode": "Pixel render",
+      "render_size": [
+        330,
+        190
+      ],
+      "resolution": [
+        320,
+        180
+      ],
+      "runtime_status": "tick 297 | yaw 0.84 | orbit paused | asset Loaded | sim running 1x | view orbit | move XZ | set Station | interact 0 | scene 235 | issues 0",
+      "scenario": "Station",
+      "scene_frames": 147,
+      "scene_frames_after_recreation": null,
+      "scene_issues": 0,
+      "scene_nodes": 235,
+      "settings_loaded": true,
+      "submitted_frames": 148,
+      "target_profile": {
+        "name": "x86-30",
+        "native_class": true,
+        "p95_ms": 33.33,
+        "p99_ms": 66.67,
+        "peak_pixel_bytes": 5781248,
+        "pixel_bytes": 12582912,
+        "process_mib": 768,
+        "render_fps": 30,
+        "thermal_minutes": 60,
+        "version": 1
+      },
+      "timed_exit": true,
+      "viewport": {
+        "display": [
+          960,
+          540
+        ],
+        "logical_insets": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin": [
+          0,
+          30
+        ],
+        "scale": 1.0,
+        "surface": [
+          960,
+          600
+        ]
+      }
+    }
+  },
+  {
+    "target": "native",
+    "pe_machine": "0x8664",
+    "executable_sha256": "6744D7F7E5A89499FEE78931110E57EDFE5373875CECFA32B005D1190036D842",
+    "host_os_64bit": true,
+    "interactive": true,
+    "cycle": 1,
+    "exit_code": 0,
+    "elapsed_seconds": 5.0057788,
+    "report": {
+      "mode": "window",
+      "baseline": false,
+      "backend": "vulkan",
+      "resolution": [
+        320,
+        180
+      ],
+      "preview_mode": "Pixel render",
+      "render_size": [
+        330,
+        190
+      ],
+      "target_profile": {
+        "version": 1,
+        "name": "desktop-60",
+        "native_class": true,
+        "render_fps": 60,
+        "p95_ms": 16.67,
+        "p99_ms": 33.33,
+        "process_mib": 1024,
+        "thermal_minutes": 60,
+        "pixel_bytes": 12582912,
+        "peak_pixel_bytes": 5781248
+      },
+      "viewport": {
+        "scale": 1.0,
+        "logical_insets": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin": [
+          0,
+          30
+        ],
+        "display": [
+          960,
+          540
+        ],
+        "surface": [
+          960,
+          600
+        ]
+      },
+      "capabilities": {
+        "backend": "Vulkan",
+        "adapter": "NVIDIA GeForce RTX 3060 Ti",
+        "driver": "621.14",
+        "adapter_limits": {
+          "max_texture_dimension_2d": 32768,
+          "max_color_attachments": 8,
+          "max_color_attachment_bytes_per_sample": 128,
+          "max_buffer_size": 4294967295,
+          "max_bind_groups": 8,
+          "max_uniform_buffer_binding_size": 65536
+        },
+        "device_limits": {
+          "max_texture_dimension_2d": 8192,
+          "max_color_attachments": 3,
+          "max_color_attachment_bytes_per_sample": 20,
+          "max_buffer_size": 268435456,
+          "max_bind_groups": 4,
+          "max_uniform_buffer_binding_size": 16384
+        },
+        "timestamps": "enabled",
+        "timestamp_supported": true,
+        "compression_supported": {
+          "bc": true,
+          "etc2": false,
+          "astc": false
+        },
+        "attachments": [
+          "Rgba8UnormSrgb",
+          "Rgba8Unorm",
+          "R32Uint",
+          "Depth32Float"
+        ],
+        "surface_generation": 4,
+        "target_generation": 5,
+        "present_format": "Bgra8UnormSrgb"
+      },
+      "scene_frames_after_recreation": null,
+      "timed_exit": true,
+      "scene_frames": 193,
+      "fixed_ticks": 237,
+      "scene_nodes": 235,
+      "scene_issues": 0,
+      "scenario": "Station",
+      "settings_loaded": true,
+      "submitted_frames": 194,
+      "runtime_status": "tick 237 | yaw 0.84 | orbit paused | asset Loaded | sim running 1x | view orbit | move XZ | set Station | interact 0 | scene 235 | issues 0",
+      "player_position": [
+        -1.0,
+        0.6000000238418579,
+        0.0
+      ],
+      "metrics": {
+        "cpu_update_render_present_ms": {
+          "count": 164,
+          "p50": 5.3463,
+          "p95": 33.5656,
+          "p99": 38.7772,
+          "max": 41.841
+        },
+        "encode_submit_present_ms": {
+          "count": 164,
+          "p50": 3.8257,
+          "p95": 4.2189000000000005,
+          "p99": 4.5284,
+          "max": 4.5389
+        },
+        "extract_resize_acquire_ms": {
+          "count": 164,
+          "p50": 0.3387,
+          "p95": 28.398,
+          "p99": 33.4792,
+          "max": 36.757
+        },
+        "gpu_room_ms": {
+          "count": 143,
+          "p50": 0.06656,
+          "p95": 0.086016,
+          "p99": 0.08704,
+          "max": 0.08704
+        },
+        "host_interval_ms": {
+          "count": 164,
+          "p50": 17.0774,
+          "p95": 34.568000000000005,
+          "p99": 41.9557,
+          "max": 45.237100000000005
+        },
+        "post_present_poll_ms": {
+          "count": 164,
+          "p50": 0.0694,
+          "p95": 0.1724,
+          "p99": 0.2395,
+          "max": 0.3234
+        },
+        "readback_ms": {
+          "count": 143,
+          "p50": 14.9824,
+          "p95": 20.5563,
+          "p99": 28.9756,
+          "max": 39.4937
+        },
+        "runtime_update_ms": {
+          "count": 164,
+          "p50": 0.9875999999999999,
+          "p95": 1.1583999999999999,
+          "p99": 1.4138,
+          "max": 1.6516
+        },
+        "surface_acquire_ms": {
+          "count": 164,
+          "p50": 0.1093,
+          "p95": 28.1924,
+          "p99": 33.265299999999996,
+          "max": 36.5475
+        }
+      }
+    }
+  }
+]
