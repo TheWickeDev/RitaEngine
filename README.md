@@ -1,5 +1,180 @@
 # RitaEngine
 
+[English](#english) · [繁體中文](#繁體中文)
+
+## English
+
+RitaEngine is a game engine built around a fully 3D world. Its renderer supports multiple visual styles. Pixel art and stylized 3D are the default benchmarks for development and testing.
+
+**Technology stack** — Rust, modular Bevy core, custom wgpu renderer, GPUI editor, and Rust-native Blueprint.
+
+**[M3-11 Play / Stop / Pause / Step](docs/validation/M3.md#m3-11-play)** passed headless and offscreen Vulkan and DX12 tests on Windows x64. Play unsaved edits in a separate World, pause and advance one step at a time, then stop with your draft intact. Headless replay comparisons are also available. [Controls](docs/demo-guide.md#m3-11-play) · [Workflow](docs/code/README.md#m3-11-play)
+
+**[M3-10 Basic prefabs](docs/validation/M3.md#m3-10-最小-prefab)** passed headless and offscreen Vulkan and DX12 tests on Windows x64. Add Gate to Station, override or reset properties, update the source, and save a verified runtime scene as a copy. [Guide](docs/demo-guide.md#m3-10-最小-prefab) · [Workflow](docs/code/README.md#m3-10-最小-prefab)
+
+**[M3-09 Assets and static glTF import](docs/validation/M3.md#m3-09-assets-與靜態-gltf-匯入)** passed headless and offscreen Vulkan and DX12 tests on Windows x64. Browse, assign, relink, and replace versions of static glTF/GLB models, or restore the scene. [Examples and limitations](docs/demo-guide.md#m3-09-assets-與靜態-gltf-匯入) · [Workflow](docs/code/README.md#m3-09-assets-與靜態-gltf-匯入)
+
+**[M3-08 Undo / Redo](docs/validation/M3.md#m3-08-undoredo)** passed headless and offscreen tests on Windows x64. Use Ctrl+Z to undo and Ctrl+Y or Ctrl+Shift+Z to redo. History covers batch transactions, subtree references, drag operations, and in-memory CLI sessions. [Guide](docs/demo-guide.md#m3-08-undoredo) · [Workflow](docs/code/README.md#m3-08-undoredo)
+
+**[M3-07 Transform gizmos](docs/validation/M3.md#m3-07-transform-gizmos)** passed offscreen Vulkan and DX12 tests on Windows x64. Select a node and use W/E/R to move, rotate, or scale. L switches between local and world coordinates. S toggles snapping. Drag to preview the subtree, release to commit once, or press Esc to cancel. [Controls and screenshots](docs/demo-guide.md#m3-07-transform-gizmos) · [Headless tests](docs/development.md#無視窗驗證-viewport)
+
+**[M3-06 Viewport controls and picking](docs/validation/M3.md#m3-06-viewport-操作與-picking)** passed offscreen Vulkan and DX12 tests on Windows x64. Drag with the middle button to pan or the right button to orbit. Scroll to zoom, left-click to select a visible object, and press Home to restore the scene camera. [Controls](docs/demo-guide.md#m3-06-viewport-操作與-picking) · [Headless tests](docs/development.md#無視窗驗證-viewport)
+
+**[M3-05 Reflection-based Inspector](docs/validation/M3.md#m3-05-反射式-inspector)** passed Windows x64 validation. Edit node transforms, cameras, shared materials, and registered components. Try keyboard input, color swatches, and projection changes in the [Gate example](docs/demo-guide.md#m3-05-反射式-inspector). Choose **Save copy** to keep your changes.
+
+**[M3-04 Hierarchy](docs/validation/M3.md#m3-04-hierarchy)** passed Windows x64 validation. Select, create, duplicate, or delete subtrees. Reparent nodes while preserving local or world transforms. Try the [Gate walkthrough](docs/demo-guide.md#m3-04-hierarchy) and choose **Save copy** before reloading.
+
+**[M3-03 EditorCommand and Snapshot](docs/validation/M3.md#m3-03-editorcommand-與-snapshot)** passed Windows x64 validation. Nudge positions along three axes in the Inspector. The CLI reads snapshots, previews diffs, and commits batches. Choose **Save copy** before closing or reloading. [Gate commands and transactions](docs/demo-guide.md#m3-03-快照與批次修改)
+
+**[M3-02 Scene schema and stable references](docs/validation/M3.md#m3-02-場景-schema-與穩定引用)** passed Windows x64 validation. Open v1 or v2 scenes and rebuild the Edit World from the source. Use the CLI to repair references and save a new file. [Single-root Gate template](crates/rita_demo/Gate.rita) · [Guide](docs/demo-guide.md#m3-02-場景遷移與引用修復)
+
+**[M3-01 Projects and editor shell](docs/validation/M3.md)** passed Windows x64 validation. Run `.\Start-RitaEngine.cmd -Mode studio` from the repository root to open Station in a five-panel workspace. Load or switch projects and preview Pixel or 3D rendering. [Guide](docs/demo-guide.md#m3-01-專案與-editor-shell) · [Screenshot](docs/validation/evidence/m3-01/station.jpg)
+
+The M0 prototype combines asynchronous asset loading, a wgpu 3D window, and an embedded GPUI viewport. Development tools and environment checks are included. M1 split the engine into six crates. The Windows development Player and GPUI preview share Pixel Room. The core uses `bevy_time` and `bevy_input`.
+
+**Platform goals** — The editor runs on Windows x64. Planned Player targets include Windows x64/x86, macOS, Linux, iOS, and Android, with room for future PlayStation, Xbox, and Switch ports. A full Editor port to other operating systems is not required within the current scope. Current hardware testing covers the Windows x64 prototype and a minimal x86 Player under WOW64 with Vulkan. Other targets await native testing.
+
+### Product goals
+
+- Rotate the camera freely in one 3D scene and switch between top-down, side, planar 2D, first-person, and third-person gameplay.
+- Make top-down and side-view 2.5D the main authoring workflows while preserving depth and occlusion.
+- Share scene, camera, material, and depth data across rendering modes. Configure resolution, lighting, and post-processing independently.
+- Test stability, lighting, shadows, outlines, and color grading in low-resolution pixel and stylized 3D modes. Keep a native-resolution 3D preview available.
+- Edit scenes, assets, component properties, and Blueprints in GPUI.
+- Let Rust developers register visual nodes that creators can connect in typed graphs to define gameplay.
+
+t3ssel8r and *SIGNALIS* are visual references for the default style. RitaEngine uses its own rendering specifications and test scenes for validation.
+
+### Documentation
+
+| Document | Coverage |
+| --- | --- |
+| [Architecture](docs/architecture.md) | Modules, runtime flow, cameras, rendering, GPUI integration, Blueprint, and asset contracts |
+| [Acacia architecture review](docs/acacia-review.md) | Source analysis, adopted and deferred designs, and Pixel Room test cases |
+| [OP Nova architecture review](docs/op-nova-review.md) | Draft recovery, headless play, gameplay validation, offscreen review, and build receipts in the [phased plan](docs/roadmap.md#nova-plan) |
+| [M0–M6 roadmap](docs/roadmap.md) | 106 tasks, milestone deliverables, and cross-platform game build validation |
+| [Status and next steps](docs/current-status.md) | M0 validation gaps, M1–M6 progress, and recent work |
+| [Demo customization](docs/demo-guide.md) | Room position, size, colors, cameras, drag direction, and rebuilding |
+| [Study plan](docs/study-plan.md) | Books, GitHub projects, and games mapped to milestones and exercises |
+| [Platforms and consoles](docs/platforms.md) | Player targets, build hosts, SDKs, mobile lifecycle, x86 compatibility, and console stages C0–C3 |
+| [Development environment](docs/development.md) | Tools, PowerShell setup, verification commands, and GitHub configuration |
+| [Code reference](docs/code/README.md) | File responsibilities, function contracts, call relationships, ownership, and execution flow |
+| [M0 validation](docs/validation/M0.md) | Commands, environment, screenshots, performance, and known limitations |
+| [M0 Windows x86 validation](docs/validation/M0-windows-x86.md) | GPUI-free 32-bit Player, Vulkan success, DX12 failure, and toolchain baseline |
+| [M1 core and platform services](docs/validation/M1.md) | Runtime, renderer contract, standalone Player, and platform test coverage |
+| [M2 pixel rendering](docs/validation/M2.md) | Low resolutions, integer scaling, downsampling, pixel comparisons across backends, and controls |
+
+### Development setup
+
+```powershell
+. .\scripts\dev-shell.ps1
+cargo run --locked -p rita-env-check
+```
+
+To check wgpu GPU initialization and build the GPUI dependencies, run
+
+```powershell
+cargo run --locked -p rita-env-check --all-features
+```
+
+This check excludes the game window and GPUI viewport integration.
+
+### Run the standalone Player
+
+In PowerShell, run the following commands from the repository root.
+
+```powershell
+. .\scripts\dev-shell.ps1
+cargo run --locked -p rita_player -- vulkan 320
+```
+**Scene and movement.** Press B to cycle through the Station overview, ramp, character close-up, and classic room. Move with WASD, switch movement modes with M, change elevation with E, and return to the start with H.
+
+**Camera.** Rotate with the arrow keys or left-drag. C switches between Orbit and top-down views. R cycles through five cameras. O changes projection, Z/X zoom, L changes the clipping range, and F resets the camera. Space toggles automatic rotation. Escape closes the Player.
+
+**Simulation.** In both the Player and GPUI preview, K pauses or resumes, N advances one tick while paused, and the number row keys 1/2/3 select 0.5×, 1×, or 2× speed.
+
+The Player bundles Pixel Room. Rebuild after editing `crates/rita_demo/assets/valid.room`. The GPUI preview reads the file at startup.
+
+### Run the GPUI preview and M0 tools
+
+Double-click **[Start-RitaEngine.cmd](Start-RitaEngine.cmd)** in the repository root to load the development environment, build incrementally, and launch the GPUI preview. The first build may take a while. Drag in the viewport to rotate. Press Q or close the window to quit. If startup fails, the console stays open with the error message.
+
+Use **3D preview / Pixel** on the left or press **P** to compare rendering modes. Station starts with a fixed view. Press Space to start automatic rotation. [Preview controls](docs/demo-guide.md#查看-pixel-render-前的場景)
+
+The default is Vulkan at 320×180. To launch a different configuration in PowerShell, run
+
+```powershell
+.\Start-RitaEngine.cmd -Mode window -Backend dx12 -Width 640
+```
+
+The development launcher requires Rust and MSVC. To build and run manually, use
+
+```powershell
+cargo build --locked -p rita-m0 --all-features
+.\target\debug\rita-m0.exe assets
+.\target\debug\rita-m0.exe window vulkan 320
+.\target\debug\rita-m0.exe editor vulkan 320
+```
+
+Close each window before starting the next. You can replace 320 with 640 and vulkan with dx12. In GPUI, drag or use the arrow keys to rotate. Space toggles automatic rotation, Escape releases focus, and Q quits.
+
+```powershell
+cargo test --locked -p rita-m0 --all-features
+python scripts/check-docs.py
+```
+
+Update the documentation for every project-owned source file and named function when making changes. See [AGENTS.md](AGENTS.md).
+
+### Progress
+
+Outstanding M1 items remain on hold. M2-01 through M2-11 passed local Windows x64 validation on 2026-12-23. M2-12 established [eight Station visual and performance baselines](docs/validation/M2.md#第十二批-m2-12-視覺與效能基準). The [30-second synchronized video](docs/validation/evidence/m2-12/comparison.mp4) compares styles, resolutions, and projections. Both the Vulkan Player and GPUI exceeded the frame-time budget for 60 FPS.
+
+[M2-13 Backend capabilities and presentation generations](docs/validation/M2.md#第十三批-m2-13-backend-與-capability) passed on Windows x64 with Vulkan and DX12. View the [device capability report](docs/validation/evidence/m2-13-windows.json) or follow the [guide](docs/demo-guide.md#m2-13-查看後端能力並重建-surface) to repeat the checks. Metal and mobile targets await hardware testing.
+
+[M2-14 Desktop and mobile pixel quality](docs/validation/M2.md#第十四批-m2-14-桌面mobile-像素品質) covered 224 frames per configuration on Windows x64 Vulkan, Windows x64 DX12, and WOW64 Vulkan. The [guide](docs/demo-guide.md#m2-14-安全區與目標設定) covers safe areas and 30/60 FPS presets. WOW64 Vulkan exceeded the p95 frame-time budget in all three 60 FPS runs. WOW64 DX12 failed to create a pipeline. Mobile layouts were simulated on desktop, so phone performance remains unknown.
+
+[M2-15 Platform shader and texture variants](docs/validation/M2.md#第十五批-m2-15-平台-shadertexture-變體) are integrated into Player builds. Tests covered 18 cache keys across seven targets. Offline WGSL, RGBA8 fallback, and BC1 sampling passed on x64 Vulkan, x64 DX12, and WOW64 Vulkan. WOW64 DX12 still fails at pipeline creation. [Asset cooking](docs/demo-guide.md#m2-15-烘製平台變體) · [Targets and limitations](docs/platforms.md#m2-15-渲染資產)
+
+The [render pass contract](docs/code/passes.md) defines four scene attachments for color, depth, world normals, and object IDs. Orthographic Pixel mode compensates for camera translation, as shown in the [Station capture](docs/validation/evidence/m2-07-960.png). The demo uses soft shadows from the main light and [one-pixel outlines](docs/validation/evidence/m2-06-1.png). Press **T** to cycle through [Pixel Diorama](docs/validation/evidence/m2-10-diorama.png), [Retro Horror](docs/validation/evidence/m2-10-horror.png), and the original scene.
+
+In GPUI, **F5** reloads render settings, materials, PNGs, and shaders. A failed reload keeps the previous version. The renderer supports cutouts, sorted transparency, and same-frame single-point picking. The Station floor uses nearest-neighbor magnification and linear mip blending for minification. See the [perspective view](docs/validation/evidence/m2-08-vulkan-Perspective.png). In GPUI and the Player, **P** switches between Pixel and native 3D, and **G** switches between 320×180 and 640×360. Pause with **K** to compare four-level and continuous lighting. [Controls and letterboxing](docs/demo-guide.md) · [Validation](docs/validation/M2.md)
+
+M0-01 through M0-11 passed Windows x64 prototype validation. M0-12 through M0-15 extend the plan to cross-platform game builds. M1 introduced a shared core, renderer contract, and desktop Player. Each additional host still needs build and device validation before cross-platform export can be confirmed.
+
+**2026-10-22 · M0-13/15 partially complete.** The x86 Player built and passed GPU and window checks under WOW64 with Vulkan. DX12 remains unresolved. Other hardware tests are on hold. The x86 report above includes the minimal preview command. The root launcher opens the x64 GPUI preview.
+
+**2026-10-23 · GPUI viewport.** Switch between native 3D and Pixel to compare the same scene and camera rendered at different resolutions. [Validation report](docs/validation/viewport-preview.md)
+
+**2026-12-05 · M1-03 Simulation clock.** Both desktop hosts share pause, single-step, and speed controls. Fixed scheduling and presentation interpolation passed tests. [Batch 3](docs/validation/M1.md#第三批模擬時鐘)
+
+**2026-12-05 · M1-04 Keyboard and mouse.** Both desktop hosts share a fixed-update action queue and can switch between Orbit and top-down views. [Batch 4](docs/validation/M1.md#第四批固定更新輸入)
+
+**2026-12-05 · M1-05 Scene hierarchy and identity.** The core addresses entities by stable IDs. The demo room resolves source keys using GUIDs. [Batch 5](docs/validation/M1.md#第五批場景階層與穩定識別)
+
+**2026-12-14 · M1-06 CPU assets and scene loading.** The status message `scene 6 | issues 0` means six scene entities and their dependencies loaded successfully. [Scene format](docs/code/scene-asset.md) · [Batch 6](docs/validation/M1.md#第六批-cpu-資產與場景載入)
+
+**2026-12-14 · M1-07 GPU resources.** Launch Start-RitaEngine.cmd to see the scene-defined grid floor and GPU resource counts. Press E to change the orange box’s elevation and P to switch between Pixel and native 3D. [Edit demo objects](docs/demo-guide.md#修改箱子並重新預覽) · [Batch 7](docs/validation/M1.md#第七批場景抽取與-gpu-快取)
+
+**2026-12-14 · M1-08 Debug views.** Pause with **K**, then use the upper-right controls or **V** to compare material lighting, world coordinates, normals, and depth. The top bar shows submitted and frustum-culled object counts. [View legend](docs/demo-guide.md#檢查座標法線與深度) · [Batch 8](docs/validation/M1.md#第八批視錐剔除與除錯檢視)
+
+**2026-12-15 · M1-09 Cameras.** Double-click [Start-RitaEngine.cmd](Start-RitaEngine.cmd), select **Third person** on the Camera toolbar, and press **E** to watch the camera follow the orange box vertically. [Five camera modes](docs/demo-guide.md#五種相機與鏡頭控制) · [Batch 9](docs/validation/M1.md#第九批五種相機與投影)
+
+**2026-12-17 · M1-10 Movement.** Press **C** for a top-down view and move the box with **WASD**. The **Move** control offers XZ, XY, slope, and free 3D movement. Live coordinates appear on the right. [Controls](docs/demo-guide.md#移動玩家與切換平面) · [Batch 10](docs/validation/M1.md#第十批平面移動與模式切換)
+
+**2026-12-18 · M1-11 Station.** Double-click [Start-RitaEngine.cmd](Start-RitaEngine.cmd) to explore the station, corridor, ramp, door, and 3D robot. Click **Scene** or press **B** to compare four scenarios. [Controls and settings](docs/demo-guide.md#四個測試情境) · [Batch 11](docs/validation/M1.md#第十一批站房幾何與測試情境)
+
+**2026-12-20 · M1-12 Focus and regression tests.** The lower-right indicator shows keyboard focus. Press Esc to release it and click the preview to regain it. Run `.\scripts\verify-m1.ps1` to check six engine crates. Add `-Interactive` to build and repeatedly launch and close the standalone Player. [Regression guide](docs/code/verify-m1.md) · [Batch 12](docs/validation/M1.md#第十二批執行核心回歸)
+
+**2026-12-22 · M1-14 Storage.** The Windows Player integrates optional storage services. Both x64 and WOW64 passed 56 headless tests each. Stable references can be saved now. Full game saves are scheduled for M5-08. [M1 review and batch 13](docs/validation/M1.md#第十三批可攜資料與儲存)
+
+**2026-12-22 · M1-16 Desktop validation in progress.** Both Windows ABIs linked and passed 57 tests each. WOW64 DX12 still has a pipeline error. Rust libraries were cross-compiled for Linux x64 and macOS Intel/Apple Silicon but have yet to run on those systems. M1-15 is on hold. [Instructions](docs/development.md) · [Batch 14 and limitations](docs/validation/M1.md#第十四批桌面跨目標建置與測試)
+
+Design baseline updated 2026-10-20. Development environment updated 2026-10-21.
+
+---
+
+## 繁體中文
+
 以完整 3D 世界為基礎，具備多用途渲染架構的遊戲引擎。像素化與風格化 3D 是預設開發和驗收基準，專案可依需要選擇其他渲染方式。
 
 技術方向：**Rust + Bevy Modular Core + Custom wgpu Renderer + GPUI Editor + Rust Native Blueprint**。
@@ -30,7 +205,7 @@
 
 **跨平台目標是產出多平台遊戲**：使用 Windows x64 編輯器，輸出 Windows x64／x86、macOS、Linux、iOS、Android Player；保留 PlayStation／Xbox／Switch 移植空間。完整 Editor 移植到其他 OS 不列為本次必要範圍。目前已有 Windows x64 原型，以及 x86 Player 在 WOW64／Vulkan 下的最小驗證；其他平台仍待實測。
 
-## 產品目標
+### 產品目標
 
 - 同一個 3D 場景支援自由旋轉，以及俯視、側視、2D 平面玩法、第一人稱與第三人稱模式。
 - 以 Top-Down／Side 2.5D 為主要創作流程，同時維持完整的空間、深度與遮擋關係。
@@ -41,7 +216,7 @@
 
 t3ssel8r 與《SIGNALIS》是預設風格的視覺參考；RitaEngine 的實作以自己的渲染規格與測試場景驗收。
 
-## 文件
+### 文件
 
 | 文件 | 內容 |
 | --- | --- |
@@ -60,7 +235,7 @@ t3ssel8r 與《SIGNALIS》是預設風格的視覺參考；RitaEngine 的實作�
 | [M1 核心與平台服務驗收](docs/validation/M1.md) | 執行核心、渲染契約、獨立 Player 與平台驗證範圍 |
 | [M2 像素渲染驗收](docs/validation/M2.md) | 低解析度、整數倍率、縮圖、兩後端逐像素比對與操作 |
 
-## 開始開發
+### 開始開發
 
 ```powershell
 . .\scripts\dev-shell.ps1
@@ -75,7 +250,7 @@ cargo run --locked -p rita-env-check --all-features
 
 此驗證程式不包含遊戲視窗或 GPUI viewport 整合。
 
-## 啟動獨立 Player
+### 啟動獨立 Player
 
 在專案根目錄的 PowerShell 執行以下命令。B 切換站房全景、坡道、角色特寫與經典房間。WASD 移動玩家，M 切換移動模式，H 返回起點。方向鍵或左鍵拖曳旋轉，E 升降玩家，C 切換 Orbit／俯視，R 巡覽五種相機，O 切換投影，Z／X 縮放，L 切換裁切範圍，F 重設鏡頭。Space 切換自動旋轉，Escape 關閉。Player 與 GPUI 預覽都可用 K 暫停或繼續模擬、N 在暫停時前進一個 tick、主鍵盤 1／2／3 切換 0.5／1／2 倍速。獨立 Player 隨執行檔攜帶 Pixel Room。修改 `crates/rita_demo/assets/valid.room` 後重新建置 Player 即可套用。GPUI 預覽會在啟動時讀取該檔案。
 
@@ -84,7 +259,7 @@ cargo run --locked -p rita-env-check --all-features
 cargo run --locked -p rita_player -- vulkan 320
 ```
 
-## 啟動 GPUI 預覽與 M0 工具
+### 啟動 GPUI 預覽與 M0 工具
 
 在檔案總管雙擊專案根目錄的 **[Start-RitaEngine.cmd](Start-RitaEngine.cmd)**，即可自動載入開發環境、增量建置並開啟 GPUI 預覽。首次建置可能較久；成功啟動後拖曳 viewport 旋轉，按 Q 或關閉視窗退出。若啟動失敗，console 會保留錯誤訊息。
 
@@ -114,7 +289,7 @@ python scripts/check-docs.py
 
 每支自有程式與每個具名函式均需同步更新說明，規則見 [AGENTS.md](AGENTS.md)。
 
-## 目前進度
+### 目前進度
 
 M1 未完成項目維持暫緩。2026-12-23，M2-01 至 M2-11 通過 Windows x64 本機驗收。M2-12 已建立 [Station 八組畫面與效能基準](docs/validation/M2.md#第十二批-m2-12-視覺與效能基準)，[30 秒同步影片](docs/validation/evidence/m2-12/comparison.mp4) 可比較兩種風格、解析度及投影。Vulkan 的 Player 與 GPUI 幀間隔均未達 60 FPS 預算。
 
