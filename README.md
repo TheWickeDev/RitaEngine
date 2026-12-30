@@ -127,7 +127,7 @@ Update the documentation for every project-owned source file and named function 
 
 ### Progress
 
-Outstanding M1 items remain on hold. M2-01 through M2-11 passed local Windows x64 validation on 2026-12-23. M2-12 established [eight Station visual and performance baselines](docs/validation/M2.md#第十二批-m2-12-視覺與效能基準). The [30-second synchronized video](docs/validation/evidence/m2-12/comparison.mp4) compares styles, resolutions, and projections. Both the Vulkan Player and GPUI exceeded the frame-time budget for 60 FPS.
+Outstanding M1 items remain on hold. M2-01 through M2-11 passed local Windows x64 validation on 2026-12-23. M2-12 established [eight Station visual and performance baselines](docs/validation/M2.md#第十二批-m2-12-視覺與效能基準). The [30-second synchronized video](https://github.com/TheWickeDev/RitaEngine/blob/dd0ed711d50f2c094753b6b4322de7513ee19e88/docs/validation/evidence/m2-12/comparison.mp4) compares styles, resolutions, and projections. Both the Vulkan Player and GPUI exceeded the frame-time budget for 60 FPS.
 
 [M2-13 Backend capabilities and presentation generations](docs/validation/M2.md#第十三批-m2-13-backend-與-capability) passed on Windows x64 with Vulkan and DX12. View the [device capability report](docs/validation/evidence/m2-13-windows.json) or follow the [guide](docs/demo-guide.md#m2-13-查看後端能力並重建-surface) to repeat the checks. Metal and mobile targets await hardware testing.
 
@@ -291,7 +291,7 @@ python scripts/check-docs.py
 
 ### 目前進度
 
-M1 未完成項目維持暫緩。2026-12-23，M2-01 至 M2-11 通過 Windows x64 本機驗收。M2-12 已建立 [Station 八組畫面與效能基準](docs/validation/M2.md#第十二批-m2-12-視覺與效能基準)，[30 秒同步影片](docs/validation/evidence/m2-12/comparison.mp4) 可比較兩種風格、解析度及投影。Vulkan 的 Player 與 GPUI 幀間隔均未達 60 FPS 預算。
+M1 未完成項目維持暫緩。2026-12-23，M2-01 至 M2-11 通過 Windows x64 本機驗收。M2-12 已建立 [Station 八組畫面與效能基準](docs/validation/M2.md#第十二批-m2-12-視覺與效能基準)，[30 秒同步影片](https://github.com/TheWickeDev/RitaEngine/blob/dd0ed711d50f2c094753b6b4322de7513ee19e88/docs/validation/evidence/m2-12/comparison.mp4) 可比較兩種風格、解析度及投影。Vulkan 的 Player 與 GPUI 幀間隔均未達 60 FPS 預算。
 
 [M2-13 後端能力與呈現世代](docs/validation/M2.md#第十三批-m2-13-backend-與-capability) 在 Windows x64 的 Vulkan 和 DX12 已驗證。可查看 [裝置能力報告](docs/validation/evidence/m2-13-windows.json) 或依[指南](docs/demo-guide.md#m2-13-查看後端能力並重建-surface)重跑。Metal 和行動目標尚未實機驗證。
 

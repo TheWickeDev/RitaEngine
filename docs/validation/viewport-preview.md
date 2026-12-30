@@ -45,7 +45,7 @@ git diff --check
 .\scripts\verify-m0.ps1 -Mode editor -Backend vulkan -Width 320 -Seconds 180 -Interactive
 ```
 
-以 computer-use 操作可見視窗，按 Q 提早正常結束。記錄於本機 `logs/m0/20261023-023611-566-native-editor-vulkan-320`；[保存的 JSON](evidence/viewport-preview.json) 含執行檔 SHA256／PE 身分與量測，另保存 [stdout](evidence/viewport-preview.stdout.txt) 及 [空 stderr](evidence/viewport-preview.stderr.txt)。
+以 computer-use 操作可見視窗，按 Q 提早正常結束。記錄於本機 `logs/m0/20261023-023611-566-native-editor-vulkan-320`。[保存的 JSON](evidence/viewport-preview.json) 含執行檔 SHA256／PE 身分與量測。stdout 與空白的 stderr 僅保留於本機。
 
 | 動作 | 實際結果 |
 | --- | --- |

@@ -213,7 +213,7 @@ flowchart LR
 
 2026-12-22 已沿用 M1 的 Windows x64 世界、相機與渲染資料流開始 M2。依使用者指示暫緩 M1 所有未完成項目，保留 M1-15、M1-16、WOW64 DX12 及其他平台缺口。M2-01 至 M2-11 已通過 [Windows x64 驗收](validation/M2.md)。[七階段讀寫契約](code/passes.md)已定義，實際 GPU 路徑為選用主光源陰影、不透明與裁切四附件、選用輪廓、選用透明混色、調色及放大合成。材質支援個別取樣、mip 與受光設定，已驗證線性色彩和 SDR 輸出。場景 profile 可保存方向光、環境光和 2～8 階 ramp，原始預覽保留連續光照。主光源陰影支援固定世界範圍、深度偏移和硬邊／柔邊。Pixel 支援 1～4 像素輪廓、材質開關與正交／透視視距比較。2026-12-23 完成正交 Pixel 的投影格線對齊、補邊與當幀位移補償。Station 地板採用近景最近鄰與縮小線性過濾。雙投影環繞及透視圖板測試通過，遠景棋盤與細線平均幀差較無 mip 最近鄰降低 88.5% 和 78.1%。Cutout、排序透明和帶幀號的單點拾取已通過雙後端驗收，透明表面可點穿。按 **T** 可切換原場景、Pixel Diorama 和 Retro Horror。兩份預設共用 Grading 管線，固定畫面在 Vulkan 與 DX12 一致。GPUI 按 **F5** 可整批換版風格、材質、PNG 和四份 WGSL，失敗保留上一版。
 
-**M2-12 已建立 Windows x64 基準，60 FPS 預算未通過。** [Station 八組畫面](validation/evidence/m2-12/comparison.mp4) 已在 Vulkan 與 DX12 逐幀比較。首要 Vulkan 每宿主各三輪，Player 幀間隔 p95 為 17.72～18.06 ms，GPUI 為 37.61～39.16 ms。保留原門檻與尖峰，列入 M6 效能追蹤。
+**M2-12 已建立 Windows x64 基準，60 FPS 預算未通過。** [Station 八組畫面](https://github.com/TheWickeDev/RitaEngine/blob/dd0ed711d50f2c094753b6b4322de7513ee19e88/docs/validation/evidence/m2-12/comparison.mp4) 已在 Vulkan 與 DX12 逐幀比較。首要 Vulkan 每宿主各三輪，Player 幀間隔 p95 為 17.72～18.06 ms，GPUI 為 37.61～39.16 ms。保留原門檻與尖峰，列入 M6 效能追蹤。
 
 **[M2-13 Backend 與 capability](validation/M2.md#第十三批-m2-13-backend-與-capability) 已完成 Windows x64 驗收。** Vulkan／DX12 均通過格式與上限協商、無時間戳繪製、原生 surface 重建及舊世代隔離，M2-12 的 64 張參考圖可重現。五個桌面 target 通過編譯檢查。Android／iOS ARM64 已交叉建置渲染程式庫 rlib，Metal 與行動裝置仍待實測。
 

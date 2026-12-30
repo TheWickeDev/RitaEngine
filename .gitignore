@@ -18,3 +18,18 @@
 Thumbs.db
 Desktop.ini
 .rita-import.lock
+
+# Local AI tools and their setup notes
+/.cursor/
+/docs/pstack.md
+
+# Python caches
+__pycache__/
+*.py[cod]
+/.venv/
+.pytest_cache/
+
+# Generated previews and console logs. Keep validation baselines and reports.
+/docs/validation/evidence/**/*.mp4
+/docs/validation/evidence/**/*.stdout.txt
+/docs/validation/evidence/**/*.stderr.txt

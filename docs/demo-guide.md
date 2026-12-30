@@ -329,7 +329,7 @@ try {
 } finally { $env:RITA_CAPTURE_DIR = $null; $env:RITA_FFMPEG = $null }
 ```
 
-如需同時觀看四種組合，在錄製成功後執行 `./scripts/m2-comparison.ps1 -Directory $film`。需使用含 drawtext、xstack 的 FFmpeg。可選 `-Encoder` 指定路徑。產生的 [30 秒對照影片](validation/evidence/m2-12/comparison.mp4) 前半正交、後半透視。
+如需同時觀看四種組合，在錄製成功後執行 `./scripts/m2-comparison.ps1 -Directory $film`。需使用含 drawtext、xstack 的 FFmpeg。可選 `-Encoder` 指定路徑。產生的 [30 秒對照影片](https://github.com/TheWickeDev/RitaEngine/blob/dd0ed711d50f2c094753b6b4322de7513ee19e88/docs/validation/evidence/m2-12/comparison.mp4) 前半正交、後半透視。
 
 **獨立量測效能。** 保持可見桌面、1920×1080、60 Hz、100% 縮放，量測期間不移動視窗、不操作場景、不錄影。先建置再依序執行，兩個宿主合計約 16 分鐘。每輪參數 155 秒包含啟動和結束餘裕。檢查 stdout 的 display 為 1280×720。
 
